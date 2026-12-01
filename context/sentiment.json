@@ -1,25 +1,13 @@
 {
- "asof": "2026-11-25",
- "updated": "2026-11-26 16:16",
+ "asof": "2026-12-01",
+ "updated": "2026-12-01 11:09",
  "composite": {
-  "score": 42.7,
-  "percentile_10y": 91,
-  "score_1w_ago": 39.1,
-  "score_1m_ago": 5.2,
-  "label": "strong risk appetite",
+  "score": 6.1,
+  "percentile_10y": 72,
+  "score_1w_ago": 50.3,
+  "score_1m_ago": 26.3,
+  "label": "neutral",
   "history": [
-   [
-    "2025-11-13",
-    3.8
-   ],
-   [
-    "2025-11-14",
-    10.4
-   ],
-   [
-    "2025-11-17",
-    21.0
-   ],
    [
     "2025-11-18",
     35.5
@@ -1047,6 +1035,18 @@
    [
     "2026-11-25",
     42.7
+   ],
+   [
+    "2026-11-27",
+    34.3
+   ],
+   [
+    "2026-11-30",
+    18.7
+   ],
+   [
+    "2026-12-01",
+    6.1
    ]
   ]
  },
@@ -1056,75 +1056,75 @@
    "label": "VIX (fear gauge)",
    "group": "Fear & complacency",
    "how": "percentile of the VIX vs 10 years; high = fear",
-   "value": 28.29,
-   "signal": -0.83,
-   "signal_1m_ago": -0.08,
+   "value": 19.7,
+   "signal": -0.34,
+   "signal_1m_ago": -0.32,
    "reading": "risk-off",
-   "note": "extreme fear: historically bullish (contrarian)",
+   "note": "",
    "used": true,
    "direction": "contrarian",
    "weight": -0.1806,
    "ic_train": -0.244,
-   "ic_test": -0.058
+   "ic_test": -0.057
   },
   {
    "key": "vix_term",
    "label": "VIX vs 3-month VIX",
    "group": "Fear & complacency",
    "how": "above 1 = near-term panic (backwardation)",
-   "value": 1.0761,
-   "signal": -1.0,
-   "signal_1m_ago": 0.05,
+   "value": 0.9319,
+   "signal": -0.32,
+   "signal_1m_ago": -0.35,
    "reading": "risk-off",
-   "note": "extreme fear: historically bullish (contrarian)",
+   "note": "",
    "used": true,
    "direction": "contrarian",
    "weight": -0.1827,
    "ic_train": -0.246,
-   "ic_test": -0.192
+   "ic_test": -0.191
   },
   {
    "key": "skew",
    "label": "SKEW (tail-risk demand)",
    "group": "Fear & complacency",
    "how": "percentile; high = investors paying up for crash protection",
-   "value": 142.06,
-   "signal": -0.32,
-   "signal_1m_ago": -0.7,
+   "value": 148.46,
+   "signal": -0.66,
+   "signal_1m_ago": -0.72,
    "reading": "risk-off",
    "note": "",
    "used": true,
    "direction": "trend",
    "weight": 0.0832,
    "ic_train": 0.112,
-   "ic_test": 0.065
+   "ic_test": 0.067
   },
   {
    "key": "move",
    "label": "MOVE (bond volatility)",
    "group": "Fear & complacency",
    "how": "percentile; high = stress in rates",
-   "value": 97.54,
-   "signal": -0.41,
-   "signal_1m_ago": -0.42,
+   "value": 90.57,
+   "signal": -0.3,
+   "signal_1m_ago": -0.46,
    "reading": "risk-off",
    "note": "",
    "used": false,
    "direction": null,
    "weight": null,
    "ic_train": -0.034,
-   "ic_test": -0.076
+   "ic_test": -0.078
   },
   {
    "key": "breadth50",
    "label": "Sectors above their 50-day",
    "group": "Breadth",
    "how": "share of the 11 sector ETFs above their 50-day average",
-   "value": 63.64,
-   "signal": 0.27,
-   "signal_1m_ago": 0.27,
+   "value": 81.82,
+   "signal": 0.64,
+   "signal_1m_ago": 0.45,
    "reading": "risk-on",
-   "note": "",
+   "note": "complacency: historically weaker returns (contrarian)",
    "used": true,
    "direction": "contrarian",
    "weight": -0.1233,
@@ -1138,53 +1138,53 @@
    "how": "share of the 11 sector ETFs above their 200-day average",
    "value": 63.64,
    "signal": 0.27,
-   "signal_1m_ago": 0.27,
+   "signal_1m_ago": 0.45,
    "reading": "risk-on",
    "note": "",
    "used": true,
    "direction": "contrarian",
    "weight": -0.0806,
    "ic_train": -0.109,
-   "ic_test": -0.143
+   "ic_test": -0.14
   },
   {
    "key": "rsp_spy",
    "label": "Equal-weight vs cap-weight S&P (RSP/SPY)",
    "group": "Breadth",
    "how": "rising = broad participation, falling = narrow leadership",
-   "value": 0.301,
+   "value": 0.2959,
    "signal": 1.0,
-   "signal_1m_ago": 0.29,
+   "signal_1m_ago": 1.0,
    "reading": "risk-on",
    "note": "",
    "used": true,
    "direction": "trend",
    "weight": 0.1149,
    "ic_train": 0.155,
-   "ic_test": -0.17
+   "ic_test": -0.174
   },
   {
    "key": "iwm_spy",
    "label": "Small caps vs S&P (IWM/SPY)",
    "group": "Leaders",
    "how": "small caps leading = risk appetite",
-   "value": 0.3751,
-   "signal": 0.85,
-   "signal_1m_ago": -0.7,
+   "value": 0.3726,
+   "signal": 0.62,
+   "signal_1m_ago": -0.08,
    "reading": "risk-on",
    "note": "",
    "used": false,
    "direction": null,
    "weight": null,
    "ic_train": 0.087,
-   "ic_test": 0.018
+   "ic_test": 0.02
   },
   {
    "key": "smh_spy",
    "label": "Semis vs S&P (SMH/SPY)",
    "group": "Leaders",
    "how": "semis often lead the market",
-   "value": 0.5895,
+   "value": 0.6276,
    "signal": -1.0,
    "signal_1m_ago": -1.0,
    "reading": "risk-off",
@@ -1193,46 +1193,46 @@
    "direction": "trend",
    "weight": 0.0275,
    "ic_train": 0.037,
-   "ic_test": 0.027
+   "ic_test": 0.032
   },
   {
    "key": "iyt_spy",
    "label": "Transports vs S&P (IYT/SPY)",
    "group": "Leaders",
    "how": "Dow-theory confirmation",
-   "value": 0.1141,
+   "value": 0.1125,
    "signal": 1.0,
-   "signal_1m_ago": 0.03,
+   "signal_1m_ago": 0.54,
    "reading": "risk-on",
    "note": "",
    "used": false,
    "direction": null,
    "weight": null,
    "ic_train": 0.09,
-   "ic_test": -0.114
+   "ic_test": -0.115
   },
   {
    "key": "xly_xlp",
    "label": "Discretionary vs staples (XLY/XLP)",
    "group": "Leaders",
    "how": "offense vs defense",
-   "value": 1.2729,
-   "signal": -1.0,
-   "signal_1m_ago": -0.5,
-   "reading": "risk-off",
-   "note": "extreme fear: historically bullish (contrarian)",
+   "value": 1.3315,
+   "signal": 0.35,
+   "signal_1m_ago": -1.0,
+   "reading": "risk-on",
+   "note": "",
    "used": true,
    "direction": "contrarian",
    "weight": -0.0796,
    "ic_train": -0.107,
-   "ic_test": -0.039
+   "ic_test": -0.036
   },
   {
    "key": "sphb_splv",
    "label": "High beta vs low volatility (SPHB/SPLV)",
    "group": "Leaders",
    "how": "risk appetite inside equities",
-   "value": 1.5513,
+   "value": 1.7305,
    "signal": -1.0,
    "signal_1m_ago": -1.0,
    "reading": "risk-off",
@@ -1241,23 +1241,23 @@
    "direction": null,
    "weight": null,
    "ic_train": 0.022,
-   "ic_test": -0.055
+   "ic_test": -0.049
   },
   {
    "key": "vug_vtv",
    "label": "Growth vs value (VUG/VTV)",
    "group": "Leaders",
    "how": "growth leading = risk appetite and lower-rate expectations; value leading = defensive / late cycle",
-   "value": 0.3579,
+   "value": 0.3704,
    "signal": -1.0,
-   "signal_1m_ago": -0.81,
+   "signal_1m_ago": -1.0,
    "reading": "risk-off",
    "note": "extreme fear: historically bullish (contrarian)",
    "used": true,
    "direction": "contrarian",
    "weight": -0.0683,
    "ic_train": -0.092,
-   "ic_test": 0.141
+   "ic_test": 0.145
   },
   {
    "key": "cu_au",
@@ -1265,7 +1265,7 @@
    "group": "Intermarket",
    "how": "growth expectations vs safety",
    "value": 0.0015,
-   "signal": -1.0,
+   "signal": -0.51,
    "signal_1m_ago": 1.0,
    "reading": "risk-off",
    "note": "",
@@ -1273,60 +1273,58 @@
    "direction": "trend",
    "weight": 0.0593,
    "ic_train": 0.08,
-   "ic_test": -0.17
+   "ic_test": -0.175
   },
   {
    "key": "hyg_ief",
    "label": "Junk bonds vs Treasuries (HYG/IEF)",
    "group": "Intermarket",
    "how": "credit risk appetite; often leads stocks",
-   "value": 0.8312,
-   "signal": -0.82,
-   "signal_1m_ago": -0.26,
+   "value": 0.8413,
+   "signal": -0.37,
+   "signal_1m_ago": -0.56,
    "reading": "risk-off",
    "note": "",
    "used": false,
    "direction": null,
    "weight": null,
    "ic_train": -0.068,
-   "ic_test": -0.161
+   "ic_test": -0.154
   },
   {
    "key": "btc",
    "label": "Bitcoin",
    "group": "Intermarket",
    "how": "speculative risk appetite",
-   "value": 60378.2,
+   "value": 61033.45,
    "signal": -1.0,
-   "signal_1m_ago": 0.04,
+   "signal_1m_ago": -0.31,
    "reading": "risk-off",
    "note": "",
    "used": false,
    "direction": null,
    "weight": null,
    "ic_train": -0.0,
-   "ic_test": 0.151
+   "ic_test": 0.152
   }
  ],
- "alerts": [
-  "VIX is above the 3-month VIX (backwardation): near-term panic, which has often come near short-term lows"
- ],
+ "alerts": [],
  "model": {
   "horizon_days": 21,
   "train": "2012 to 2021",
   "test": "2022 onwards",
   "composite": {
    "ic_train": 0.363,
-   "ic_test": 0.052,
+   "ic_test": 0.049,
    "test_quintiles": {
     "q1": 1.13,
-    "q2": 1.14,
-    "q3": 0.94,
-    "q4": 0.31,
+    "q2": 1.15,
+    "q3": 0.92,
+    "q4": 0.22,
     "q5": 1.8
    },
-   "spy_avg_month": 1.06
+   "spy_avg_month": 1.05
   },
-  "fitted": "2026-11-24 10:56"
+  "fitted": "2026-12-01 11:09"
  }
 }
