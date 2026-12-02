@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-01",
- "updated": "2026-12-01 16:17",
+ "asof": "2026-12-02",
+ "updated": "2026-12-02 18:32",
  "state": "Bull",
- "signs_on": 1,
+ "signs_on": 0,
  "signs_total": 10,
  "signs": [
   {
    "key": "below200",
    "label": "SPY below its 200-day average",
    "on": false,
-   "detail": "SPY 738.96 vs 200-day 731.58"
+   "detail": "SPY 738.86 vs 200-day 731.88"
   },
   {
    "key": "ma200_falling",
@@ -33,7 +33,7 @@
    "key": "mom12",
    "label": "12-month return negative",
    "on": false,
-   "detail": "12-month return +9.3%"
+   "detail": "12-month return +9.8%"
   },
   {
    "key": "dd10",
@@ -56,7 +56,7 @@
   {
    "key": "credit",
    "label": "High-yield spread widening",
-   "on": true,
+   "on": false,
    "detail": ""
   },
   {
@@ -69,10 +69,6 @@
  "drawdown_pct": -5.2,
  "history": [
   [
-   "2024-11-04",
-   1
-  ],
-  [
    "2024-11-05",
    1
   ],
@@ -2146,15 +2142,15 @@
   ],
   [
    "2026-12-01",
-   1
+   0
+  ],
+  [
+   "2026-12-02",
+   0
   ]
  ],
  "state_history": [
   [
-   "2024-11-04",
-   "Bull"
-  ],
-  [
    "2024-11-05",
    "Bull"
   ],
@@ -4228,6 +4224,10 @@
   ],
   [
    "2026-12-01",
+   "Bull"
+  ],
+  [
+   "2026-12-02",
    "Bull"
   ]
  ],
