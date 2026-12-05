@@ -20,6 +20,10 @@ section{background:var(--card);border:1px solid var(--line);border-radius:10px;p
 .md blockquote{border-left:3px solid var(--line);margin:6px 0;padding:2px 10px;color:var(--mute)}
 .wrap{overflow-x:auto}
 .empty{color:var(--mute);padding:30px;text-align:center}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:10px 0}
+.kp div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.kp b{display:block;font-size:20px} .kp span{color:var(--mute);font-size:12px}
+.win{color:var(--bull)} .loss{color:var(--bear)} .open{color:var(--neu)}
 </style></head><body><main>
 <div class="top">
   <div><h1>Twitter analysis</h1>
@@ -39,6 +43,9 @@ section{background:var(--card);border:1px solid var(--line);border-radius:10px;p
   <select id="fside" aria-label="Side"><option value="">calls and puts</option><option value="call">calls</option><option value="put">puts</option></select>
   <span class="sub" id="fcount"></span></div>
   <div class="wrap" id="ftable"><div class="empty">Appears after the next Twitter analysis run.</div></div></section>
+<section id="kpak"><h2 style="font-size:17px;margin:0 0 6px">@kpakcharts: calls and success rate</h2>
+  <div class="sub" id="kmeth">Every trade alert <a href="https://x.com/kpakcharts" target="_blank" rel="noopener">@kpakcharts</a> posted, with its result.</div>
+  <div id="kbody"><div class="empty">Loading…</div></div></section>
 <section class="md" id="accounts"><h2>Accounts</h2><div class="sub">Loading…</div></section>
 </main>
 <script>
@@ -81,6 +88,34 @@ get('flows.jsonl', 'text').then(t => {
         <td>${esc(r.note)}${r.post ? ` <a href="${esc(r.post)}" target="_blank" rel="noopener">post</a>` : ''}</td></tr>`).join('') + '</table>';
   };
   $('#fq').oninput = draw; $('#fside').onchange = draw; draw();
+});
+// @kpakcharts scorecard (built by xfeed.py --kpak)
+get('kpakcharts_score.json', 'json').then(d => {
+  if (!d) { $('#kbody').innerHTML = '<div class="empty">Not scored yet.</div>'; return; }
+  const pct = v => v == null ? '–' : (v > 0 ? '+' : '') + v + '%';
+  const cls = v => v == null ? '' : v > 0 ? 'win' : 'loss';
+  const a = d.all, an = d.announced, si = d.silent;
+  const tile = (v, l, c) => `<div><b class="${c || ''}">${v}</b><span>${l}</span></div>`;
+  $('#kmeth').innerHTML = `Every trade alert <a href="https://x.com/kpakcharts" target="_blank" rel="noopener">@kpakcharts</a> posted since ${esc(d.since)}, scored ${esc(d.updated)}. ${esc(d.method)}`;
+  let h = '<div class="kp">' + tile(a.n + d.open, 'calls (' + d.open + ' still open)') + tile(a.win_rate + '%', `win rate (${a.wins} of ${a.n} closed)`, a.win_rate >= 50 ? 'win' : 'loss') +
+    tile(pct(a.avg_ret), 'average return per trade', cls(a.avg_ret)) + tile(pct(a.median_ret), 'median return', cls(a.median_ret)) +
+    tile(pct(a.best), 'best', 'win') + tile(pct(a.worst), 'worst', 'loss') + '</div>';
+  h += `<p class="sub" style="font-size:13px">Trades where he posted the exit: <b class="win">${an.win_rate}% won</b> (${an.wins} of ${an.n}, average ${pct(an.avg_ret)}). Trades with no exit post: <b class="loss">${si.win_rate}% won</b> (${si.wins} of ${si.n}, average ${pct(si.avg_ret)}). Counting only the trades he announces makes the record look much better than it is.</p>`;
+  h += '<table class="md"><tr><th>By kind</th><th>Closed</th><th>Win rate</th><th>Average</th><th>Median</th></tr>' +
+    Object.entries(d.by_kind).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v.n}</td><td>${v.win_rate}%</td><td class="${cls(v.avg_ret)}">${pct(v.avg_ret)}</td><td class="${cls(v.median_ret)}">${pct(v.median_ret)}</td></tr>`).join('') + '</table>';
+  h += '<div style="margin:10px 0 4px"><select id="kst" aria-label="Status"><option value="">all trades</option><option value="win">wins</option><option value="loss">losses</option><option value="open">open</option></select> <span class="sub" id="kcount"></span></div><div class="wrap" id="ktable"></div>';
+  $('#kbody').innerHTML = h;
+  const draw = () => {
+    const st = $('#kst').value, R = d.trades.filter(r => !st || r.status == st);
+    $('#kcount').textContent = `${R.length} of ${d.trades.length}`;
+    $('#ktable').innerHTML = '<table class="md"><tr><th>Entry</th><th>Ticker</th><th>Trade</th><th>Entry price</th><th>Exits he posted</th><th>Result</th><th>How it was scored</th></tr>' +
+      R.map(r => `<tr><td>${esc(r.date)}</td><td><b>${esc(r.ticker)}</b></td><td>${esc(r.contract === 'shares' ? 'long shares' : r.contract)}</td>
+        <td>${esc(r.entry)}${r.post ? ` <a href="${esc(r.post)}" target="_blank" rel="noopener">post</a>` : ''}</td>
+        <td>${(r.exits || []).map(e => `${Math.round(e.part * 100)}% @ ${esc(e.price)} (${esc(e.date.slice(5))})${e.post ? ` <a href="${esc(e.post)}" target="_blank" rel="noopener">post</a>` : ''}`).join('<br>') || '<span class="sub">none</span>'}</td>
+        <td class="${r.status}"><b>${r.status === 'open' ? 'open' + (r.ret_pct != null ? ' ' + pct(r.ret_pct) : '') : pct(r.ret_pct)}</b></td>
+        <td class="sub">${esc([r.method, r.note].filter(Boolean).join('; '))}</td></tr>`).join('') + '</table>';
+  };
+  $('#kst').onchange = draw; draw();
 });
 get('index.json', 'json').then(async ix => {
   const list = (ix && ix.digests) || [];

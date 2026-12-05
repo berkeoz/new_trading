@@ -1555,3 +1555,15 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
   - 2026-11-12 (Thu pm, 6 posts): weekly QQQ target 685–700 "tagged the midpoint" (took profits, runners left); bull target 710–715 next week, "before the Anthropic IPO", then a possible "generational short" to the 660s; no break below last Thursday's low until 2027; "$700+ is calling". Outcome: 685–700 target right (QQQ high 694.56, close 687.29); 710 open.
   - 2026-11-12 (Thu am, 27 posts since Tue): NVDA 2027 calls idea for Thu morning (equal lows at 164 swept overnight, discount zone of the Mar-2025→Oct-2026 range, FVG tag), "Huang out, Gabe in"; overnight NQ plan: dip into the 0.5 of the 4h range / bullish FVG stack will be bought; "path 1 playing out" by 10:57 ET; trimmed calls Wed; BTC "trades like hell for 5 weeks" then a generational setup. Outcome: NQ plan right (QQQ held the 200-day and turned green); NVDA fell to the $148s before recovering above $163 — entry-dependent.
   - 2026-11-10 (Tue pm, first run, 21 posts in 24h, Mon 18:13–Tue 17:58 ET): expects a QQQ push "into the 700 range", buyers to defend dips, today "strengthened the chances of a local bottom"; QQQ/SPY inside days = "huge moves coming"; NQ "test and hold 27.6k"; BTC testing its 200MA (fine with it, 73K vs 85K); Mon: QQQ tagged the daily 9EMA, does not expect a repeat of the -6% next day. Outcome: open (QQQ below its 200-day 680.32 per our brief; needs a close above 681.7).
+
+### @VolSignals
+- **Type:** SPX options market maker (career dealer) selling a dealer-hedging-flow platform (VS3D). Added 2026-12-04. **Focus:** SPX/ES dealer gamma positioning, large options trades (risk reversals, collars), key intraday levels.
+- **Style:** threads walking through big options prints and gamma maps; short "KEY DOWNSIDE LEVEL / balance / cross" level posts; very active (33K posts). **Signal-to-noise:** medium-high for index levels; some posts promote the platform.
+- **Reliability:** levels are concrete and checkable (e.g. "KEY DOWNSIDE LEVEL 7320, balance 7350, cross 7375"); score them like other level calls.
+- **Calls log:**
+
+### @kpakcharts
+- **Type:** Kpak's paid swing-trade alert account (same author as @kpak82). Added 2026-12-04. **Focus:** indices (SPY/QQQ/SPX), mega-cap leaders (AAPL, TSLA, NVDA, META, GOOGL, AMZN), sector ETFs, VIX; options alerts (calls, puts, credit spreads) and inverse/leveraged ETFs.
+- **Style:** many chart posts per day (monthly/weekly/daily) plus explicit alerts with prices ("Long $AAPD commons @ 9.61 -8% stop", "Sold $AAPL Jan15 365/375 call spread @ 4.13 credit", "Im out remaining 1/2 @ 7.55") and an "Open positions" list. **Signal-to-noise:** high for alerts, medium for charts.
+- **Reliability:** entries and exits are self-reported with prices; scored in `xfeed/kpakcharts_trades.json` (ledger) and `xfeed/kpakcharts_score.json` (results) (shown on the X page scorecard). On each run, add every new alert and exit there.
+- **Calls log:**

@@ -1,0 +1,998 @@
+{
+ "since": "2026-03-11",
+ "method": "Every entry and exit @kpakcharts posted with a price, read from his X posts since Mar 11, 2026. He says losing option trades are not called out ('if I don't post an exit, assume it went to zero'), so an option with no exit post is scored at its value on expiry day (intrinsic value from the underlying's close); a stock/ETF with no exit post is scored with daily prices (his stop, or the close on the day it left his position list). Returns are per trade on the premium (options), on the risk (credit spreads) or on the entry price (shares).",
+ "trades": [
+  {
+   "id": "2032602100341850494",
+   "date": "2026-03-13",
+   "ticker": "AAPL",
+   "kind": "put",
+   "contract": "Apr2 230P",
+   "expiry": "2026-04-02",
+   "strike": 230,
+   "entry": 1.4,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2032602100341850494",
+   "note": "entered before Mar 13 (first seen in his position list)"
+  },
+  {
+   "id": "2032602100341850494",
+   "date": "2026-03-13",
+   "ticker": "ERY",
+   "kind": "stock",
+   "contract": "shares",
+   "expiry": null,
+   "strike": null,
+   "entry": 12.42,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2032602100341850494",
+   "note": "XLE 2x bear ETF; said on Mar 17 he would not take the 11.20 stop, removed it Mar 19 ('long term hold'); gone from his list by Apr 6",
+   "stop": 11.2,
+   "stop_off": "2026-03-17",
+   "dropped": "2026-04-06"
+  },
+  {
+   "id": "2032602100341850494",
+   "date": "2026-03-13",
+   "ticker": "NFLX",
+   "kind": "put",
+   "contract": "Apr2 92P",
+   "expiry": "2026-04-02",
+   "strike": 92,
+   "entry": 1.45,
+   "exits": [
+    {
+     "date": "2026-03-19",
+     "price": 2.85,
+     "part": 0.6667,
+     "post": "https://x.com/kpakcharts/status/2034678395888414990"
+    },
+    {
+     "date": "2026-03-19",
+     "price": 2.81,
+     "part": 0.3333,
+     "post": "https://x.com/kpakcharts/status/2034681538030231810"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2032602100341850494",
+   "note": "entered before Mar 13"
+  },
+  {
+   "id": "2033747432866041926",
+   "date": "2026-03-17",
+   "ticker": "BITI",
+   "kind": "stock",
+   "contract": "shares",
+   "expiry": null,
+   "strike": null,
+   "entry": 24.22,
+   "exits": [
+    {
+     "date": "2026-03-27",
+     "price": 27.38,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2037529173598621942"
+    },
+    {
+     "date": "2026-03-27",
+     "price": 27.46,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2037568272946589775"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2033747432866041926",
+   "note": "short-bitcoin ETF",
+   "stop_pct": 8
+  },
+  {
+   "id": "2034994693340016980",
+   "date": "2026-03-20",
+   "ticker": "XLE",
+   "kind": "put",
+   "contract": "Apr17 57.5P",
+   "expiry": "2026-04-17",
+   "strike": 57.5,
+   "entry": 0.75,
+   "exits": [
+    {
+     "date": "2026-03-31",
+     "price": 0.7,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2039030783218794709"
+    },
+    {
+     "date": "2026-04-01",
+     "price": 0.63,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2039338353456230675"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2034994693340016980",
+   "note": "alerted at 1.10, averaged down at 0.38 to 0.75 (1.4x size); scored on his 0.75 average"
+  },
+  {
+   "id": "2036094683105902985",
+   "date": "2026-03-23",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Apr10 610P",
+   "expiry": "2026-04-10",
+   "strike": 610,
+   "entry": 2.35,
+   "exits": [
+    {
+     "date": "2026-03-26",
+     "price": 3.64,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2037256617549275177"
+    },
+    {
+     "date": "2026-03-27",
+     "price": 4.3,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2037522633504219457"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2036094683105902985",
+   "note": ""
+  },
+  {
+   "id": "2036861457170571270",
+   "date": "2026-03-25",
+   "ticker": "PLTR",
+   "kind": "put",
+   "contract": "Apr17 140P",
+   "expiry": "2026-04-17",
+   "strike": 140,
+   "entry": 2.48,
+   "exits": [
+    {
+     "date": "2026-03-27",
+     "price": 5.28,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2037522770909594075"
+    },
+    {
+     "date": "2026-03-27",
+     "price": 5.3,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2037527013049720952"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2036861457170571270",
+   "note": ""
+  },
+  {
+   "id": "2037609623457268173",
+   "date": "2026-03-27",
+   "ticker": "SPXL",
+   "kind": "stock",
+   "contract": "shares",
+   "expiry": null,
+   "strike": null,
+   "entry": 172.8,
+   "exits": [
+    {
+     "date": "2026-03-31",
+     "price": 182.4,
+     "part": 1,
+     "post": "https://x.com/kpakcharts/status/2039032176180654438"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2037609623457268173",
+   "note": "",
+   "stop_pct": 5
+  },
+  {
+   "id": "2037896828805378548",
+   "date": "2026-03-27",
+   "ticker": "MSFT",
+   "kind": "call",
+   "contract": "Apr17 380C",
+   "expiry": "2026-04-17",
+   "strike": 380,
+   "entry": 2.92,
+   "exits": [
+    {
+     "date": "2026-03-31",
+     "price": 5.25,
+     "part": 0.6667,
+     "post": "https://x.com/kpakcharts/status/2039029745120096355"
+    },
+    {
+     "date": "2026-03-31",
+     "price": 5.1,
+     "part": 0.3333,
+     "post": "https://x.com/kpakcharts/status/2039031563636056186"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2037896828805378548",
+   "note": "first seen in his Mar 28 position list"
+  },
+  {
+   "id": "2039687068205367602",
+   "date": "2026-04-02",
+   "ticker": "SVIX",
+   "kind": "stock",
+   "contract": "shares",
+   "expiry": null,
+   "strike": null,
+   "entry": 15.08,
+   "exits": [
+    {
+     "date": "2026-04-02",
+     "price": 16.06,
+     "part": 0.3333,
+     "post": "https://x.com/kpakcharts/status/2039794815513088093"
+    },
+    {
+     "date": "2026-04-07",
+     "price": 17.09,
+     "part": 0.6667,
+     "post": "https://x.com/kpakcharts/status/2041665049417126361"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2039687068205367602",
+   "note": "",
+   "stop_pct": 15
+  },
+  {
+   "id": "2041181753964921223",
+   "date": "2026-04-06",
+   "ticker": "TSLA",
+   "kind": "call",
+   "contract": "Apr24 390C",
+   "expiry": "2026-04-24",
+   "strike": 390,
+   "entry": 3.68,
+   "exits": [
+    {
+     "date": "2026-04-08",
+     "price": 4.95,
+     "part": 1,
+     "post": "https://x.com/kpakcharts/status/2041871839282991328"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2041181753964921223",
+   "note": ""
+  },
+  {
+   "id": "2041871750980407531",
+   "date": "2026-04-08",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "May1 625P",
+   "expiry": "2026-05-01",
+   "strike": 625,
+   "entry": 1.53,
+   "exits": [
+    {
+     "date": "2026-04-16",
+     "price": 0.39,
+     "part": 1,
+     "post": "https://x.com/kpakcharts/status/2044850024203301264"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2041871750980407531",
+   "note": "alerted at 2.00, averaged down at 1.05 to 1.53 (1.5x size)"
+  },
+  {
+   "id": "2044517769908261007",
+   "date": "2026-04-09",
+   "ticker": "INTC",
+   "kind": "put",
+   "contract": "May15 55P",
+   "expiry": "2026-05-15",
+   "strike": 55,
+   "entry": 3.5,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2044517769908261007",
+   "note": "first seen Apr 9-15; no exit posted"
+  },
+  {
+   "id": "2044517769908261007",
+   "date": "2026-04-14",
+   "ticker": "NVDA",
+   "kind": "put",
+   "contract": "May8 180P",
+   "expiry": "2026-05-08",
+   "strike": 180,
+   "entry": 1.63,
+   "exits": [
+    {
+     "date": "2026-04-27",
+     "price": 0.38,
+     "part": 1,
+     "post": "https://x.com/kpakcharts/status/2048790076058902638"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2044517769908261007",
+   "note": "first seen in his Apr 15 list"
+  },
+  {
+   "id": "2044854088966258695",
+   "date": "2026-04-16",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "May15 620P",
+   "expiry": "2026-05-15",
+   "strike": 620,
+   "entry": 1.03,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2044854088966258695",
+   "note": "no exit posted; gone from his list by May 5"
+  },
+  {
+   "id": "2048790076058902638",
+   "date": "2026-04-27",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "May15 620P (add)",
+   "expiry": "2026-05-15",
+   "strike": 620,
+   "entry": 0.39,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2048790076058902638",
+   "note": "NVDA put cash rolled into more May15 620 puts"
+  },
+  {
+   "id": "2049480461919846518",
+   "date": "2026-04-29",
+   "ticker": "UVIX",
+   "kind": "stock",
+   "contract": "shares",
+   "expiry": null,
+   "strike": null,
+   "entry": 5.4,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2049480461919846518",
+   "note": "2x VIX ETF; -20% stop dropped by May 25 (\"down and hurting\", then \"No stop\" May 26); gone from his list by Jun 11",
+   "stop_pct": 20,
+   "stop_off": "2026-05-25",
+   "dropped": "2026-06-11"
+  },
+  {
+   "id": "2050246334649667949",
+   "date": "2026-05-01",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "May22 620P",
+   "expiry": "2026-05-22",
+   "strike": 620,
+   "entry": 0.35,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2050246334649667949",
+   "note": ""
+  },
+  {
+   "id": "2052434667895144636",
+   "date": "2026-05-07",
+   "ticker": "AAPL",
+   "kind": "put",
+   "contract": "May29 270P",
+   "expiry": "2026-05-29",
+   "strike": 270,
+   "entry": 1.33,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2052434667895144636",
+   "note": ""
+  },
+  {
+   "id": "2054679792923107620",
+   "date": "2026-05-13",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Jun5 670P",
+   "expiry": "2026-06-05",
+   "strike": 670,
+   "entry": 1.39,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2054679792923107620",
+   "note": "first seen in his May 13 list"
+  },
+  {
+   "id": "2059401262890684877",
+   "date": "2026-05-26",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Jun12 690P",
+   "expiry": "2026-06-12",
+   "strike": 690,
+   "entry": 0.6,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2059401262890684877",
+   "note": ""
+  },
+  {
+   "id": "2062624732009070970",
+   "date": "2026-06-04",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Jun26 690P",
+   "expiry": "2026-06-26",
+   "strike": 690,
+   "entry": 0.64,
+   "exits": [
+    {
+     "date": "2026-06-05",
+     "price": 2.44,
+     "part": 0.75,
+     "post": "https://x.com/kpakcharts/status/2062973767588933846"
+    },
+    {
+     "date": "2026-06-05",
+     "price": 3.05,
+     "part": 0.25,
+     "post": "https://x.com/kpakcharts/status/2062978239568531553"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2062624732009070970",
+   "note": ""
+  },
+  {
+   "id": "2064383467014549804",
+   "date": "2026-06-09",
+   "ticker": "SPXL",
+   "kind": "stock",
+   "contract": "shares",
+   "expiry": null,
+   "strike": null,
+   "entry": 251.92,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2064383467014549804",
+   "note": "profit stop raised to 258 on Jun 12; gone from his list by Jun 22",
+   "stop_pct": 10,
+   "stop_moves": [
+    {
+     "date": "2026-06-12",
+     "level": 258
+    }
+   ],
+   "dropped": "2026-06-22"
+  },
+  {
+   "id": "2064734585007616225",
+   "date": "2026-06-10",
+   "ticker": "SPY",
+   "kind": "call",
+   "contract": "Jul2 755C",
+   "expiry": "2026-07-02",
+   "strike": 755,
+   "entry": 3.15,
+   "exits": [
+    {
+     "date": "2026-06-11",
+     "price": 4.8,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2065240970942177485"
+    },
+    {
+     "date": "2026-06-12",
+     "price": 4.77,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2065426953574777194"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2064734585007616225",
+   "note": ""
+  },
+  {
+   "id": "2065429807056158728",
+   "date": "2026-06-12",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Jul17 685P",
+   "expiry": "2026-07-17",
+   "strike": 685,
+   "entry": 3.55,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2065429807056158728",
+   "note": ""
+  },
+  {
+   "id": "2069081400855175624",
+   "date": "2026-06-22",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Jul31 660P",
+   "expiry": "2026-07-31",
+   "strike": 660,
+   "entry": 1.65,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2069081400855175624",
+   "note": ""
+  },
+  {
+   "id": "2077385680167043136",
+   "date": "2026-07-15",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Aug14 660P",
+   "expiry": "2026-08-14",
+   "strike": 660,
+   "entry": 0.78,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2077385680167043136",
+   "note": ""
+  },
+  {
+   "id": "2082860798972485845",
+   "date": "2026-07-30",
+   "ticker": "TLT",
+   "kind": "call",
+   "contract": "Sep4 84C",
+   "expiry": "2026-09-04",
+   "strike": 84,
+   "entry": 0.62,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2082860798972485845",
+   "note": ""
+  },
+  {
+   "id": "2082887396543090843",
+   "date": "2026-07-30",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Aug28 650P",
+   "expiry": "2026-08-28",
+   "strike": 650,
+   "entry": 1.0,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2082887396543090843",
+   "note": ""
+  },
+  {
+   "id": "2085378384650031426",
+   "date": "2026-08-06",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Sep4 695P",
+   "expiry": "2026-09-04",
+   "strike": 695,
+   "entry": 0.94,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2085378384650031426",
+   "note": ""
+  },
+  {
+   "id": "2089731284658454825",
+   "date": "2026-08-18",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Oct2 650P",
+   "expiry": "2026-10-02",
+   "strike": 650,
+   "entry": 1.19,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2089731284658454825",
+   "note": ""
+  },
+  {
+   "id": "2090857965238562965",
+   "date": "2026-08-21",
+   "ticker": "IBIT",
+   "kind": "put",
+   "contract": "Oct2 40P",
+   "expiry": "2026-10-02",
+   "strike": 40,
+   "entry": 0.9,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2090857965238562965",
+   "note": ""
+  },
+  {
+   "id": "2095870301246574636",
+   "date": "2026-09-04",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Oct16 670P",
+   "expiry": "2026-10-16",
+   "strike": 670,
+   "entry": 0.99,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2095870301246574636",
+   "note": ""
+  },
+  {
+   "id": "2099588931691909436",
+   "date": "2026-09-14",
+   "ticker": "AAPL",
+   "kind": "put",
+   "contract": "Oct16 300P",
+   "expiry": "2026-10-16",
+   "strike": 300,
+   "entry": 1.28,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2099588931691909436",
+   "note": ""
+  },
+  {
+   "id": "2102772174436327568",
+   "date": "2026-09-23",
+   "ticker": "QQQ",
+   "kind": "put",
+   "contract": "Oct23 635P",
+   "expiry": "2026-10-23",
+   "strike": 635,
+   "entry": 0.99,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2102772174436327568",
+   "note": ""
+  },
+  {
+   "id": "2107478608768090122",
+   "date": "2026-10-06",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Nov6 680P",
+   "expiry": "2026-11-06",
+   "strike": 680,
+   "entry": 0.68,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2107478608768090122",
+   "note": "gone from his list by Oct 29 without an exit post"
+  },
+  {
+   "id": "2107504371613233356",
+   "date": "2026-10-06",
+   "ticker": "TLT",
+   "kind": "call",
+   "contract": "Nov20 80C",
+   "expiry": "2026-11-20",
+   "strike": 80,
+   "entry": 0.65,
+   "exits": [
+    {
+     "date": "2026-10-22",
+     "price": 2.04,
+     "part": 1,
+     "post": "https://x.com/kpakcharts/status/2113302137077731393"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2107504371613233356",
+   "note": ""
+  },
+  {
+   "id": "2110785212074561762",
+   "date": "2026-10-15",
+   "ticker": "AAPL",
+   "kind": "put",
+   "contract": "Nov20 300P",
+   "expiry": "2026-11-20",
+   "strike": 300,
+   "entry": 1.26,
+   "exits": [
+    {
+     "date": "2026-11-02",
+     "price": 1.6,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2117312986264019447"
+    },
+    {
+     "date": "2026-11-03",
+     "price": 1.4,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2117626526619365410"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2110785212074561762",
+   "note": "second half 'mostly 1.40 average'"
+  },
+  {
+   "id": "2113304837953900869",
+   "date": "2026-10-22",
+   "ticker": "TSLA",
+   "kind": "put",
+   "contract": "Nov27 320P",
+   "expiry": "2026-11-27",
+   "strike": 320,
+   "entry": 2.12,
+   "exits": [
+    {
+     "date": "2026-11-05",
+     "price": 6.85,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2118355057720578455"
+    },
+    {
+     "date": "2026-11-05",
+     "price": 7.33,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2118358702709428449"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2113304837953900869",
+   "note": ""
+  },
+  {
+   "id": "2115799798108533142",
+   "date": "2026-10-29",
+   "ticker": "IBIT",
+   "kind": "put",
+   "contract": "Nov30 42P",
+   "expiry": "2026-11-30",
+   "strike": 42,
+   "entry": 0.72,
+   "exits": [
+    {
+     "date": "2026-10-30",
+     "price": 1.45,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2116244419108106242"
+    },
+    {
+     "date": "2026-11-13",
+     "price": 3.33,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2121289206647644360"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2115799798108533142",
+   "note": ""
+  },
+  {
+   "id": "2115815103950180683",
+   "date": "2026-10-29",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Nov30 680P",
+   "expiry": "2026-11-30",
+   "strike": 680,
+   "entry": 1.04,
+   "exits": [
+    {
+     "date": "2026-10-30",
+     "price": 2.1,
+     "part": 1,
+     "post": "https://x.com/kpakcharts/status/2116174585745789154"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2115815103950180683",
+   "note": "'@ 2.10 +100%' post; gone from his list the same day, so counted as the exit"
+  },
+  {
+   "id": "2117281031711825949",
+   "date": "2026-11-02",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Dec4 675P",
+   "expiry": "2026-12-04",
+   "strike": 675,
+   "entry": 1.45,
+   "exits": [
+    {
+     "date": "2026-11-05",
+     "price": 3.04,
+     "part": 0.25,
+     "post": "https://x.com/kpakcharts/status/2118366426893525344"
+    },
+    {
+     "date": "2026-11-05",
+     "price": 4.1,
+     "part": 0.25,
+     "post": "https://x.com/kpakcharts/status/2118372019075203393"
+    },
+    {
+     "date": "2026-11-05",
+     "price": 4.85,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2118418750860881949"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2117281031711825949",
+   "note": ""
+  },
+  {
+   "id": "2117694500768252121",
+   "date": "2026-11-03",
+   "ticker": "MSFT",
+   "kind": "put",
+   "contract": "Dec4 460P",
+   "expiry": "2026-12-04",
+   "strike": 460,
+   "entry": 2.4,
+   "exits": [
+    {
+     "date": "2026-11-17",
+     "price": 4.43,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2122720875988529316"
+    },
+    {
+     "date": "2026-11-20",
+     "price": 5.13,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2123782622002491572"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2117694500768252121",
+   "note": ""
+  },
+  {
+   "id": "2118371128997744848",
+   "date": "2026-11-05",
+   "ticker": "AAPL",
+   "kind": "put",
+   "contract": "Dec18 300P",
+   "expiry": "2026-12-18",
+   "strike": 300,
+   "entry": 1.96,
+   "exits": [
+    {
+     "date": "2026-11-20",
+     "price": 1.71,
+     "part": 1,
+     "post": "https://x.com/kpakcharts/status/2123863062679589223"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2118371128997744848",
+   "note": ""
+  },
+  {
+   "id": "2119808589460291835",
+   "date": "2026-11-09",
+   "ticker": "TSLA",
+   "kind": "put",
+   "contract": "Jan15 260P",
+   "expiry": "2027-01-15",
+   "strike": 260,
+   "entry": 2.65,
+   "exits": [
+    {
+     "date": "2026-11-20",
+     "price": 4.45,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2123826444576931938"
+    },
+    {
+     "date": "2026-11-20",
+     "price": 5.08,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2123838959168151756"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2119808589460291835",
+   "note": ""
+  },
+  {
+   "id": "2119829561378816425",
+   "date": "2026-11-09",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Jan15 630P",
+   "expiry": "2027-01-15",
+   "strike": 630,
+   "entry": 3.08,
+   "exits": [
+    {
+     "date": "2026-11-19",
+     "price": 6.18,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2123545337285468178"
+    },
+    {
+     "date": "2026-11-20",
+     "price": 7.7,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2123767105300619387"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2119829561378816425",
+   "note": ""
+  },
+  {
+   "id": "2123873252359462940",
+   "date": "2026-11-20",
+   "ticker": "SPXL",
+   "kind": "stock",
+   "contract": "shares",
+   "expiry": null,
+   "strike": null,
+   "entry": 204.75,
+   "exits": [
+    {
+     "date": "2026-11-23",
+     "price": 228.5,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2124873663358845285"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2123873252359462940",
+   "note": "profit stop 213 on the second half from Nov 24 ('assume I am all out if triggered')",
+   "stop_pct": 10,
+   "stop_moves": [
+    {
+     "date": "2026-11-24",
+     "level": 213
+    }
+   ],
+   "dropped": "2026-11-25"
+  },
+  {
+   "id": "2125571377000329725",
+   "date": "2026-11-25",
+   "ticker": "SPY",
+   "kind": "call",
+   "contract": "Dec31 750C",
+   "expiry": "2026-12-31",
+   "strike": 750,
+   "entry": 3.3,
+   "exits": [
+    {
+     "date": "2026-11-25",
+     "price": 4.85,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2125658587620102222"
+    },
+    {
+     "date": "2026-11-27",
+     "price": 7.55,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2126300732668158320"
+    }
+   ],
+   "post": "https://x.com/kpakcharts/status/2125571377000329725",
+   "note": ""
+  },
+  {
+   "id": "2126370615364075705",
+   "date": "2026-11-27",
+   "ticker": "AAPL",
+   "kind": "call credit spread",
+   "contract": "Jan15 365/375C (sold)",
+   "expiry": "2027-01-15",
+   "strike": 365,
+   "entry": 4.13,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2126370615364075705",
+   "note": "",
+   "strike2": 375
+  },
+  {
+   "id": "2127396883597332592",
+   "date": "2026-11-30",
+   "ticker": "AAPD",
+   "kind": "stock",
+   "contract": "shares",
+   "expiry": null,
+   "strike": null,
+   "entry": 9.61,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2127396883597332592",
+   "note": "AAPL 1x bear ETF; stop raised to breakeven Dec 3",
+   "stop_pct": 8,
+   "stop_moves": [
+    {
+     "date": "2026-12-03",
+     "level": 9.61
+    }
+   ]
+  },
+  {
+   "id": "2127751400524312629",
+   "date": "2026-12-01",
+   "ticker": "SPY",
+   "kind": "put",
+   "contract": "Jan15 640P",
+   "expiry": "2027-01-15",
+   "strike": 640,
+   "entry": 2.35,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2127751400524312629",
+   "note": ""
+  },
+  {
+   "id": "2128227551772590556",
+   "date": "2026-12-02",
+   "ticker": "TSLA",
+   "kind": "put",
+   "contract": "Jan15 330P",
+   "expiry": "2027-01-15",
+   "strike": 330,
+   "entry": 2.36,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2128227551772590556",
+   "note": ""
+  }
+ ]
+}
