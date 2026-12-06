@@ -738,6 +738,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Style:** exact levels and targets; polls. **Signal-to-noise:** high.
 - **Bias:** leans bullish and buys dips.
 - **Calls log:**
+  - 2026-12-05 (Sat pm, 15 posts): BTC sliced through his $47K bounce level, now $44K; 2018 analog: wants a dead-cat bounce, a final leg lower, then a base; BTC to start the week red (10 down weeks in a row); weekend QQQ -0.78%; SPX 6 of 7 months red (first since 2011). Outcome: the $47K level failed; the rest is open.
   - 2026-12-04 (Fri pm, 19 posts): bought IBIT at BTC sub-$49K for a dead-cat bounce (14:49 ET) → BTC hit $42K by 18:30, "baghold" (failed so far); MSFT "hold the 200dma"; NVDA $134 AH, 8% above the $124 low/200wma; SPY +8%/QQQ +11.5% off lows, gave back 1.8%/3.0% = "normal"; MSTR at Dec-1999 levels, cost basis $75,424. Outcome: IBIT call failed short-term; index view open.
   - 2026-12-04 (Fri mid, 8 posts): SPX lost the 200-day; QQQ "a little more push down" then a rally only if a 2025 analog (not 2022); BAC near an 8.5-month low; BTC $49K and 38-month lows vs QQQ; % to ATH: NVDA 77.1%, AAPL 3.9%. Outcome: open (QQQ 655.5, SPY 729.1 at 13:00).
   - 2026-12-04 (Fri am, 30 posts capped, Thu 22:02–Fri 10:05 ET): short ANT / long META at 07:29 ET → ANT -7%, META +2% by 10:02 (worked); MSFT ~$452 near 200-day, bounce watch; QQQ April-2025 analog (retrace then rally); VIX spikes on 3 of 8 Fridays since QQQ top, VIX +13% today; NVDA 3 down months, 41% CEO-exit odds; BTC near $50K; DIS multi-year highs, TGT +76% YTD.
@@ -960,6 +961,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Type:** trading educator and macro chartist (Jordan Lindsey). **Focus:** TNX/10Y, NQ, BTC/ETH. Low frequency (no posts 10/08–10/15 morning; 2 posts 10/15 midday).
 - **Style:** big-picture chart calls with self-promotion of past hits.
 - **Calls log:**
+  - 2026-12-05 (Sat, 4 posts): BTC: DCA metrics look attractive, but no capitulation wick and recovery yet, so he is waiting; "this time feels different". Outcome: open (BTC ~$41–44K).
   - 2026-12-03 (Thu mid, 3 posts): silver broke below its channel as sellers tire; a move back inside gets interesting; AI vs encryption (Moonshots podcast). Outcome: silver +5% Dec 3 (DeItaone).
   - 2026-12-01 (Tue am, 3 posts, Nov 28–30): SOXX daily falling wedge: a break above ~$140 puts $185 in play, stop $127, ~3.5:1 (posted with SOXX ~134; SOXX 143.30 on Dec 1, so triggered); a system short exited +37% before an MSCI deletion. Outcome pending: target 185 / stop 127.
   - 2026-11-26 (Thu pm, 1 post): BTC — exited on the descending-wedge breakout fade, 100% cash since $83,000. Outcome: BTC ~60.7k (brief) — the exit worked.
@@ -1208,6 +1210,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Style:** one chart plus one table per post; specific and testable; small samples. **Signal-to-noise:** medium-high. **Bias:** leans on bull-market base rates.
 - **2026-11-03 (Tue pm, 1 post, 13:36 ET):** VIX closed above 21 while the S&P stayed near its highs; SPX higher 4 weeks later in 15 of 17 cases, "good omen" for a post-midterm November rally. Outcome: open (check ~Dec 1; SPY 754.41 at the Nov 3 close).
 - **Calls log:**
+  - 2026-12-05 (Sat, 3 posts): S&P mirrors 2018's 200-DMA whipsaw before a new correction low ("now or never" for 2018 believers); NDX 50-DMA <2% from its 200-DMA, first death cross in over a year. Outcome: open (SPY 728.08 Fri close).
   - 2026-12-04 (Fri pm, 2 posts): SOX death cross, first in over a year; the last 5 times the S&P fell at least 4.8% at some point in the next 3 months (near the 11/20 lows); SPX closed the week barely negative "aligning with our weekly outlook", lost the 200-DMA. Outcome: score by ~Mar 4, 2027 (-4.8% from SPY 727.87 ≈ 693).
   - 2026-12-04 (Fri mid, 2 posts): S&P back below its 200-day; breakdown and reclaim each under 10 days; such whipsaws led to new correction lows in 4 of the last 5 cases, "warrants caution". Outcome: check vs the Nov 20 low (SPY ~690); SPY 729.14 at 13:00. Note: the Dec 3 bullish 8-day study is under pressure a day later.
   - 2026-12-03 (Thu pm, 1 post): SPY closed positive or above its open 8 straight days; 18 of 20 prior cases higher 2 months later, median +4.7%. Outcome: check ~Feb 3 (SPY 738.54 on Dec 3).
@@ -1561,9 +1564,11 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Style:** threads walking through big options prints and gamma maps; short "KEY DOWNSIDE LEVEL / balance / cross" level posts; very active (33K posts). **Signal-to-noise:** medium-high for index levels; some posts promote the platform.
 - **Reliability:** levels are concrete and checkable (e.g. "KEY DOWNSIDE LEVEL 7320, balance 7350, cross 7375"); score them like other level calls.
 - **Calls log:**
+  - 2026-12-05 (Sat, 5 posts, first read): a case study of an Apr-30 7040/7170 SPX call spread bought at $1.60 the day after the March 31 low (6530), $650K turned into $37M; doubts that 0DTE moves the underlying; "maybe THE blowoff top was just the rally after July FOMC" (skeptical of the bear story). Outcome: no levels to score.
 
 ### @kpakcharts
 - **Type:** Kpak's paid swing-trade alert account (same author as @kpak82). Added 2026-12-04. **Focus:** indices (SPY/QQQ/SPX), mega-cap leaders (AAPL, TSLA, NVDA, META, GOOGL, AMZN), sector ETFs, VIX; options alerts (calls, puts, credit spreads) and inverse/leveraged ETFs.
 - **Style:** many chart posts per day (monthly/weekly/daily) plus explicit alerts with prices ("Long $AAPD commons @ 9.61 -8% stop", "Sold $AAPL Jan15 365/375 call spread @ 4.13 credit", "Im out remaining 1/2 @ 7.55") and an "Open positions" list. **Signal-to-noise:** high for alerts, medium for charts.
 - **Reliability:** entries and exits are self-reported with prices; scored in `xfeed/kpakcharts_trades.json` (ledger) and `xfeed/kpakcharts_score.json` (results) (shown on the X page scorecard). On each run, add every new alert and exit there.
 - **Calls log:**
+  - 2026-12-05 (Sat, 3 posts): SPX daily is a "once in a year" setup (a V counter-trend rally that failed at the 5/9/20/200 EMAs, a bearish break of the 3-day box), and 7 of 10 times it brings an eventual 5–7% move; the weekly reversal is in, the monthly "anticipated scenario" played out. No new alerts. Scorecard 48 closed, 46% wins, avg -0.5%, 4 open. Outcome: score vs SPY 728.08 (5% ≈ 692).
