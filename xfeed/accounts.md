@@ -35,6 +35,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Type:** discretionary trader and educator. **Focus:** mega-cap tech, BTC, risk-management tips.
 - **Style:** short motivational and lifestyle posts, occasional breakout callouts. **Signal-to-noise:** medium-low.
 - **Calls log:**
+  - 2026-12-06 (Sun pm, 5 posts): SNDK bounce started, $160 "a dream for bulls", MU "maybe next" (no stop/timeframe); weekly outlook article; 23/5 trading a "horrible idea". Outcome: open.
   - 2026-12-06 (Sun am, 3 posts): BTC daily and weekly RSI lowest, "done killing it for now" (bottom lean); Kiyosaki sold all BTC; Saylor/Tom Lee losses. Outcome: open (BTC ~$41–44K Sat).
   - 2026-12-04 (Fri pm, 8 posts): QQQ and SPY rejected at the 21-day EMA, "headwinds for next week"; breadth deteriorated, adjust positioning; BTC -30% in December; MRNA base-breakout candidate ("round #2" after $60→$280); "awful day in tech". Bearish indexes, bullish MRNA. Outcome: open (SPY 727.87, QQQ 654.35 close).
   - 2026-12-04 (Fri am, 8 posts): 2018-vs-2026 analog (Oct top, Nov 20 low, relief rally, Dec decline); "everyone got this market wrong"; SNDK +20% Thu, targets 125 → 160. Bearish, no index levels.
@@ -386,6 +387,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Type:** subscriber day-trading room. **Focus:** intraday index and options trades.
 - **Style:** most posts locked to subscribers (daily "Weekly Open" article); occasional public trading-psychology posts and custom indicators. **Signal-to-noise:** low publicly.
 - **Calls log:**
+  - 2026-12-06 (Sun pm, 1 post): image only (not read). No calls.
   - 2026-12-04 (Fri pm, 2 posts): BTC crash compared with 2017 (nostalgia post); a sign-off post. No calls.
   - 2026-12-04 (Fri am, 3 posts): "everyone forgot we're in a downtrend" (chart); one image-only post not read; travel photo. Bearish.
   - 2026-12-03 (Thu mid, 8 posts, Dec 2–3): "buy the NASDAQ down 20%", no leverage, take profits on a bounce; QQQ market-cycle chart; BMNR "straight downside"; locked QQQ update. Outcome: QQQ +10.6% off the Nov 25 low (worked).
@@ -456,6 +458,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Type:** charting-platform brand account; chart technician plus marketing. **Focus:** pattern setups, earnings, insider buys.
 - **Style:** clean annotated charts with Fibonacci and analyst-target lines; memes; product promotion; no stops. **Signal-to-noise:** medium. **Bias:** bullish on breakouts.
 - **Calls log:**
+  - 2026-12-06 (Sun pm, 3 posts): "first look at futures" image; WMT 44x vs MU 9x earnings; promo. No calls.
   - 2026-12-06 (Sun am, 3 posts): SPY daily fib: $734 (0.5) "didn't stick", $723 (0.382 = 722.96) next; meme; product video. Outcome: score Monday (SPY AH 725.14).
   - 2026-12-04 (Fri pm, 5 posts): memory op margins (MU, SKHY ~80%) above NVDA (~70%); IPO FCF SKHY +$36.8B, ANT +$2.2B, SPCX -$9.8B; ANT passes TSLA as 10th most valuable (+66% since Nov 25); BTC <$50K; product promo. Data, no calls.
   - 2026-12-04 (Fri am, 9 posts): ORB short AMD; Anthropic to join NDX Dec 21; jobs card misprinted "-60,0000" (actual -6K); SNDK support at early-2025 highs; HACK ATHs; promos.
@@ -552,6 +555,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Style:** daily and weekly pattern calls (engulfing, channel tops, wedges, EMAs); names triggers but few price targets; argues with followers. **Signal-to-noise:** medium-high.
 - **Bias:** tends to call tops (says AMD top worked "after 20 tries"). Admits misses publicly (TSLA, 10/11).
 - **Calls log:**
+  - 2026-12-06 (Sun pm, 1 post): Sunday newsletter posted. No calls.
   - 2026-12-06 (Sun mid, 4 posts): SPCX "thin ice", bulls must step in this week; TSM up 2 weeks "in the ugliest way possible"; Trump blame joke. Outcome: open.
   - 2026-12-06 (Sun am, 6 posts): NVDA losing the weekly 200 EMA and 2-year channel → -30–40% in 2–3 months; panic needs all key charts to lose support together; MAGS daily broke its 4-day box and ascending channel, "bulls are fked"; ANT into the top 10. Outcome: open (NVDA 138.81 Fri; weekend tokens ~+6%).
   - 2026-12-04 (Fri pm, 8 posts): AAPL weekly bearish engulfing at ATH, "top likely in until proven otherwise"; TSLA short credited (jokingly) to his cat; VIX +22%; trading-psychology posts. Outcome: the bearish-week call played out (Nasdaq -2.4% Fri); AAPL call open (invalidated by a new ATH).
@@ -655,6 +659,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Type:** news, insider trades, congressional trades, flow tools. **Focus:** insider trades, Fed and macro headlines, product.
 - **Style:** "BREAKING" headlines plus heavy self-promotion (about a third of posts). **Signal-to-noise:** medium.
 - **Calls log:**
+  - 2026-12-06 (Sun pm, 11 posts): NSA weighing AI-cryptography research curbs (Reuters); DOJ no evidence on NVDA; Trump "nothing criminal"; WH "guidance" to Huang (POLITICO); F-16 hit by US jet; Schumer out 2028; Buffett trivia. News only.
   - 2026-12-04 (Fri pm, 16 posts): NVDA 10-Q delay "material weaknesses"; Huang exit odds 42% (Polymarket); Nasdaq/NYSE Arca 23-hour trading from Dec 6 21:00 ET; BTC <$1T cap, $45K, $42K; DJT $25M margin call (Reuters); Icahn below $1B; OpenAI told to prepare to operate as a public company (CNBC). News only.
   - 2026-12-04 (Fri am, 14 posts): payrolls -6K/UR 4.0% (CNBC); Huang holds $52.5M less NVDA (Fortune); JPM lev-loan defaults to 4.5% in 2027; HELOC $481B; JPM inflation-shock warning. News only.
   - 2026-12-03 (Thu pm, 13 posts): Trump (NYT): Republicans free to investigate Nvidia/Huang; BTC -14% to ~$52,859, $2.64B liquidations; Polymarket 17% quantum-breaks-BTC by end-2027; Tesla–SpaceX merger by Christmas (CNBC), Musk pay advisory vote passed; permitting law (data centers pay grid costs); Chinese-vehicle ban to 2042; pardons. News only.
@@ -743,6 +748,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Style:** exact levels and targets; polls. **Signal-to-noise:** high.
 - **Bias:** leans bullish and buys dips.
 - **Calls log:**
+  - 2026-12-06 (Sun pm, 3 posts): NVDA $144 in perps on (unsourced) government-stake rumors; futures snapshot after the open (US500 +0.08%, USTECH +0.31%); Burry on BTC panic. Outcome: score vs Monday's NVDA open.
   - 2026-12-06 (Sun mid, 4 posts): BTC $47K, "$50K retest tonight/tomorrow?", then a chart labeled "DCB" (dead-cat bounce); NVDA CEO-exit odds 11.3% within 25 days. Outcome: open.
   - 2026-12-06 (Sun am, 7 posts): weekend perps QQQ $660s vs $647 AH low ("grain of salt"); NVDA +6% off AH lows on Hyperliquid; BTC bounce on Elon "extremely safe"; 23/5 trading starts tonight. Outcome: score QQQ vs 652.06/660.7 at Monday's close.
   - 2026-12-05 (Sat pm, 15 posts): BTC sliced through his $47K bounce level, now $44K; 2018 analog: wants a dead-cat bounce, a final leg lower, then a base; BTC to start the week red (10 down weeks in a row); weekend QQQ -0.78%; SPX 6 of 7 months red (first since 2011). Outcome: the $47K level failed; the rest is open.
@@ -1013,6 +1019,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Style:** very high volume (40+ posts a day hit the cap); many political and culture posts. **Signal-to-noise:** medium-low (market posts useful).
 - **Bias:** bearish and alarmist framing.
 - **Calls log:**
+  - 2026-12-06 (Sun pm, 16 posts): hyperscaler CDS fresh wides, semis "death cross", BTIG sell the strength; MS: funds sold more hyperscalers into the bounce; staples exposure 5-yr low at record highs; funds short financials fastest in 8 yrs; NSA AI-crypto curbs. Bearish tilt, no levels.
   - 2026-12-04 (Fri pm, 53 posts, 30 read, ~13:05–18:35 ET): NVDA confirms 10-Q delay (material weaknesses, policy violations, Asian shipment probe); board probes Huang; Huang closed-door Intel testimony Dec 10; Huang odds 46%; SOX -6.4%; ORCL CDS record 400bps; BTC $45K→$43K, "algos found the stop cluster"; F-16 down near Iran (likely Iranian missile); Trump: Hormuz oil flows above pre-war. News only.
   - 2026-12-04 (Fri am, 30 posts capped, 07:49–10:05 ET): jobs -6K "4-sigma miss", FT +933K/PT -872K, native +167K/foreign -357K; 10Y 5.02% (-6 to -9bp); NVDA 10-Q delay; OpenAI revenue stall (GPT-6.2); UMich 55.7, 1Y exp 3.5%; IRGC 3 tankers hit mines; Freedom Holding SEC charges; AI productivity drag. Note: relayed Thursday's Warsh "high numbers" story, which proved wrong.
   - 2026-12-03 (Thu pm, 30 posts capped, ~14:47–18:00 ET): Trump: Warsh called, "high" job numbers projected, rates should be lower; encryption walk-back ("RSA-2048 not compromised", NSA damage control); >$2B crypto liquidations (most since 10.10); central banks buy gold, Goldman 10-to-1 upside bet; NVDA retention grants; DoorDash AI-assisted breach; California sues Kalshi; many off-topic posts. News, low S/N.
@@ -1103,6 +1110,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Style:** rule-based, posts rarely, candid about uncertainty. **Signal-to-noise:** high.
 - **2026-11-03 (Tue pm, 4 posts, 15:15–16:54 ET):** hedge funds heavily long Treasuries, history says don't follow them (contrarian bond-bearish); Maxim #40a: no style holds a permanent edge, SCHD now leads FDVV; one post unreadable (blocked); motivation post. Outcome: open (10Y 4.952% at the close).
 - **Calls log:**
+  - 2026-12-06 (Sun pm, 2 posts): shares an OddStats study as "one reason to give the bullish case the benefit of the doubt"; trade-management quote. Bullish lean, no levels.
   - 2026-12-03 (Thu mid, 11 posts): bullish case gets the "benefit of the doubt" but expects more volatility and maybe a retest of the low; Sentimentrader aggregate model still favorable; 50-week CB stocks MA would warn only when it turns down; 8wk>21wk EMA filter since 1920; investment account sits tight, trading account both ways. Outcome: pending.
   - 2026-12-01 (Tue am, 5 posts, Nov 27–Dec 1): warnings (XLK below its 200dma, money pouring into SOXL, oversold a "condition, not a signal") but looking for a small XLK trade, not a bottom pick; S&P insiders didn't panic-sell (Sentimentrader); "let the market decide". Measured, no levels.
   - 2026-11-24 (Tue am, 5 posts): "ocean of oversold signals", oversold is a condition not a buy signal (same chart post x4); Maxim #123 volatility is the enemy of discipline, step back. No level. Outcome: consistent with Tue's fade.
@@ -1217,6 +1225,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Style:** one chart plus one table per post; specific and testable; small samples. **Signal-to-noise:** medium-high. **Bias:** leans on bull-market base rates.
 - **2026-11-03 (Tue pm, 1 post, 13:36 ET):** VIX closed above 21 while the S&P stayed near its highs; SPX higher 4 weeks later in 15 of 17 cases, "good omen" for a post-midterm November rally. Outcome: open (check ~Dec 1; SPY 754.41 at the Nov 3 close).
 - **Calls log:**
+  - 2026-12-06 (Sun pm, 2 posts): no Zweig breadth thrust, but a "kinda" ZBT (10d EMA from <33% to >52.5% in 6 days); SPX higher a year later in 100% of prior cases, near-term weakness possible. Bullish, 1-yr horizon. Outcome: open (SPY 728.08 Dec 4).
   - 2026-12-06 (Sun mid, 2 posts): BTC fell >25% in 3 days for the 3rd time ever; both prior cases were the absolute bottom and SPX/NDX bottomed within 2 weeks; admits tiny sample; invalidation: BTC below the Dec 5 low. Bullish shift. Outcome: open.
   - 2026-12-05 (Sat, 3 posts): S&P mirrors 2018's 200-DMA whipsaw before a new correction low ("now or never" for 2018 believers); NDX 50-DMA <2% from its 200-DMA, first death cross in over a year. Outcome: open (SPY 728.08 Fri close).
   - 2026-12-04 (Fri pm, 2 posts): SOX death cross, first in over a year; the last 5 times the S&P fell at least 4.8% at some point in the next 3 months (near the 11/20 lows); SPX closed the week barely negative "aligning with our weekly outlook", lost the 200-DMA. Outcome: score by ~Mar 4, 2027 (-4.8% from SPY 727.87 ≈ 693).
@@ -1308,6 +1317,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Style:** clean sourced charts, high volume (~12 posts/day), viral framing. **Signal-to-noise:** medium-high for macro data.
 - **Reliability:** trade claims are self-reported after the fact (WTI long).
 - **Calls log:**
+  - 2026-12-06 (Sun pm, 5 posts): retail options premium on Citadel $6.2B/day in Nov (+$1.7B), 2nd-highest ever; NVDA "next Enron" sentiment vs DOJ "no evidence"; Eisenkot government; weekly letter. Data/news.
   - 2026-12-06 (Sun mid, 4 posts): SPY short interest ~0.5% of shares, lowest since Jan 2018 (-3.5pts since March); DOJ "no evidence" of NVDA/Huang crimes; Trump: "deflation"; 23/5 trading tonight. News/data.
   - 2026-12-06 (Sun am, 4 posts): Trump wants a "giant" cut, Fed expected to hike Wed; tokenized NVDA +6%, indicated >$140; week calendar (10Y auction Tue; Fed, AVGO, NVDA 10-Q by 17:30 ET Wed). News; NVDA >$140 open checkable Monday.
   - 2026-12-04 (Fri pm, 11 posts): NVDA statement summary (file by Dec 9, material weaknesses, no restatement); BTC daily RSI 14 (most oversold since Nov 2018), then <$42K, -20% on the day, $2B liquidated in 60 min; S&P week -0.01%; MSTR -88% from high; MMF assets record $8.5T; crypto -$2.5T since Oct 2025; China behind US gov hacks (NYT); "NVDA = Enron" narrative-flip note. News; Monday's 80% BTC<$50K odds call resolved.
@@ -1536,6 +1546,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Bias:** bullish; contrarian to "late bears".
 - **Reliability:** too early to score; calls are specific enough to track.
 - **Calls log:**
+  - 2026-12-06 (Sun pm, 3 posts): "biggest week of the year"; weekly charts "rough", daily may save it; break of last week's structure = "nasty dump" (video). Conditional, no levels in post.
   - 2026-12-06 (Sun mid, 3 posts): "max fear only leaves me one choice" (contrarian bullish; software and crypto "dead" talk); weekly outlook video, "FOMC & CPI should be INSANE". No levels in posts. Outcome: open.
   - 2026-12-04 (Fri pm, 3 posts): NQ "setting up a possible legendary FOMC trade", a "BOLD call" teased for a Sunday video; plans to automate a swing entry model. No levels yet. Outcome: check the Sunday video and FOMC Dec 9.
   - 2026-12-04 (Fri mid, 4 posts): says he was "a day early" on the QQQ dump and the week's structure played out, but he barely traded it; NQ -2.5% after an 11% peak-to-trough is not doomsday if the daily bullish FVGs hold. Promos (Skylit, group). Outcome: open.
@@ -1576,6 +1587,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Style:** threads walking through big options prints and gamma maps; short "KEY DOWNSIDE LEVEL / balance / cross" level posts; very active (33K posts). **Signal-to-noise:** medium-high for index levels; some posts promote the platform.
 - **Reliability:** levels are concrete and checkable (e.g. "KEY DOWNSIDE LEVEL 7320, balance 7350, cross 7375"); score them like other level calls.
 - **Calls log:**
+  - 2026-12-06 (Sun pm, 4 posts): 88K SPX call spreads bought Nov 23–Dec 4, all strikes above the 7,845 ATH (Dec 31 7925–8270, Jan 8 7900–8250, Feb 26 8350–8700; ~$21M premium, ~half at Dec 4 close); first buys 5K Feb-26 8450/8600 @~2.40 and 5K Dec-31 8050/8250 @~2.35; ES opened 7,300.00; Hyperliquid S&P perp Sunday-direction study. Positioning, not a call.
   - 2026-12-06 (Sun am, 3 posts): thread on a Mar-23 6k Apr-21 7175/7300 SPX call spread ($1.35, $800K, SPX 6580) worth 13x one Friday, zero by Tuesday, while a $24M lookalike was sold (take-profit lesson). No levels.
   - 2026-12-05 (Sat, 5 posts, first read): a case study of an Apr-30 7040/7170 SPX call spread bought at $1.60 the day after the March 31 low (6530), $650K turned into $37M; doubts that 0DTE moves the underlying; "maybe THE blowoff top was just the rally after July FOMC" (skeptical of the bear story). Outcome: no levels to score.
 
@@ -1584,6 +1596,7 @@ Started 2026-10-10 (first run). Revised after each digest; last revised 2026-12-
 - **Style:** many chart posts per day (monthly/weekly/daily) plus explicit alerts with prices ("Long $AAPD commons @ 9.61 -8% stop", "Sold $AAPL Jan15 365/375 call spread @ 4.13 credit", "Im out remaining 1/2 @ 7.55") and an "Open positions" list. **Signal-to-noise:** high for alerts, medium for charts.
 - **Reliability:** entries and exits are self-reported with prices; scored in `xfeed/kpakcharts_trades.json` (ledger) and `xfeed/kpakcharts_score.json` (results) (shown on the X page scorecard). On each run, add every new alert and exit there.
 - **Calls log:**
+  - 2026-12-06 (Sun pm, 9 posts): TSLA daily: double top at 4-month channel top, neg. RSI divergence, wants a break below the 3-day box/5-EMA this week (holds puts); ANT hanging man after +74% in 7 days, watch break below wedge; BRK.A weekly "a problem soon"; HGX coiled into FOMC; JPM scenario. No new alerts. Outcome: open.
   - 2026-12-06 (Sun mid, 5 posts): SPCX weekly got the anticipated move up and rejection; downside follow-through this week = major breakdown. Banned a subscriber over short-trade complaints; claims a "3 month win streak" (our scorecard: 46% win rate). No alerts. Outcome: open.
   - 2026-12-06 (Sun am, 5 posts): NVDA weekly relief bounce "could be over already" (rejected at the box backtest, back below the prior box; watch a break of the 200 EMA and 2-year channel); GOOGL daily momentum shift down, weekly box break = "big trouble"; MAGS weekly scenario; UK daily bull trap, "red week" for global indices. No alerts. Outcome: score vs Mon close (NVDA 138.81, SPY 728.08 Fri).
   - 2026-12-05 (Sat, 3 posts): SPX daily is a "once in a year" setup (a V counter-trend rally that failed at the 5/9/20/200 EMAs, a bearish break of the 3-day box), and 7 of 10 times it brings an eventual 5–7% move; the weekly reversal is in, the monthly "anticipated scenario" played out. No new alerts. Scorecard 48 closed, 46% wins, avg -0.5%, 4 open. Outcome: score vs SPY 728.08 (5% ≈ 692).
