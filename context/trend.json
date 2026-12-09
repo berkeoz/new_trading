@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-08 16:15",
+ "updated": "2026-12-09 14:52",
  "tickers": [
   {
    "symbol": "QQQ",
-   "price": 649.66,
-   "asof": "2026-12-08 15:30",
+   "price": 651.1,
+   "asof": "2026-12-09 14:30",
    "timeframes": {
     "1H": {
-     "up": 6,
+     "up": 4,
      "of": 13,
-     "label": "mixed",
+     "label": "bearish",
      "st_dir": "down",
      "st_level": 656.0,
      "st_flip": "2026-12-04 09:30"
     },
     "2H": {
-     "up": 5,
+     "up": 6,
      "of": 13,
      "label": "mixed",
      "st_dir": "down",
@@ -23,7 +23,7 @@
      "st_flip": "2026-12-04 13:30"
     },
     "4H": {
-     "up": 1,
+     "up": 2,
      "of": 13,
      "label": "bearish",
      "st_dir": "up",
@@ -47,41 +47,41 @@
      "st_flip": "2026-11-02"
     }
    },
-   "short_term": "mixed",
+   "short_term": "bearish",
    "weekly": "bearish",
    "levels": {
     "daily_supertrend": 685.84,
     "weekly_supertrend": 745.66,
-    "sma200": 684.77,
+    "sma200": 685.0,
     "high_52w": 759.66,
     "minus10": 683.69,
     "minus20": 607.73,
-    "from_high_pct": -14.5
+    "from_high_pct": -14.3
    }
   },
   {
    "symbol": "SPY",
-   "price": 724.35,
-   "asof": "2026-12-08 15:30",
+   "price": 721.88,
+   "asof": "2026-12-09 14:30",
    "timeframes": {
     "1H": {
-     "up": 5,
+     "up": 3,
      "of": 13,
-     "label": "mixed",
+     "label": "bearish",
      "st_dir": "down",
      "st_level": 728.98,
      "st_flip": "2026-12-04 09:30"
     },
     "2H": {
-     "up": 4,
+     "up": 2,
      "of": 13,
      "label": "bearish",
      "st_dir": "down",
-     "st_level": 733.34,
+     "st_level": 733.25,
      "st_flip": "2026-12-07 09:30"
     },
     "4H": {
-     "up": 2,
+     "up": 1,
      "of": 13,
      "label": "bearish",
      "st_dir": "up",
@@ -97,7 +97,7 @@
      "st_flip": "2026-10-30"
     },
     "1W": {
-     "up": 3,
+     "up": 2,
      "of": 13,
      "label": "bearish",
      "st_dir": "down",
@@ -110,20 +110,20 @@
    "levels": {
     "daily_supertrend": 747.57,
     "weekly_supertrend": 792.1,
-    "sma200": 732.84,
+    "sma200": 733.04,
     "high_52w": 779.09,
     "minus10": 701.18,
     "minus20": 623.27,
-    "from_high_pct": -7.0
+    "from_high_pct": -7.3
    }
   },
   {
    "symbol": "SOXX",
-   "price": 130.94,
-   "asof": "2026-12-08 15:30",
+   "price": 133.96,
+   "asof": "2026-12-09 14:30",
    "timeframes": {
     "1H": {
-     "up": 5,
+     "up": 6,
      "of": 13,
      "label": "mixed",
      "st_dir": "down",
@@ -131,15 +131,15 @@
      "st_flip": "2026-12-04 09:30"
     },
     "2H": {
-     "up": 1,
+     "up": 5,
      "of": 13,
-     "label": "bearish",
+     "label": "mixed",
      "st_dir": "down",
      "st_level": 138.98,
      "st_flip": "2026-12-07 09:30"
     },
     "4H": {
-     "up": 1,
+     "up": 2,
      "of": 13,
      "label": "bearish",
      "st_dir": "up",
@@ -159,26 +159,26 @@
      "of": 13,
      "label": "bearish",
      "st_dir": "down",
-     "st_level": 185.01,
+     "st_level": 185.56,
      "st_flip": "2026-10-26"
     }
    },
-   "short_term": "bearish",
+   "short_term": "mixed",
    "weekly": "bearish",
    "levels": {
     "daily_supertrend": 155.2,
-    "weekly_supertrend": 185.01,
-    "sma200": 161.88,
+    "weekly_supertrend": 185.56,
+    "sma200": 161.94,
     "high_52w": 218.19,
     "minus10": 196.37,
     "minus20": 174.56,
-    "from_high_pct": -40.0
+    "from_high_pct": -38.6
    }
   }
  ],
  "bear": {
-  "state": "Bull",
-  "signs_on": 2,
+  "state": "Caution",
+  "signs_on": 3,
   "signs_total": 10,
   "drawdown_pct": -7.4
  }

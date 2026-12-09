@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-07",
- "updated": "2026-12-08 16:16",
- "state": "Bull",
- "signs_on": 2,
+ "asof": "2026-12-09",
+ "updated": "2026-12-09 14:55",
+ "state": "Caution",
+ "signs_on": 3,
  "signs_total": 10,
  "signs": [
   {
    "key": "below200",
    "label": "SPY below its 200-day average",
    "on": true,
-   "detail": "SPY 721.14 vs 200-day 732.61"
+   "detail": "SPY 721.62 vs 200-day 733.04"
   },
   {
    "key": "ma200_falling",
@@ -33,7 +33,7 @@
    "key": "mom12",
    "label": "12-month return negative",
    "on": false,
-   "detail": "12-month return +6.5%"
+   "detail": "12-month return +6.7%"
   },
   {
    "key": "dd10",
@@ -50,7 +50,7 @@
   {
    "key": "dow",
    "label": "Dow Industrials and Transports both below 200-day",
-   "on": false,
+   "on": true,
    "detail": ""
   },
   {
@@ -69,14 +69,6 @@
  "drawdown_pct": -7.4,
  "history": [
   [
-   "2024-11-08",
-   1
-  ],
-  [
-   "2024-11-11",
-   1
-  ],
-  [
    "2024-11-12",
    1
   ],
@@ -2147,18 +2139,18 @@
   [
    "2026-12-07",
    2
+  ],
+  [
+   "2026-12-08",
+   3
+  ],
+  [
+   "2026-12-09",
+   3
   ]
  ],
  "state_history": [
   [
-   "2024-11-08",
-   "Bull"
-  ],
-  [
-   "2024-11-11",
-   "Bull"
-  ],
-  [
    "2024-11-12",
    "Bull"
   ],
@@ -4229,18 +4221,26 @@
   [
    "2026-12-07",
    "Bull"
+  ],
+  [
+   "2026-12-08",
+   "Caution"
+  ],
+  [
+   "2026-12-09",
+   "Caution"
   ]
  ],
  "test": {
   "by_state": {
    "Bull": {
     "days_pct": 76.4,
-    "fwd6_avg": 6.1,
+    "fwd6_avg": 6.0,
     "fwd6_up_pct": 79,
     "worst6_avg": -5.5
    },
    "Caution": {
-    "days_pct": 2.9,
+    "days_pct": 3.0,
     "fwd6_avg": 12.5,
     "fwd6_up_pct": 82,
     "worst6_avg": -6.2
