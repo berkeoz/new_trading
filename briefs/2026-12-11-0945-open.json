@@ -1,0 +1,3069 @@
+{
+ "session": "open",
+ "title": "Opening brief \u2014 Fri Dec 11, 2026 09:45 ET",
+ "generated_et": "2026-12-11 09:45",
+ "context": [
+  {
+   "symbol": "ES=F",
+   "label": "S&P 500 futures",
+   "group": "Futures",
+   "kind": "price",
+   "last": 7061.0,
+   "date": "2026-12-11",
+   "chg_1d": 0.11,
+   "chg_5d": -3.34,
+   "chg_1m": -7.58,
+   "chg_3m": -7.4,
+   "chg_6m": -5.03,
+   "chg_1y": 2.46,
+   "unit": "%",
+   "range_3m": [
+    6935.0,
+    7874.0
+   ]
+  },
+  {
+   "symbol": "NQ=F",
+   "label": "Nasdaq 100 futures",
+   "group": "Futures",
+   "kind": "price",
+   "last": 26062.75,
+   "date": "2026-12-11",
+   "chg_1d": 0.18,
+   "chg_5d": -3.25,
+   "chg_1m": -8.47,
+   "chg_3m": -10.6,
+   "chg_6m": -12.13,
+   "chg_1y": 1.03,
+   "unit": "%",
+   "range_3m": [
+    25126.5,
+    31483.25
+   ]
+  },
+  {
+   "symbol": "^VIX",
+   "label": "VIX",
+   "group": "Volatility",
+   "kind": "level",
+   "last": 26.06,
+   "date": "2026-12-11",
+   "chg_1d": -0.65,
+   "chg_5d": 20.26,
+   "chg_1m": 39.36,
+   "chg_3m": 51.51,
+   "chg_6m": 58.81,
+   "chg_1y": 57.94,
+   "unit": "%",
+   "range_3m": [
+    14.21,
+    35.89
+   ]
+  },
+  {
+   "symbol": "^VIX9D",
+   "label": "VIX 9-day",
+   "group": "Volatility",
+   "kind": "level",
+   "last": 28.34,
+   "date": "2026-12-10",
+   "chg_1d": 30.66,
+   "chg_5d": 57.53,
+   "chg_1m": 52.86,
+   "chg_3m": 95.85,
+   "chg_6m": 37.17,
+   "chg_1y": 73.87,
+   "unit": "%",
+   "range_3m": [
+    11.26,
+    40.72
+   ]
+  },
+  {
+   "symbol": "^IRX",
+   "label": "US 13-week T-bill",
+   "group": "Rates",
+   "kind": "yield",
+   "last": 4.232,
+   "date": "2026-12-11",
+   "chg_1d": -0.8,
+   "chg_5d": 1.4,
+   "chg_1m": 11.7,
+   "chg_3m": 29.7,
+   "chg_6m": 61.4,
+   "chg_1y": 63.9,
+   "unit": "bp",
+   "range_3m": [
+    3.96,
+    4.25
+   ]
+  },
+  {
+   "symbol": "^FVX",
+   "label": "US 5Y yield",
+   "group": "Rates",
+   "kind": "yield",
+   "last": 4.71,
+   "date": "2026-12-11",
+   "chg_1d": -6.5,
+   "chg_5d": -14.9,
+   "chg_1m": -11.7,
+   "chg_3m": -8.0,
+   "chg_6m": 49.7,
+   "chg_1y": 95.3,
+   "unit": "bp",
+   "range_3m": [
+    4.61,
+    5.09
+   ]
+  },
+  {
+   "symbol": "^TNX",
+   "label": "US 10Y yield",
+   "group": "Rates",
+   "kind": "yield",
+   "last": 4.875,
+   "date": "2026-12-11",
+   "chg_1d": -5.4,
+   "chg_5d": -14.7,
+   "chg_1m": -12.3,
+   "chg_3m": -8.6,
+   "chg_6m": 38.8,
+   "chg_1y": 71.1,
+   "unit": "bp",
+   "range_3m": [
+    4.84,
+    5.31
+   ]
+  },
+  {
+   "symbol": "^TYX",
+   "label": "US 30Y yield",
+   "group": "Rates",
+   "kind": "yield",
+   "last": 5.27,
+   "date": "2026-12-11",
+   "chg_1d": -3.3,
+   "chg_5d": -10.8,
+   "chg_1m": -8.6,
+   "chg_3m": -5.9,
+   "chg_6m": 29.5,
+   "chg_1y": 47.3,
+   "unit": "bp",
+   "range_3m": [
+    5.24,
+    5.66
+   ]
+  },
+  {
+   "symbol": "TLT",
+   "label": "20+Y Treasury ETF",
+   "group": "Rates",
+   "kind": "price",
+   "last": 81.82,
+   "date": "2026-12-11",
+   "chg_1d": 0.33,
+   "chg_5d": 1.63,
+   "chg_1m": 1.52,
+   "chg_3m": 2.34,
+   "chg_6m": -2.31,
+   "chg_1y": -2.95,
+   "unit": "%",
+   "range_3m": [
+    76.48,
+    81.91
+   ]
+  },
+  {
+   "symbol": "HYG",
+   "label": "High-yield bond ETF",
+   "group": "Credit",
+   "kind": "price",
+   "last": 76.04,
+   "date": "2026-12-11",
+   "chg_1d": 0.11,
+   "chg_5d": -0.41,
+   "chg_1m": -1.19,
+   "chg_3m": -1.73,
+   "chg_6m": -2.01,
+   "chg_1y": -0.05,
+   "unit": "%",
+   "range_3m": [
+    75.94,
+    77.56
+   ]
+  },
+  {
+   "symbol": "DX-Y.NYB",
+   "label": "US dollar index",
+   "group": "FX",
+   "kind": "price",
+   "last": 105.32,
+   "date": "2026-12-11",
+   "chg_1d": -0.33,
+   "chg_5d": 0.4,
+   "chg_1m": 2.35,
+   "chg_3m": 5.9,
+   "chg_6m": 5.59,
+   "chg_1y": 6.61,
+   "unit": "%",
+   "range_3m": [
+    99.65,
+    105.67
+   ]
+  },
+  {
+   "symbol": "CL=F",
+   "label": "WTI crude oil",
+   "group": "Commodities",
+   "kind": "price",
+   "last": 76.92,
+   "date": "2026-12-11",
+   "chg_1d": -6.09,
+   "chg_5d": -7.49,
+   "chg_1m": -11.11,
+   "chg_3m": -24.13,
+   "chg_6m": -9.38,
+   "chg_1y": 31.58,
+   "unit": "%",
+   "range_3m": [
+    76.92,
+    105.83
+   ]
+  },
+  {
+   "symbol": "BZ=F",
+   "label": "Brent crude oil",
+   "group": "Commodities",
+   "kind": "price",
+   "last": 82.86,
+   "date": "2026-12-11",
+   "chg_1d": -8.12,
+   "chg_5d": -9.57,
+   "chg_1m": -10.67,
+   "chg_3m": -21.59,
+   "chg_6m": -5.12,
+   "chg_1y": 33.19,
+   "unit": "%",
+   "range_3m": [
+    82.86,
+    117.64
+   ]
+  },
+  {
+   "symbol": "GC=F",
+   "label": "Gold",
+   "group": "Commodities",
+   "kind": "price",
+   "last": 3740.9,
+   "date": "2026-12-11",
+   "chg_1d": -0.13,
+   "chg_5d": -1.12,
+   "chg_1m": -6.49,
+   "chg_3m": -14.04,
+   "chg_6m": -11.75,
+   "chg_1y": -11.45,
+   "unit": "%",
+   "range_3m": [
+    3515.4,
+    4424.9
+   ]
+  },
+  {
+   "symbol": "BTC-USD",
+   "label": "Bitcoin",
+   "group": "Crypto",
+   "kind": "price",
+   "last": 45895.12,
+   "date": "2026-12-11",
+   "chg_1d": -2.09,
+   "chg_5d": -1.11,
+   "chg_1m": -21.95,
+   "chg_3m": -44.4,
+   "chg_6m": -29.26,
+   "chg_1y": -31.43,
+   "unit": "%",
+   "range_3m": [
+    43018.34,
+    84011.97
+   ]
+  },
+  {
+   "symbol": "ETH-USD",
+   "label": "Ether",
+   "group": "Crypto",
+   "kind": "price",
+   "last": 1419.3,
+   "date": "2026-12-11",
+   "chg_1d": -1.99,
+   "chg_5d": -0.84,
+   "chg_1m": -12.36,
+   "chg_3m": -42.9,
+   "chg_6m": -25.82,
+   "chg_1y": -30.88,
+   "unit": "%",
+   "range_3m": [
+    1327.89,
+    2534.7
+   ]
+  }
+ ],
+ "sectors": [
+  {
+   "symbol": "XLK",
+   "label": "Technology",
+   "last": 153.86,
+   "date": "2026-12-11",
+   "chg_1d": -0.22,
+   "chg_5d": -4.32,
+   "chg_1m": -11.76,
+   "chg_3m": -16.41,
+   "chg_6m": -16.55,
+   "chg_1y": 3.98,
+   "vs_spy_1d": -0.12,
+   "vs_spy_5d": -0.85,
+   "vs_spy_1m": -4.25,
+   "vs_spy_3m": -9.0,
+   "vs_spy_6m": -11.78,
+   "vs_spy_1y": 0.67
+  },
+  {
+   "symbol": "SMH",
+   "label": "Semiconductors",
+   "last": 415.78,
+   "date": "2026-12-11",
+   "chg_1d": 0.55,
+   "chg_5d": -5.67,
+   "chg_1m": -17.99,
+   "chg_3m": -23.22,
+   "chg_6m": -32.93,
+   "chg_1y": 11.49,
+   "vs_spy_1d": 0.65,
+   "vs_spy_5d": -2.2,
+   "vs_spy_1m": -10.48,
+   "vs_spy_3m": -15.81,
+   "vs_spy_6m": -28.16,
+   "vs_spy_1y": 8.18
+  },
+  {
+   "symbol": "XLC",
+   "label": "Communication services (telecom, media)",
+   "last": 109.74,
+   "date": "2026-12-11",
+   "chg_1d": 0.19,
+   "chg_5d": 1.58,
+   "chg_1m": 1.05,
+   "chg_3m": -4.32,
+   "chg_6m": -1.13,
+   "chg_1y": -5.1,
+   "vs_spy_1d": 0.29,
+   "vs_spy_5d": 5.05,
+   "vs_spy_1m": 8.56,
+   "vs_spy_3m": 3.09,
+   "vs_spy_6m": 3.64,
+   "vs_spy_1y": -8.41
+  },
+  {
+   "symbol": "XLY",
+   "label": "Consumer discretionary",
+   "last": 115.55,
+   "date": "2026-12-11",
+   "chg_1d": 1.04,
+   "chg_5d": -3.67,
+   "chg_1m": -4.5,
+   "chg_3m": 2.62,
+   "chg_6m": -0.48,
+   "chg_1y": -2.68,
+   "vs_spy_1d": 1.14,
+   "vs_spy_5d": -0.2,
+   "vs_spy_1m": 3.01,
+   "vs_spy_3m": 10.03,
+   "vs_spy_6m": 4.29,
+   "vs_spy_1y": -5.99
+  },
+  {
+   "symbol": "XLP",
+   "label": "Consumer staples",
+   "last": 90.63,
+   "date": "2026-12-11",
+   "chg_1d": 0.8,
+   "chg_5d": -2.15,
+   "chg_1m": -0.9,
+   "chg_3m": 8.06,
+   "chg_6m": 7.04,
+   "chg_1y": 19.05,
+   "vs_spy_1d": 0.9,
+   "vs_spy_5d": 1.32,
+   "vs_spy_1m": 6.61,
+   "vs_spy_3m": 15.47,
+   "vs_spy_6m": 11.81,
+   "vs_spy_1y": 15.74
+  },
+  {
+   "symbol": "XLF",
+   "label": "Financials",
+   "last": 54.44,
+   "date": "2026-12-11",
+   "chg_1d": -0.43,
+   "chg_5d": -3.57,
+   "chg_1m": -7.16,
+   "chg_3m": -4.21,
+   "chg_6m": 2.77,
+   "chg_1y": 2.6,
+   "vs_spy_1d": -0.33,
+   "vs_spy_5d": -0.1,
+   "vs_spy_1m": 0.35,
+   "vs_spy_3m": 3.2,
+   "vs_spy_6m": 7.54,
+   "vs_spy_1y": -0.71
+  },
+  {
+   "symbol": "KRE",
+   "label": "Regional banks",
+   "last": 62.78,
+   "date": "2026-12-11",
+   "chg_1d": -1.53,
+   "chg_5d": -5.98,
+   "chg_1m": -13.95,
+   "chg_3m": -14.81,
+   "chg_6m": -13.5,
+   "chg_1y": -4.15,
+   "vs_spy_1d": -1.43,
+   "vs_spy_5d": -2.51,
+   "vs_spy_1m": -6.44,
+   "vs_spy_3m": -7.4,
+   "vs_spy_6m": -8.73,
+   "vs_spy_1y": -7.46
+  },
+  {
+   "symbol": "XLV",
+   "label": "Health care",
+   "last": 180.2,
+   "date": "2026-12-11",
+   "chg_1d": 0.31,
+   "chg_5d": -2.79,
+   "chg_1m": -4.63,
+   "chg_3m": 7.83,
+   "chg_6m": 18.12,
+   "chg_1y": 20.42,
+   "vs_spy_1d": 0.41,
+   "vs_spy_5d": 0.68,
+   "vs_spy_1m": 2.88,
+   "vs_spy_3m": 15.24,
+   "vs_spy_6m": 22.89,
+   "vs_spy_1y": 17.11
+  },
+  {
+   "symbol": "XLI",
+   "label": "Industrials",
+   "last": 163.36,
+   "date": "2026-12-11",
+   "chg_1d": 0.55,
+   "chg_5d": -4.27,
+   "chg_1m": -4.45,
+   "chg_3m": -3.61,
+   "chg_6m": -6.8,
+   "chg_1y": 5.87,
+   "vs_spy_1d": 0.65,
+   "vs_spy_5d": -0.8,
+   "vs_spy_1m": 3.06,
+   "vs_spy_3m": 3.8,
+   "vs_spy_6m": -2.03,
+   "vs_spy_1y": 2.56
+  },
+  {
+   "symbol": "IYT",
+   "label": "Transportation",
+   "last": 79.31,
+   "date": "2026-12-11",
+   "chg_1d": 0.93,
+   "chg_5d": -5.49,
+   "chg_1m": -6.13,
+   "chg_3m": -3.81,
+   "chg_6m": -7.95,
+   "chg_1y": 5.6,
+   "vs_spy_1d": 1.03,
+   "vs_spy_5d": -2.02,
+   "vs_spy_1m": 1.38,
+   "vs_spy_3m": 3.6,
+   "vs_spy_6m": -3.18,
+   "vs_spy_1y": 2.29
+  },
+  {
+   "symbol": "XLE",
+   "label": "Energy",
+   "last": 59.21,
+   "date": "2026-12-11",
+   "chg_1d": -4.18,
+   "chg_5d": -5.88,
+   "chg_1m": -6.56,
+   "chg_3m": -7.7,
+   "chg_6m": 4.24,
+   "chg_1y": 31.87,
+   "vs_spy_1d": -4.08,
+   "vs_spy_5d": -2.41,
+   "vs_spy_1m": 0.95,
+   "vs_spy_3m": -0.29,
+   "vs_spy_6m": 9.01,
+   "vs_spy_1y": 28.56
+  },
+  {
+   "symbol": "XLB",
+   "label": "Materials",
+   "last": 50.24,
+   "date": "2026-12-11",
+   "chg_1d": 0.99,
+   "chg_5d": -4.46,
+   "chg_1m": -5.23,
+   "chg_3m": -0.03,
+   "chg_6m": -2.9,
+   "chg_1y": 15.63,
+   "vs_spy_1d": 1.09,
+   "vs_spy_5d": -0.99,
+   "vs_spy_1m": 2.28,
+   "vs_spy_3m": 7.38,
+   "vs_spy_6m": 1.87,
+   "vs_spy_1y": 12.32
+  },
+  {
+   "symbol": "XLRE",
+   "label": "Real estate",
+   "last": 43.62,
+   "date": "2026-12-11",
+   "chg_1d": 0.56,
+   "chg_5d": -1.68,
+   "chg_1m": -2.19,
+   "chg_3m": 2.0,
+   "chg_6m": -2.19,
+   "chg_1y": 11.27,
+   "vs_spy_1d": 0.66,
+   "vs_spy_5d": 1.79,
+   "vs_spy_1m": 5.32,
+   "vs_spy_3m": 9.41,
+   "vs_spy_6m": 2.58,
+   "vs_spy_1y": 7.96
+  },
+  {
+   "symbol": "XLU",
+   "label": "Utilities",
+   "last": 42.99,
+   "date": "2026-12-11",
+   "chg_1d": 0.24,
+   "chg_5d": -3.21,
+   "chg_1m": -1.91,
+   "chg_3m": 3.54,
+   "chg_6m": -2.14,
+   "chg_1y": 3.47,
+   "vs_spy_1d": 0.34,
+   "vs_spy_5d": 0.26,
+   "vs_spy_1m": 5.6,
+   "vs_spy_3m": 10.95,
+   "vs_spy_6m": 2.63,
+   "vs_spy_1y": 0.16
+  },
+  {
+   "symbol": "ITB",
+   "label": "Homebuilders",
+   "last": 92.94,
+   "date": "2026-12-11",
+   "chg_1d": 2.26,
+   "chg_5d": -2.48,
+   "chg_1m": -2.62,
+   "chg_3m": 4.09,
+   "chg_6m": -3.16,
+   "chg_1y": -7.78,
+   "vs_spy_1d": 2.36,
+   "vs_spy_5d": 0.99,
+   "vs_spy_1m": 4.89,
+   "vs_spy_3m": 11.5,
+   "vs_spy_6m": 1.61,
+   "vs_spy_1y": -11.09
+  },
+  {
+   "symbol": "IWM",
+   "label": "Small caps (Russell 2000)",
+   "last": 263.22,
+   "date": "2026-12-11",
+   "chg_1d": -0.34,
+   "chg_5d": -4.56,
+   "chg_1m": -7.02,
+   "chg_3m": -8.34,
+   "chg_6m": -9.7,
+   "chg_1y": 4.35,
+   "vs_spy_1d": -0.24,
+   "vs_spy_5d": -1.09,
+   "vs_spy_1m": 0.49,
+   "vs_spy_3m": -0.93,
+   "vs_spy_6m": -4.93,
+   "vs_spy_1y": 1.04
+  }
+ ],
+ "tickers": [
+  {
+   "symbol": "QQQ",
+   "last_close": 632.4,
+   "last_close_date": "2026-12-11",
+   "prev_close": 632.6,
+   "change_1d_pct": -0.03,
+   "change_5d_pct": -3.36,
+   "change_1m_pct": -8.4,
+   "high_52w": 762.86,
+   "low_52w": 554.41,
+   "live": {
+    "price": 632.47,
+    "time_et": "2026-12-11 09:45"
+   },
+   "daily": {
+    "score": -0.64,
+    "score_5_bars_ago": -0.45,
+    "verdict": "Bearish",
+    "mas": {
+     "EMA9": {
+      "value": 646.48,
+      "price_vs_pct": -2.18,
+      "slope_5_bars_pct": -1.84
+     },
+     "EMA21": {
+      "value": 656.1,
+      "price_vs_pct": -3.61,
+      "slope_5_bars_pct": -1.32
+     },
+     "SMA50": {
+      "value": 688.53,
+      "price_vs_pct": -8.15,
+      "slope_5_bars_pct": -1.4
+     },
+     "SMA200": {
+      "value": 685.23,
+      "price_vs_pct": -7.71,
+      "slope_5_bars_pct": 0.13
+     }
+    },
+    "not_scored": {
+     "WMA20": {
+      "value": 649.14,
+      "price_vs_pct": -2.58,
+      "slope_5_bars_pct": -1.08
+     },
+     "HMA55": {
+      "value": 635.25,
+      "price_vs_pct": -0.45,
+      "slope_5_bars_pct": -0.44,
+      "last_turn": {
+       "direction": "down",
+       "when": "2026-10-16",
+       "bars_ago": 39
+      }
+     }
+    },
+    "rsi14": 40.0,
+    "rsi14_5_bars_ago": 45.2,
+    "macd": {
+     "line": -11.515,
+     "signal": -11.758,
+     "hist": 0.243,
+     "hist_prev": 1.057,
+     "last_cross": {
+      "when": "2026-11-30",
+      "type": "bullish",
+      "bars_ago": 9
+     }
+    }
+   },
+   "levels": {
+    "supports": [
+     {
+      "price": 629.67,
+      "what": "horizontal level (5 touches)",
+      "distance_pct": -0.43
+     },
+     {
+      "price": 617.92,
+      "what": "parallel channel (rising) lower line",
+      "distance_pct": -2.29
+     },
+     {
+      "price": 608.8,
+      "what": "parallel channel (horizontal) lower line",
+      "distance_pct": -3.73
+     },
+     {
+      "price": 596.65,
+      "what": "falling support trendline",
+      "distance_pct": -5.65
+     }
+    ],
+    "resistances": [
+     {
+      "price": 644.07,
+      "what": "anchored VWAP from 6-month low (2026-11-20)",
+      "distance_pct": 1.85
+     },
+     {
+      "price": 649.92,
+      "what": "anchored VWAP from last swing low (2026-11-25)",
+      "distance_pct": 2.77
+     },
+     {
+      "price": 650.94,
+      "what": "anchored VWAP from last swing high (2026-12-03)",
+      "distance_pct": 2.93
+     },
+     {
+      "price": 656.1,
+      "what": "EMA21",
+      "distance_pct": 3.75
+     },
+     {
+      "price": 657.43,
+      "what": "bearish FVG 657.43-663.42 (2026-12-04, partly filled) bottom",
+      "distance_pct": 3.96
+     },
+     {
+      "price": 676.49,
+      "what": "bearish FVG 676.49-679.83 (2026-11-13, partly filled) bottom",
+      "distance_pct": 6.97
+     }
+    ]
+   },
+   "fvgs": [
+    {
+     "type": "bearish",
+     "date": "2026-10-29\u21922026-10-30",
+     "low": 701.45,
+     "high": 720.3,
+     "orig_low": 698.63,
+     "orig_high": 720.3,
+     "size_atr": 1.7,
+     "status": "partly filled"
+    },
+    {
+     "type": "bearish",
+     "date": "2026-11-13",
+     "low": 676.49,
+     "high": 679.83,
+     "orig_low": 672.15,
+     "orig_high": 679.83,
+     "size_atr": 0.4,
+     "status": "partly filled"
+    },
+    {
+     "type": "bearish",
+     "date": "2026-12-04",
+     "low": 657.43,
+     "high": 663.42,
+     "orig_low": 648.66,
+     "orig_high": 663.42,
+     "size_atr": 0.7,
+     "status": "partly filled"
+    }
+   ],
+   "read30": {
+    "bars": 30,
+    "from": "2026-10-30",
+    "verdict": "Bearish",
+    "score": -3,
+    "positives": 5,
+    "negatives": 8,
+    "observations": [
+     {
+      "sign": -1,
+      "text": "-11.6% over the last 30 days; closed in the lower third of its 606.23-701.45 range",
+      "kind": "performance"
+     },
+     {
+      "sign": 1,
+      "text": "higher highs and higher lows (low 607.74 \u2192 631.66 on 2026-12-10): uptrend structure intact",
+      "kind": "structure"
+     },
+     {
+      "sign": -1,
+      "text": "made a lower low (606.23) below the previous 30-day low 701.16",
+      "kind": "structure"
+     },
+     {
+      "sign": -1,
+      "text": "gap down on 2026-10-30 (-2.5%, volume 2.3x average), still unfilled \u2192 sellers in control",
+      "kind": "gap"
+     },
+     {
+      "sign": 0,
+      "text": "2 other gaps on normal volume already filled",
+      "kind": "gap"
+     },
+     {
+      "sign": -1,
+      "text": "unfilled bearish fair value gap above at 657.43-663.42 (from 2026-12-04, partly filled) \u2192 resistance / magnet",
+      "kind": "gap"
+     },
+     {
+      "sign": -1,
+      "text": "more volume on down days than up days (1.6x): distribution",
+      "kind": "volume"
+     },
+     {
+      "sign": -1,
+      "text": "heaviest volume on 2026-11-20 (2.6x average) was an down day (-5.7%)",
+      "kind": "volume"
+     },
+     {
+      "sign": 0,
+      "text": "Parallel channel (horizontal) (2026-06-03 \u2192 2026-11-25): active",
+      "kind": "formation"
+     },
+     {
+      "sign": 1,
+      "text": "Parallel channel (rising) (2025-03-25 \u2192 2026-11-25): active",
+      "kind": "formation"
+     },
+     {
+      "sign": 1,
+      "text": "Selling capitulation on 2026-11-20, confirmed 2026-11-24 (turning point)",
+      "kind": "volume"
+     },
+     {
+      "sign": -1,
+      "text": "Bearish engulfing on 2026-11-12, confirmed 2026-11-16",
+      "kind": "candle"
+     },
+     {
+      "sign": 1,
+      "text": "Selling capitulation on 2026-11-05, confirmed 2026-11-11 (turning point)",
+      "kind": "volume"
+     },
+     {
+      "sign": 1,
+      "text": "Morning star on 2026-11-05, confirmed 2026-11-11",
+      "kind": "candle"
+     },
+     {
+      "sign": -1,
+      "text": "price below the 21-day EMA (656.10) and below the 50-day average (688.53)",
+      "kind": "trend"
+     }
+    ]
+   },
+   "templates": {
+    "minervini": {
+     "passed": 3,
+     "of": 7,
+     "rules": [
+      {
+       "rule": "Price above the 150- and 200-day averages",
+       "ok": false
+      },
+      {
+       "rule": "150-day average above the 200-day",
+       "ok": true
+      },
+      {
+       "rule": "200-day average rising vs a month ago",
+       "ok": true
+      },
+      {
+       "rule": "50-day average above the 150- and 200-day",
+       "ok": false
+      },
+      {
+       "rule": "Price above the 50-day average",
+       "ok": false
+      },
+      {
+       "rule": "At least 25% above the 52-week low (554.41)",
+       "ok": false
+      },
+      {
+       "rule": "Within 25% of the 52-week high (762.86)",
+       "ok": true
+      }
+     ]
+    },
+    "weinstein": {
+     "stage": 1,
+     "text": "Stage 1 (basing: flat 30-week average)",
+     "slope_pct": -0.16
+    },
+    "qullamaggie": {
+     "setup": false,
+     "breakout_today": false,
+     "checks": [
+      {
+       "rule": "Prior move of 30%+ in the last 1-3 months (+7%)",
+       "ok": false
+      },
+      {
+       "rule": "Tight 10-day range (6.9% = 2.5x ATR, wants <= 3x)",
+       "ok": true
+      },
+      {
+       "rule": "Within 10% of the 3-month high",
+       "ok": false
+      },
+      {
+       "rule": "Above the 10- and 20-day EMAs, 20-day rising",
+       "ok": false
+      },
+      {
+       "rule": "Volume drying up in the consolidation",
+       "ok": false
+      }
+     ]
+    }
+   },
+   "assessment": {
+    "verdict": "Warning",
+    "why": "trend is breaking: below the 50-day average",
+    "good": 4,
+    "bad": 2,
+    "checks": [
+     {
+      "group": "Market",
+      "name": "Market regime",
+      "status": "bad",
+      "detail": "RISK-OFF: SPY -4.2% vs its 200-day average (rising)"
+     },
+     {
+      "group": "Trend",
+      "name": "Moving-average stack",
+      "status": "neutral",
+      "detail": "price 632.40 \u00b7 SMA50 688.53 \u00b7 SMA200 685.23 (mixed)"
+     },
+     {
+      "group": "Trend",
+      "name": "200-day average direction",
+      "status": "good",
+      "detail": "rising +0.6% over 20 days"
+     },
+     {
+      "group": "Trend",
+      "name": "Weinstein stage",
+      "status": "neutral",
+      "detail": "Stage 1 (basing: flat 30-week average)"
+     },
+     {
+      "group": "Trend",
+      "name": "Minervini trend template",
+      "status": "bad",
+      "detail": "3/7 rules pass"
+     },
+     {
+      "group": "Entry",
+      "name": "Distance from the 21-day average",
+      "status": "neutral",
+      "detail": "-2.3 ATR from EMA21 656.10"
+     },
+     {
+      "group": "Entry",
+      "name": "Nearest support",
+      "status": "good",
+      "detail": "629.67 (-0.4%, 0.3 ATR below)"
+     },
+     {
+      "group": "Momentum",
+      "name": "RSI 14",
+      "status": "neutral",
+      "detail": "40"
+     },
+     {
+      "group": "Momentum",
+      "name": "MACD histogram",
+      "status": "neutral",
+      "detail": "+0.24 (falling)"
+     },
+     {
+      "group": "Momentum",
+      "name": "WaveTrend cross",
+      "status": "neutral",
+      "detail": "bearish cross 4 bars ago in the middle (WT2 -25.8)"
+     },
+     {
+      "group": "Volume",
+      "name": "Last bar volume",
+      "status": "neutral",
+      "detail": "0.1x the 20-day average on a down day"
+     },
+     {
+      "group": "Patterns",
+      "name": "Open chart patterns",
+      "status": "good",
+      "detail": "1 bullish / 0 bearish open"
+     },
+     {
+      "group": "Risk",
+      "name": "Reward / risk",
+      "status": "good",
+      "detail": "stop 624.55 (-1.2%) \u00b7 target 698.97 (+10.5%) \u00b7 8.5 : 1"
+     }
+    ],
+    "features": {
+     "price": 632.4,
+     "ema21": 656.1012,
+     "sma50": 688.5334,
+     "sma200": 685.2287,
+     "s200_rising": true,
+     "stage": 1,
+     "rsi": 40.0458,
+     "h0": 0.2435,
+     "h1": 1.0568,
+     "ext": -2.3135,
+     "rr": 8.4776,
+     "good": 4,
+     "bad": 2,
+     "capit": false,
+     "ob_sell": false,
+     "n_alert": 4,
+     "risk_on": false,
+     "sup": 629.67
+    },
+    "sell_checks": [
+     {
+      "name": "Trailing stop (3 ATR below the 22-day high)",
+      "status": "alert",
+      "detail": "stop 664.84 (high 695.57); price is 4.9% below it"
+     },
+     {
+      "name": "Close below the 21-day average",
+      "status": "alert",
+      "detail": "EMA21 656.10 \u2014 short-term trend lost"
+     },
+     {
+      "name": "Close below the 50-day average",
+      "status": "alert",
+      "detail": "SMA50 688.53 \u2014 swing trend lost"
+     },
+     {
+      "name": "Close below the 200-day average",
+      "status": "alert",
+      "detail": "SMA200 685.23 \u2014 long-term trend lost"
+     },
+     {
+      "name": "Overbought and rolling over",
+      "status": "ok",
+      "detail": "RSI peaked at 46 in the last 5 bars, now 40"
+     },
+     {
+      "name": "Bearish RSI divergence",
+      "status": "ok",
+      "detail": "no divergence"
+     },
+     {
+      "name": "WaveTrend bearish cross in the overbought zone",
+      "status": "ok",
+      "detail": "none in the last 5 bars"
+     },
+     {
+      "name": "MACD bearish cross (last 3 bars)",
+      "status": "ok",
+      "detail": "histogram +0.24"
+     },
+     {
+      "name": "Distribution day (down on heavy volume)",
+      "status": "ok",
+      "detail": "0.1x average volume"
+     },
+     {
+      "name": "At resistance / target zone",
+      "status": "ok",
+      "detail": "resistance 698.97"
+     },
+     {
+      "name": "Bearish pattern open",
+      "status": "ok",
+      "detail": "0 bearish pattern(s) open"
+     }
+    ],
+    "sell_alerts": 4,
+    "trailing_stop": 664.84,
+    "levels": {
+     "price": 632.4,
+     "ema21": 656.1,
+     "sma50": 688.53,
+     "sma200": 685.23,
+     "support": 629.67,
+     "resistance": 698.97,
+     "stop": 624.55,
+     "target": 698.97,
+     "rr": 8.48,
+     "rsi": 40.0
+    }
+   },
+   "open_patterns": [
+    {
+     "type": "Parallel channel (horizontal)",
+     "bias": "neutral",
+     "start": "2026-06-03",
+     "end": "2026-11-25",
+     "status": "active",
+     "target": null,
+     "note": "3+2 touches, width 21.1%, +0.02%/bar, now 608.80-771.50"
+    },
+    {
+     "type": "Parallel channel (rising)",
+     "bias": "bullish",
+     "start": "2025-03-25",
+     "end": "2026-11-25",
+     "status": "active",
+     "target": null,
+     "note": "3+2 touches, width 30.6%, +0.19%/bar, now 617.92-889.80"
+    },
+    {
+     "type": "Falling support trendline",
+     "bias": "neutral",
+     "start": "2026-06-09",
+     "end": "2026-11-25",
+     "status": "active",
+     "target": null,
+     "note": "4 touches over 118 bars, -0.10%/bar, now at 596.65"
+    }
+   ],
+   "recent_signals": [],
+   "recent_breaks": [],
+   "vs_spy_pct": {
+    "1d": 0.08,
+    "5d": 0.12,
+    "1m": -0.88
+   },
+   "next_earnings": null,
+   "mtf": {
+    "summary": {
+     "dir": "down",
+     "from_swing": {
+      "price": 636.39,
+      "when": "2026-12-10 15:40"
+     },
+     "steps": [
+      {
+       "tf": "5m",
+       "status": "confirmed",
+       "when": "2026-12-10 15:50",
+       "level": 633.63
+      },
+      {
+       "tf": "15m",
+       "status": "already trending down",
+       "when": "2026-12-10 10:45",
+       "level": 641.4
+      },
+      {
+       "tf": "1h",
+       "status": "already trending down",
+       "when": "2026-12-10 11:30",
+       "level": 641.4
+      },
+      {
+       "tf": "4h",
+       "status": "already trending down",
+       "when": "2026-12-10 13:30",
+       "level": 641.28
+      },
+      {
+       "tf": "1D",
+       "status": "pending",
+       "level": 631.66,
+       "distance_pct": -0.1
+      }
+     ],
+     "next": {
+      "tf": "1D",
+      "status": "pending",
+      "level": 631.66,
+      "distance_pct": -0.1
+     }
+    },
+    "timeframes": [
+     {
+      "tf": "5m",
+      "trend": "down",
+      "rsi": 38.8,
+      "last_turn": {
+       "dir": "down",
+       "kind": "continuation",
+       "when": "2026-12-10 15:50",
+       "level": 633.63,
+       "swing": {
+        "price": 636.39,
+        "when": "2026-12-10 15:40"
+       }
+      },
+      "pending": {
+       "dir": "up",
+       "kind": "turn",
+       "level": 636.58,
+       "from_swing": {
+        "price": 631.78,
+        "when": "2026-12-11 09:40",
+        "confirmed": false
+       },
+       "distance_pct": 0.64
+      }
+     },
+     {
+      "tf": "15m",
+      "trend": "down",
+      "rsi": 32.3,
+      "last_turn": {
+       "dir": "down",
+       "kind": "continuation",
+       "when": "2026-12-10 10:45",
+       "level": 641.4,
+       "swing": {
+        "price": 657.43,
+        "when": "2026-12-10 09:45"
+       }
+      },
+      "pending": {
+       "dir": "up",
+       "kind": "turn",
+       "level": 657.43,
+       "from_swing": {
+        "price": 631.67,
+        "when": "2026-12-10 15:45",
+        "confirmed": false
+       },
+       "distance_pct": 3.92
+      }
+     },
+     {
+      "tf": "1h",
+      "trend": "down",
+      "rsi": 32.5,
+      "last_turn": {
+       "dir": "down",
+       "kind": "continuation",
+       "when": "2026-12-10 11:30",
+       "level": 641.4,
+       "swing": {
+        "price": 657.43,
+        "when": "2026-12-10 09:30"
+       }
+      },
+      "pending": {
+       "dir": "up",
+       "kind": "turn",
+       "level": 657.43,
+       "from_swing": {
+        "price": 631.67,
+        "when": "2026-12-10 15:30",
+        "confirmed": false
+       },
+       "distance_pct": 3.93
+      }
+     },
+     {
+      "tf": "4h",
+      "trend": "down",
+      "rsi": 37.7,
+      "last_turn": {
+       "dir": "down",
+       "kind": "reversal",
+       "when": "2026-12-10 13:30",
+       "level": 641.28,
+       "swing": {
+        "price": 657.43,
+        "when": "2026-12-10 09:30"
+       }
+      },
+      "pending": {
+       "dir": "up",
+       "kind": "turn",
+       "level": 657.43,
+       "from_swing": {
+        "price": 631.67,
+        "when": "2026-12-10 13:30",
+        "confirmed": false
+       },
+       "distance_pct": 3.95
+      }
+     },
+     {
+      "tf": "1D",
+      "trend": "down",
+      "rsi": 40.0,
+      "last_turn": {
+       "dir": "up",
+       "kind": "reversal",
+       "when": "2026-11-30",
+       "level": 657.53,
+       "swing": {
+        "price": 607.74,
+        "when": "2026-11-25"
+       }
+      },
+      "pending": {
+       "dir": "up",
+       "kind": "continuation",
+       "level": 675.47,
+       "from_swing": {
+        "price": 631.66,
+        "when": "2026-12-10",
+        "confirmed": false
+       },
+       "distance_pct": 6.83
+      }
+     }
+    ]
+   },
+   "mtf_text": "QQQ turn ladder\n  5m   trend down  RSI  38.8 MACD -\u2193 | turned down (continuation) 2026-12-10 15:50: closed below the prior swing low 633.63 after the high 636.39 (2026-12-10 15:40) | next turn up: close above 636.58 (+0.64%)\n  15m  trend down  RSI  32.3 MACD +\u2191 | turned down (continuation) 2026-12-10 10:45: closed below the prior swing low 641.4 after the high 657.43 (2026-12-10 09:45) | next turn up: close above 657.43 (+3.92%)\n  1h   trend down  RSI  32.5 MACD -\u2191 | turned down (continuation) 2026-12-10 11:30: closed below the prior swing low 641.4 after the high 657.43 (2026-12-10 09:30) | next turn up: close above 657.43 (+3.93%)\n  4h   trend down  RSI  37.7 MACD -\u2193 | turned down (reversal) 2026-12-10 13:30: closed below the prior swing low 641.28 after the high 657.43 (2026-12-10 09:30) | next turn up: close above 657.43 (+3.95%)\n  1D   trend down  RSI  40.0 MACD +\u2193 | turned up (reversal) 2026-11-30: closed above the prior swing high 657.53 after the low 607.74 (2026-11-25) | next continuation up: close above 675.47 (+6.83%)\n  cascade (turn down from the 636.39 swing at 2026-12-10 15:40): 5m confirmed 2026-12-10 15:50; 15m already trending down; 1h already trending down; 4h already trending down; 1D needs a close below 631.66 (-0.10%)",
+   "valuation": {
+    "etf": {
+     "pe": 23.75,
+     "earnings_yield": 0.0421,
+     "equity_risk_premium": -0.0067
+    },
+    "scenarios": null,
+    "implied_growth": null,
+    "flags": [],
+    "text": "QQQ Invesco QQQ Trust, Series 1 \u2014 price 632.38 USD, 10Y 4.88%\n  ETF P/E 23.75, earnings yield 4.21% vs 10Y 4.88% \u2192 equity risk premium -0.67pp"
+   },
+   "volume_vs_20d_avg": 0.13,
+   "today": {
+    "date": "2026-12-11",
+    "open": 633.65,
+    "gap_pct": 0.17,
+    "opening_range_15m": [
+     631.78,
+     636.58
+    ],
+    "high": 636.58,
+    "low": 631.78,
+    "last": 632.4,
+    "last_bar_et": "2026-12-11 09:45"
+   },
+   "h4": {
+    "score": -1.0,
+    "score_5_bars_ago": -1.0,
+    "verdict": "Bearish",
+    "mas": {
+     "EMA9": {
+      "value": 643.17,
+      "price_vs_pct": -1.61,
+      "slope_5_bars_pct": -1.45
+     },
+     "EMA21": {
+      "value": 649.27,
+      "price_vs_pct": -2.54,
+      "slope_5_bars_pct": -0.87
+     },
+     "SMA50": {
+      "value": 656.88,
+      "price_vs_pct": -3.67,
+      "slope_5_bars_pct": -0.71
+     },
+     "SMA200": {
+      "value": 702.92,
+      "price_vs_pct": -9.98,
+      "slope_5_bars_pct": -0.22
+     }
+    },
+    "not_scored": {
+     "WMA20": {
+      "value": 649.36,
+      "price_vs_pct": -2.55,
+      "slope_5_bars_pct": -0.93
+     },
+     "HMA55": {
+      "value": 648.3,
+      "price_vs_pct": -2.39,
+      "slope_5_bars_pct": -0.02,
+      "last_turn": {
+       "direction": "down",
+       "when": "2026-12-10 13:30",
+       "bars_ago": 1
+      }
+     }
+    },
+    "rsi14": 37.9,
+    "rsi14_5_bars_ago": 45.8,
+    "macd": {
+     "line": -5.777,
+     "signal": -3.716,
+     "hist": -2.061,
+     "hist_prev": -1.759,
+     "last_cross": {
+      "when": "2026-12-07 13:30",
+      "type": "bearish",
+      "bars_ago": 7
+     }
+    },
+    "asof": "2026-12-11 09:30"
+   },
+   "session": {
+    "date": "2026-12-11",
+    "open": 633.65,
+    "high": 636.58,
+    "low": 631.78,
+    "last": 632.79,
+    "vwap": 633.72
+   }
+  },
+  {
+   "symbol": "SPY",
+   "last_close": 702.71,
+   "last_close_date": "2026-12-11",
+   "prev_close": 703.5,
+   "change_1d_pct": -0.11,
+   "change_5d_pct": -3.48,
+   "change_1m_pct": -7.52,
+   "high_52w": 781.62,
+   "low_52w": 626.11,
+   "live": {
+    "price": 702.57,
+    "time_et": "2026-12-11 09:45"
+   },
+   "daily": {
+    "score": -0.64,
+    "score_5_bars_ago": -0.45,
+    "verdict": "Bearish",
+    "mas": {
+     "EMA9": {
+      "value": 718.88,
+      "price_vs_pct": -2.25,
+      "slope_5_bars_pct": -1.75
+     },
+     "EMA21": {
+      "value": 727.79,
+      "price_vs_pct": -3.45,
+      "slope_5_bars_pct": -1.13
+     },
+     "SMA50": {
+      "value": 748.87,
+      "price_vs_pct": -6.16,
+      "slope_5_bars_pct": -0.67
+     },
+     "SMA200": {
+      "value": 733.23,
+      "price_vs_pct": -4.16,
+      "slope_5_bars_pct": 0.11
+     }
+    },
+    "not_scored": {
+     "WMA20": {
+      "value": 722.55,
+      "price_vs_pct": -2.75,
+      "slope_5_bars_pct": -1.06
+     },
+     "HMA55": {
+      "value": 717.02,
+      "price_vs_pct": -2.0,
+      "slope_5_bars_pct": -0.77,
+      "last_turn": {
+       "direction": "down",
+       "when": "2026-10-22",
+       "bars_ago": 35
+      }
+     }
+    },
+    "rsi14": 35.5,
+    "rsi14_5_bars_ago": 44.8,
+    "macd": {
+     "line": -9.374,
+     "signal": -8.102,
+     "hist": -1.272,
+     "hist_prev": -0.43,
+     "last_cross": {
+      "when": "2026-12-10",
+      "type": "bearish",
+      "bars_ago": 1
+     }
+    }
+   },
+   "levels": {
+    "supports": [
+     {
+      "price": 700.68,
+      "what": "parallel channel (rising) lower line",
+      "distance_pct": -0.29
+     },
+     {
+      "price": 700.68,
+      "what": "rising support trendline",
+      "distance_pct": -0.29
+     },
+     {
+      "price": 698.85,
+      "what": "parallel channel (rising) lower line",
+      "distance_pct": -0.55
+     },
+     {
+      "price": 691.59,
+      "what": "horizontal level (4 touches)",
+      "distance_pct": -1.58
+     },
+     {
+      "price": 682.83,
+      "what": "parallel channel (horizontal) lower line",
+      "distance_pct": -2.83
+     },
+     {
+      "price": 682.83,
+      "what": "horizontal support trendline",
+      "distance_pct": -2.83
+     }
+    ],
+    "resistances": [
+     {
+      "price": 706.19,
+      "what": "bearish FVG 706.19-714.55 (2026-12-10, open) bottom",
+      "distance_pct": 0.5
+     },
+     {
+      "price": 718.88,
+      "what": "anchored VWAP from 6-month low (2026-11-20)",
+      "distance_pct": 2.3
+     },
+     {
+      "price": 724.35,
+      "what": "horizontal level (5 touches)",
+      "distance_pct": 3.08
+     },
+     {
+      "price": 724.4,
+      "what": "anchored VWAP from last swing high (2026-12-02)",
+      "distance_pct": 3.09
+     },
+     {
+      "price": 724.5,
+      "what": "anchored VWAP from last swing low (2026-11-25)",
+      "distance_pct": 3.1
+     },
+     {
+      "price": 727.64,
+      "what": "bearish FVG 727.64-732.98 (2026-12-04, partly filled) bottom",
+      "distance_pct": 3.55
+     }
+    ]
+   },
+   "fvgs": [
+    {
+     "type": "bearish",
+     "date": "2026-11-13",
+     "low": 749.82,
+     "high": 753.67,
+     "orig_low": 749.82,
+     "orig_high": 753.67,
+     "size_atr": 0.3,
+     "status": "open"
+    },
+    {
+     "type": "bearish",
+     "date": "2026-11-16",
+     "low": 741.32,
+     "high": 747.88,
+     "orig_low": 739.76,
+     "orig_high": 747.88,
+     "size_atr": 0.6,
+     "status": "partly filled"
+    },
+    {
+     "type": "bearish",
+     "date": "2026-12-04",
+     "low": 727.64,
+     "high": 732.98,
+     "orig_low": 725.64,
+     "orig_high": 732.98,
+     "size_atr": 0.5,
+     "status": "partly filled"
+    },
+    {
+     "type": "bearish",
+     "date": "2026-12-10",
+     "low": 706.19,
+     "high": 714.55,
+     "orig_low": 706.19,
+     "orig_high": 714.55,
+     "size_atr": 0.6,
+     "status": "open"
+    }
+   ],
+   "read30": {
+    "bars": 30,
+    "from": "2026-10-30",
+    "verdict": "Bearish",
+    "score": -3,
+    "positives": 7,
+    "negatives": 10,
+    "observations": [
+     {
+      "sign": -1,
+      "text": "-8.7% over the last 30 days; closed in the lower third of its 686.75-775.64 range",
+      "kind": "performance"
+     },
+     {
+      "sign": 1,
+      "text": "higher highs and higher lows (low 695.45 \u2192 702.46 on 2026-12-11): uptrend structure intact",
+      "kind": "structure"
+     },
+     {
+      "sign": -1,
+      "text": "made a lower low (686.75) below the previous 30-day low 757.97",
+      "kind": "structure"
+     },
+     {
+      "sign": -1,
+      "text": "sharp pullback: -4.5% from the 2026-12-04 high 736.20 within 5 days",
+      "kind": "recent"
+     },
+     {
+      "sign": 0,
+      "text": "gap down on 2026-10-30 (-1.0%, volume 2.1x average), filled since",
+      "kind": "gap"
+     },
+     {
+      "sign": 0,
+      "text": "gap up on 2026-11-04 (+1.1%, volume 1.6x average), filled since",
+      "kind": "gap"
+     },
+     {
+      "sign": 1,
+      "text": "gap up on 2026-11-23 (+5.0%, volume 1.5x average), still unfilled \u2192 buyers in control",
+      "kind": "gap"
+     },
+     {
+      "sign": 0,
+      "text": "1 other gap on normal volume already filled",
+      "kind": "gap"
+     },
+     {
+      "sign": -1,
+      "text": "unfilled bearish fair value gap above at 706.19-714.55 (from 2026-12-10, open) \u2192 resistance / magnet",
+      "kind": "gap"
+     },
+     {
+      "sign": 0,
+      "text": "up- and down-day volume roughly balanced (0.8x)",
+      "kind": "volume"
+     },
+     {
+      "sign": -1,
+      "text": "heaviest volume on 2026-11-20 (2.9x average) was an down day (-3.6%)",
+      "kind": "volume"
+     },
+     {
+      "sign": 1,
+      "text": "Parallel channel (rising) (2025-04-10 \u2192 2026-12-11): active",
+      "kind": "formation"
+     },
+     {
+      "sign": 1,
+      "text": "Parallel channel (rising) (2025-04-02 \u2192 2026-12-11): active",
+      "kind": "formation"
+     },
+     {
+      "sign": 1,
+      "text": "Morning star on 2026-11-20, confirmed 2026-11-27",
+      "kind": "candle"
+     },
+     {
+      "sign": 1,
+      "text": "Selling capitulation on 2026-11-20, confirmed 2026-11-24 (turning point)",
+      "kind": "volume"
+     },
+     {
+      "sign": 0,
+      "text": "Parallel channel (horizontal) (2026-06-09 \u2192 2026-11-20): active",
+      "kind": "formation"
+     },
+     {
+      "sign": 0,
+      "text": "Broadening (falling) (2026-10-06 \u2192 2026-11-12): active (price inside lines)",
+      "kind": "formation"
+     },
+     {
+      "sign": -1,
+      "text": "Parallel channel (horizontal) broke down 2026-11-19",
+      "kind": "formation"
+     },
+     {
+      "sign": -1,
+      "text": "Double top confirmed 2026-11-05",
+      "kind": "formation"
+     },
+     {
+      "sign": 1,
+      "text": "Consolidation range: false break down 2026-11-05, back inside 2026-11-09 (failed breakdown)",
+      "kind": "formation"
+     },
+     {
+      "sign": -1,
+      "text": "Double top confirmed 2026-11-05",
+      "kind": "formation"
+     },
+     {
+      "sign": -1,
+      "text": "Broadening (rising) broke down 2026-10-30",
+      "kind": "formation"
+     },
+     {
+      "sign": -1,
+      "text": "price below the 21-day EMA (727.79) and below the 50-day average (748.87)",
+      "kind": "trend"
+     }
+    ]
+   },
+   "templates": {
+    "minervini": {
+     "passed": 3,
+     "of": 7,
+     "rules": [
+      {
+       "rule": "Price above the 150- and 200-day averages",
+       "ok": false
+      },
+      {
+       "rule": "150-day average above the 200-day",
+       "ok": true
+      },
+      {
+       "rule": "200-day average rising vs a month ago",
+       "ok": true
+      },
+      {
+       "rule": "50-day average above the 150- and 200-day",
+       "ok": false
+      },
+      {
+       "rule": "Price above the 50-day average",
+       "ok": false
+      },
+      {
+       "rule": "At least 25% above the 52-week low (626.11)",
+       "ok": false
+      },
+      {
+       "rule": "Within 25% of the 52-week high (781.62)",
+       "ok": true
+      }
+     ]
+    },
+    "weinstein": {
+     "stage": 1,
+     "text": "Stage 1 (basing: flat 30-week average)",
+     "slope_pct": 0.28
+    },
+    "qullamaggie": {
+     "setup": false,
+     "breakout_today": false,
+     "checks": [
+      {
+       "rule": "Prior move of 30%+ in the last 1-3 months (+6%)",
+       "ok": false
+      },
+      {
+       "rule": "Tight 10-day range (5.5% = 3.0x ATR, wants <= 3x)",
+       "ok": false
+      },
+      {
+       "rule": "Within 10% of the 3-month high",
+       "ok": false
+      },
+      {
+       "rule": "Above the 10- and 20-day EMAs, 20-day rising",
+       "ok": false
+      },
+      {
+       "rule": "Volume drying up in the consolidation",
+       "ok": true
+      }
+     ]
+    }
+   },
+   "assessment": {
+    "verdict": "Warning",
+    "why": "trend is breaking: below the 50-day average",
+    "good": 3,
+    "bad": 4,
+    "checks": [
+     {
+      "group": "Market",
+      "name": "Market regime",
+      "status": "bad",
+      "detail": "RISK-OFF: SPY -4.2% vs its 200-day average (rising)"
+     },
+     {
+      "group": "Trend",
+      "name": "Moving-average stack",
+      "status": "neutral",
+      "detail": "price 702.71 \u00b7 SMA50 748.87 \u00b7 SMA200 733.23 (mixed)"
+     },
+     {
+      "group": "Trend",
+      "name": "200-day average direction",
+      "status": "good",
+      "detail": "rising +0.6% over 20 days"
+     },
+     {
+      "group": "Trend",
+      "name": "Weinstein stage",
+      "status": "neutral",
+      "detail": "Stage 1 (basing: flat 30-week average)"
+     },
+     {
+      "group": "Trend",
+      "name": "Minervini trend template",
+      "status": "bad",
+      "detail": "3/7 rules pass"
+     },
+     {
+      "group": "Entry",
+      "name": "Distance from the 21-day average",
+      "status": "neutral",
+      "detail": "-3.2 ATR from EMA21 727.79"
+     },
+     {
+      "group": "Entry",
+      "name": "Nearest support",
+      "status": "good",
+      "detail": "691.59 (-1.6%, 1.4 ATR below)"
+     },
+     {
+      "group": "Momentum",
+      "name": "RSI 14",
+      "status": "bad",
+      "detail": "35"
+     },
+     {
+      "group": "Momentum",
+      "name": "MACD histogram",
+      "status": "bad",
+      "detail": "-1.27 (falling)"
+     },
+     {
+      "group": "Momentum",
+      "name": "WaveTrend cross",
+      "status": "neutral",
+      "detail": "bearish cross 4 bars ago in the middle (WT2 -26.4)"
+     },
+     {
+      "group": "Volume",
+      "name": "Last bar volume",
+      "status": "neutral",
+      "detail": "0.1x the 20-day average on a down day"
+     },
+     {
+      "group": "Patterns",
+      "name": "Open chart patterns",
+      "status": "good",
+      "detail": "3 bullish / 0 bearish open"
+     },
+     {
+      "group": "Risk",
+      "name": "Reward / risk",
+      "status": "neutral",
+      "detail": "stop 687.65 (-2.1%) \u00b7 target 724.35 (+3.1%) \u00b7 1.4 : 1"
+     }
+    ],
+    "features": {
+     "price": 702.71,
+     "ema21": 727.7878,
+     "sma50": 748.8674,
+     "sma200": 733.228,
+     "s200_rising": true,
+     "stage": 1,
+     "rsi": 35.4605,
+     "h0": -1.2719,
+     "h1": -0.4302,
+     "ext": -3.1864,
+     "rr": 1.4374,
+     "good": 3,
+     "bad": 4,
+     "capit": false,
+     "ob_sell": false,
+     "n_alert": 5,
+     "risk_on": false,
+     "sup": 691.59
+    },
+    "sell_checks": [
+     {
+      "name": "Trailing stop (3 ATR below the 22-day high)",
+      "status": "alert",
+      "detail": "stop 739.43 (high 763.04); price is 5.0% below it"
+     },
+     {
+      "name": "Close below the 21-day average",
+      "status": "alert",
+      "detail": "EMA21 727.79 \u2014 short-term trend lost"
+     },
+     {
+      "name": "Close below the 50-day average",
+      "status": "alert",
+      "detail": "SMA50 748.87 \u2014 swing trend lost"
+     },
+     {
+      "name": "Close below the 200-day average",
+      "status": "alert",
+      "detail": "SMA200 733.23 \u2014 long-term trend lost"
+     },
+     {
+      "name": "Overbought and rolling over",
+      "status": "ok",
+      "detail": "RSI peaked at 45 in the last 5 bars, now 35"
+     },
+     {
+      "name": "Bearish RSI divergence",
+      "status": "ok",
+      "detail": "no divergence"
+     },
+     {
+      "name": "WaveTrend bearish cross in the overbought zone",
+      "status": "ok",
+      "detail": "none in the last 5 bars"
+     },
+     {
+      "name": "MACD bearish cross (last 3 bars)",
+      "status": "alert",
+      "detail": "histogram -1.27"
+     },
+     {
+      "name": "Distribution day (down on heavy volume)",
+      "status": "ok",
+      "detail": "0.1x average volume"
+     },
+     {
+      "name": "At resistance / target zone",
+      "status": "ok",
+      "detail": "resistance 724.35"
+     },
+     {
+      "name": "Bearish pattern open",
+      "status": "ok",
+      "detail": "0 bearish pattern(s) open"
+     }
+    ],
+    "sell_alerts": 5,
+    "trailing_stop": 739.43,
+    "levels": {
+     "price": 702.71,
+     "ema21": 727.79,
+     "sma50": 748.87,
+     "sma200": 733.23,
+     "support": 691.59,
+     "resistance": 724.35,
+     "stop": 687.65,
+     "target": 724.35,
+     "rr": 1.44,
+     "rsi": 35.5
+    }
+   },
+   "open_patterns": [
+    {
+     "type": "Parallel channel (rising)",
+     "bias": "bullish",
+     "start": "2025-04-10",
+     "end": "2026-12-11",
+     "status": "active",
+     "target": null,
+     "note": "4+3 touches, width 17.1%, +0.09%/bar, now 700.68-820.27"
+    },
+    {
+     "type": "Parallel channel (rising)",
+     "bias": "bullish",
+     "start": "2025-04-02",
+     "end": "2026-12-11",
+     "status": "active",
+     "target": null,
+     "note": "4+2 touches, width 24.6%, +0.15%/bar, now 698.85-926.40"
+    },
+    {
+     "type": "Rising support trendline",
+     "bias": "bullish",
+     "start": "2025-04-10",
+     "end": "2026-12-11",
+     "status": "active",
+     "target": null,
+     "note": "4 touches over 420 bars, +0.09%/bar, now at 700.68"
+    },
+    {
+     "type": "Parallel channel (horizontal)",
+     "bias": "neutral",
+     "start": "2026-06-09",
+     "end": "2026-11-20",
+     "status": "active",
+     "target": null,
+     "note": "3+2 touches, width 12.5%, -0.04%/bar, now 682.83-768.46"
+    },
+    {
+     "type": "Horizontal support trendline",
+     "bias": "neutral",
+     "start": "2026-06-09",
+     "end": "2026-11-20",
+     "status": "active",
+     "target": null,
+     "note": "3 touches over 115 bars, -0.04%/bar, now at 682.83"
+    },
+    {
+     "type": "Broadening (falling)",
+     "bias": "neutral",
+     "start": "2026-10-06",
+     "end": "2026-11-12",
+     "status": "active (price inside lines)",
+     "target": null,
+     "note": "27 bars, upper -0.08%/bar, lower -0.58%/bar"
+    },
+    {
+     "type": "Horizontal resistance trendline",
+     "bias": "neutral",
+     "start": "2026-08-13",
+     "end": "2026-11-04",
+     "status": "active",
+     "target": null,
+     "note": "3 touches over 58 bars, -0.00%/bar, now at 774.83"
+    }
+   ],
+   "recent_signals": [],
+   "recent_breaks": [],
+   "next_earnings": null,
+   "mtf": {
+    "summary": {
+     "dir": "down",
+     "from_swing": {
+      "price": 706.19,
+      "when": "2026-12-11 09:30"
+     },
+     "steps": [
+      {
+       "tf": "5m",
+       "status": "confirmed",
+       "when": "2026-12-11 09:45",
+       "level": 702.75
+      },
+      {
+       "tf": "15m",
+       "status": "already trending down",
+       "when": "2026-12-10 10:45",
+       "level": 714.55
+      },
+      {
+       "tf": "1h",
+       "status": "already trending down",
+       "when": "2026-12-10 10:30",
+       "level": 714.55
+      },
+      {
+       "tf": "4h",
+       "status": "pending",
+       "level": 702.46,
+       "distance_pct": -0.01
+      },
+      {
+       "tf": "1D",
+       "status": "pending",
+       "level": 702.46,
+       "distance_pct": -0.01
+      }
+     ],
+     "next": {
+      "tf": "4h",
+      "status": "pending",
+      "level": 702.46,
+      "distance_pct": -0.01
+     }
+    },
+    "timeframes": [
+     {
+      "tf": "5m",
+      "trend": "down",
+      "rsi": 33.3,
+      "last_turn": {
+       "dir": "down",
+       "kind": "continuation",
+       "when": "2026-12-11 09:45",
+       "level": 702.75,
+       "swing": {
+        "price": 706.19,
+        "when": "2026-12-11 09:30"
+       }
+      },
+      "pending": {
+       "dir": "up",
+       "kind": "turn",
+       "level": 706.19,
+       "from_swing": {
+        "price": 702.46,
+        "when": "2026-12-11 09:45",
+        "confirmed": false
+       },
+       "distance_pct": 0.53
+      }
+     },
+     {
+      "tf": "15m",
+      "trend": "down",
+      "rsi": 28.0,
+      "last_turn": {
+       "dir": "down",
+       "kind": "continuation",
+       "when": "2026-12-10 10:45",
+       "level": 714.55,
+       "swing": {
+        "price": 725.58,
+        "when": "2026-12-10 09:30"
+       }
+      },
+      "pending": {
+       "dir": "up",
+       "kind": "turn",
+       "level": 725.58,
+       "from_swing": {
+        "price": 702.46,
+        "when": "2026-12-11 09:45",
+        "confirmed": false
+       },
+       "distance_pct": 3.29
+      }
+     },
+     {
+      "tf": "1h",
+      "trend": "down",
+      "rsi": 26.7,
+      "last_turn": {
+       "dir": "down",
+       "kind": "continuation",
+       "when": "2026-12-10 10:30",
+       "level": 714.55,
+       "swing": {
+        "price": 725.58,
+        "when": "2026-12-10 09:30"
+       }
+      },
+      "pending": {
+       "dir": "up",
+       "kind": "turn",
+       "level": 725.58,
+       "from_swing": {
+        "price": 702.46,
+        "when": "2026-12-11 09:30",
+        "confirmed": false
+       },
+       "distance_pct": 3.28
+      }
+     },
+     {
+      "tf": "4h",
+      "trend": "down",
+      "rsi": 30.7,
+      "last_turn": {
+       "dir": "up",
+       "kind": "reversal",
+       "when": "2026-11-30 09:30",
+       "level": 727.98,
+       "swing": {
+        "price": 695.47,
+        "when": "2026-11-25 09:30"
+       }
+      },
+      "pending": {
+       "dir": "up",
+       "kind": "continuation",
+       "level": 741.32,
+       "from_swing": {
+        "price": 702.46,
+        "when": "2026-12-11 09:30",
+        "confirmed": false
+       },
+       "distance_pct": 5.52
+      }
+     },
+     {
+      "tf": "1D",
+      "trend": "down",
+      "rsi": 35.4,
+      "last_turn": {
+       "dir": "up",
+       "kind": "reversal",
+       "when": "2026-11-27",
+       "level": 727.98,
+       "swing": {
+        "price": 695.45,
+        "when": "2026-11-25"
+       }
+      },
+      "pending": {
+       "dir": "up",
+       "kind": "continuation",
+       "level": 741.32,
+       "from_swing": {
+        "price": 702.46,
+        "when": "2026-12-11",
+        "confirmed": false
+       },
+       "distance_pct": 5.52
+      }
+     }
+    ]
+   },
+   "mtf_text": "SPY turn ladder\n  5m   trend down  RSI  33.3 MACD -\u2193 | turned down (continuation) 2026-12-11 09:45: closed below the prior swing low 702.75 after the high 706.19 (2026-12-11 09:30) | next turn up: close above 706.19 (+0.53%)\n  15m  trend down  RSI  28.0 MACD +\u2193 | turned down (continuation) 2026-12-10 10:45: closed below the prior swing low 714.55 after the high 725.58 (2026-12-10 09:30) | next turn up: close above 725.58 (+3.29%)\n  1h   trend down  RSI  26.7 MACD -\u2191 | turned down (continuation) 2026-12-10 10:30: closed below the prior swing low 714.55 after the high 725.58 (2026-12-10 09:30) | next turn up: close above 725.58 (+3.28%)\n  4h   trend down  RSI  30.7 MACD -\u2193 | turned up (reversal) 2026-11-30 09:30: closed above the prior swing high 727.98 after the low 695.47 (2026-11-25 09:30) | next continuation up: close above 741.32 (+5.52%)\n  1D   trend down  RSI  35.4 MACD -\u2193 | turned up (reversal) 2026-11-27: closed above the prior swing high 727.98 after the low 695.45 (2026-11-25) | next continuation up: close above 741.32 (+5.52%)\n  cascade (turn down from the 706.19 swing at 2026-12-11 09:30): 5m confirmed 2026-12-11 09:45; 15m already trending down; 1h already trending down; 4h needs a close below 702.46 (-0.01%); 1D needs a close below 702.46 (-0.01%)",
+   "valuation": {
+    "etf": {
+     "pe": 21.32,
+     "earnings_yield": 0.0469,
+     "equity_risk_premium": -0.0019
+    },
+    "scenarios": null,
+    "implied_growth": null,
+    "flags": [],
+    "text": "SPY State Street SPDR S&P 500 ETF T \u2014 price 702.75 USD, 10Y 4.88%\n  ETF P/E 21.32, earnings yield 4.69% vs 10Y 4.88% \u2192 equity risk premium -0.19pp"
+   },
+   "volume_vs_20d_avg": 0.08,
+   "today": {
+    "date": "2026-12-11",
+    "open": 702.84,
+    "gap_pct": -0.09,
+    "opening_range_15m": [
+     702.65,
+     706.19
+    ],
+    "high": 706.19,
+    "low": 702.46,
+    "last": 702.71,
+    "last_bar_et": "2026-12-11 09:45"
+   },
+   "h4": {
+    "score": -1.0,
+    "score_5_bars_ago": -1.0,
+    "verdict": "Bearish",
+    "mas": {
+     "EMA9": {
+      "value": 715.05,
+      "price_vs_pct": -1.72,
+      "slope_5_bars_pct": -1.62
+     },
+     "EMA21": {
+      "value": 722.1,
+      "price_vs_pct": -2.68,
+      "slope_5_bars_pct": -0.95
+     },
+     "SMA50": {
+      "value": 731.51,
+      "price_vs_pct": -3.93,
+      "slope_5_bars_pct": -0.65
+     },
+     "SMA200": {
+      "value": 756.5,
+      "price_vs_pct": -7.1,
+      "slope_5_bars_pct": -0.11
+     }
+    },
+    "not_scored": {
+     "WMA20": {
+      "value": 721.61,
+      "price_vs_pct": -2.61,
+      "slope_5_bars_pct": -1.05
+     },
+     "HMA55": {
+      "value": 721.37,
+      "price_vs_pct": -2.58,
+      "slope_5_bars_pct": -0.18,
+      "last_turn": {
+       "direction": "down",
+       "when": "2026-12-10 09:30",
+       "bars_ago": 2
+      }
+     }
+    },
+    "rsi14": 30.8,
+    "rsi14_5_bars_ago": 44.3,
+    "macd": {
+     "line": -6.416,
+     "signal": -3.891,
+     "hist": -2.525,
+     "hist_prev": -2.159,
+     "last_cross": {
+      "when": "2026-12-07 13:30",
+      "type": "bearish",
+      "bars_ago": 7
+     }
+    },
+    "asof": "2026-12-11 09:30"
+   },
+   "session": {
+    "date": "2026-12-11",
+    "open": 702.84,
+    "high": 706.19,
+    "low": 702.46,
+    "last": 702.75,
+    "vwap": 703.8
+   }
+  },
+  {
+   "symbol": "SOXX",
+   "last_close": 129.75,
+   "last_close_date": "2026-12-11",
+   "prev_close": 128.74,
+   "change_1d_pct": 0.78,
+   "change_5d_pct": -5.7,
+   "change_1m_pct": -16.51,
+   "high_52w": 218.51,
+   "low_52w": 94.64,
+   "live": {
+    "price": 129.75,
+    "time_et": "2026-12-11 09:45"
+   },
+   "daily": {
+    "score": -0.82,
+    "score_5_bars_ago": -0.64,
+    "verdict": "Bearish",
+    "mas": {
+     "EMA9": {
+      "value": 133.9,
+      "price_vs_pct": -3.1,
+      "slope_5_bars_pct": -4.18
+     },
+     "EMA21": {
+      "value": 138.66,
+      "price_vs_pct": -6.43,
+      "slope_5_bars_pct": -3.16
+     },
+     "SMA50": {
+      "value": 154.98,
+      "price_vs_pct": -16.28,
+      "slope_5_bars_pct": -3.63
+     },
+     "SMA200": {
+      "value": 162.04,
+      "price_vs_pct": -19.93,
+      "slope_5_bars_pct": 0.18
+     }
+    },
+    "not_scored": {
+     "WMA20": {
+      "value": 135.19,
+      "price_vs_pct": -4.02,
+      "slope_5_bars_pct": -2.82
+     },
+     "HMA55": {
+      "value": 128.16,
+      "price_vs_pct": 1.24,
+      "slope_5_bars_pct": -1.25,
+      "last_turn": {
+       "direction": "down",
+       "when": "2026-10-14",
+       "bars_ago": 41
+      }
+     }
+    },
+    "rsi14": 41.8,
+    "rsi14_5_bars_ago": 44.9,
+    "macd": {
+     "line": -5.875,
+     "signal": -6.209,
+     "hist": 0.334,
+     "hist_prev": 0.483,
+     "last_cross": {
+      "when": "2026-11-30",
+      "type": "bullish",
+      "bars_ago": 9
+     }
+    }
+   },
+   "levels": {
+    "supports": [
+     {
+      "price": 127.48,
+      "what": "parallel channel (rising) lower line",
+      "distance_pct": -1.75
+     },
+     {
+      "price": 121.99,
+      "what": "horizontal level (3 touches)",
+      "distance_pct": -5.98
+     },
+     {
+      "price": 119.28,
+      "what": "rising support trendline",
+      "distance_pct": -8.07
+     }
+    ],
+    "resistances": [
+     {
+      "price": 135.22,
+      "what": "anchored VWAP from last swing high (2026-12-03)",
+      "distance_pct": 4.22
+     },
+     {
+      "price": 135.25,
+      "what": "anchored VWAP from last swing low (2026-11-25)",
+      "distance_pct": 4.24
+     },
+     {
+      "price": 135.25,
+      "what": "anchored VWAP from 6-month low (2026-11-25)",
+      "distance_pct": 4.24
+     },
+     {
+      "price": 137.2,
+      "what": "bearish FVG 137.20-141.79 (2026-12-04, partly filled) bottom",
+      "distance_pct": 5.74
+     },
+     {
+      "price": 138.66,
+      "what": "EMA21",
+      "distance_pct": 6.87
+     }
+    ]
+   },
+   "fvgs": [
+    {
+     "type": "bearish",
+     "date": "2026-12-04",
+     "low": 137.2,
+     "high": 141.79,
+     "orig_low": 132.95,
+     "orig_high": 141.79,
+     "size_atr": 0.9,
+     "status": "partly filled"
+    }
+   ],
+   "read30": {
+    "bars": 30,
+    "from": "2026-10-30",
+    "verdict": "Bearish",
+    "score": -3,
+    "positives": 5,
+    "negatives": 8,
+    "observations": [
+     {
+      "sign": -1,
+      "text": "-24.2% over the last 30 days; closed in the lower third of its 118.18-161.13 range",
+      "kind": "performance"
+     },
+     {
+      "sign": 1,
+      "text": "higher highs and higher lows (low 118.18 \u2192 128.56 on 2026-12-10): uptrend structure intact",
+      "kind": "structure"
+     },
+     {
+      "sign": -1,
+      "text": "made a lower low (118.18) below the previous 30-day low 157.40",
+      "kind": "structure"
+     },
+     {
+      "sign": -1,
+      "text": "gap down on 2026-10-30 (-6.7%, volume 2.1x average), still unfilled \u2192 sellers in control",
+      "kind": "gap"
+     },
+     {
+      "sign": 0,
+      "text": "gap down on 2026-11-05 (-4.7%, volume 2.1x average), filled since",
+      "kind": "gap"
+     },
+     {
+      "sign": 0,
+      "text": "gap up on 2026-11-06 (+5.8%, volume 1.7x average), filled since",
+      "kind": "gap"
+     },
+     {
+      "sign": 0,
+      "text": "gap up on 2026-11-23 (+15.2%, volume 1.6x average), filled since",
+      "kind": "gap"
+     },
+     {
+      "sign": -1,
+      "text": "gap down on 2026-12-04 (-5.0%, volume 1.0x average), still unfilled \u2192 gap resistance above at 147.30",
+      "kind": "gap"
+     },
+     {
+      "sign": 0,
+      "text": "1 other gap on normal volume already filled",
+      "kind": "gap"
+     },
+     {
+      "sign": -1,
+      "text": "unfilled bearish fair value gap above at 137.20-141.79 (from 2026-12-04, partly filled) \u2192 resistance / magnet",
+      "kind": "gap"
+     },
+     {
+      "sign": -1,
+      "text": "more volume on down days than up days (2.3x): distribution",
+      "kind": "volume"
+     },
+     {
+      "sign": -1,
+      "text": "heaviest volume on 2026-11-20 (2.2x average) was an down day (-10.5%)",
+      "kind": "volume"
+     },
+     {
+      "sign": 1,
+      "text": "Parallel channel (rising) (2025-12-10 \u2192 2026-12-10): active",
+      "kind": "formation"
+     },
+     {
+      "sign": 1,
+      "text": "Broadening (falling) broke up 2026-12-01",
+      "kind": "formation"
+     },
+     {
+      "sign": 1,
+      "text": "Morning star on 2026-11-05, confirmed 2026-11-11",
+      "kind": "candle"
+     },
+     {
+      "sign": 1,
+      "text": "Selling capitulation on 2026-11-05, confirmed 2026-11-09 (turning point)",
+      "kind": "volume"
+     },
+     {
+      "sign": -1,
+      "text": "price below the 21-day EMA (138.66) and below the 50-day average (154.98)",
+      "kind": "trend"
+     }
+    ]
+   },
+   "templates": {
+    "minervini": {
+     "passed": 3,
+     "of": 7,
+     "rules": [
+      {
+       "rule": "Price above the 150- and 200-day averages",
+       "ok": false
+      },
+      {
+       "rule": "150-day average above the 200-day",
+       "ok": true
+      },
+      {
+       "rule": "200-day average rising vs a month ago",
+       "ok": true
+      },
+      {
+       "rule": "50-day average above the 150- and 200-day",
+       "ok": false
+      },
+      {
+       "rule": "Price above the 50-day average",
+       "ok": false
+      },
+      {
+       "rule": "At least 25% above the 52-week low (94.64)",
+       "ok": true
+      },
+      {
+       "rule": "Within 25% of the 52-week high (218.51)",
+       "ok": false
+      }
+     ]
+    },
+    "weinstein": {
+     "stage": 4,
+     "text": "Stage 4 (declining: below a falling 30-week average)",
+     "slope_pct": -0.91
+    },
+    "qullamaggie": {
+     "setup": false,
+     "breakout_today": false,
+     "checks": [
+      {
+       "rule": "Prior move of 30%+ in the last 1-3 months (+9%)",
+       "ok": false
+      },
+      {
+       "rule": "Tight 10-day range (15.3% = 2.4x ATR, wants <= 3x)",
+       "ok": true
+      },
+      {
+       "rule": "Within 10% of the 3-month high",
+       "ok": false
+      },
+      {
+       "rule": "Above the 10- and 20-day EMAs, 20-day rising",
+       "ok": false
+      },
+      {
+       "rule": "Volume drying up in the consolidation",
+       "ok": false
+      }
+     ]
+    }
+   },
+   "assessment": {
+    "verdict": "Sell",
+    "why": "downtrend: price below falling averages",
+    "good": 3,
+    "bad": 4,
+    "checks": [
+     {
+      "group": "Market",
+      "name": "Market regime",
+      "status": "bad",
+      "detail": "RISK-OFF: SPY -4.2% vs its 200-day average (rising)"
+     },
+     {
+      "group": "Trend",
+      "name": "Moving-average stack",
+      "status": "bad",
+      "detail": "price 129.75 \u00b7 SMA50 154.98 \u00b7 SMA200 162.04 (price < 50 < 200)"
+     },
+     {
+      "group": "Trend",
+      "name": "200-day average direction",
+      "status": "good",
+      "detail": "rising +1.2% over 20 days"
+     },
+     {
+      "group": "Trend",
+      "name": "Weinstein stage",
+      "status": "bad",
+      "detail": "Stage 4 (declining: below a falling 30-week average)"
+     },
+     {
+      "group": "Trend",
+      "name": "Minervini trend template",
+      "status": "bad",
+      "detail": "3/7 rules pass"
+     },
+     {
+      "group": "Entry",
+      "name": "Distance from the 21-day average",
+      "status": "neutral",
+      "detail": "-2.3 ATR from EMA21 138.66"
+     },
+     {
+      "group": "Entry",
+      "name": "Nearest support",
+      "status": "neutral",
+      "detail": "121.99 (-6.0%, 2.0 ATR below)"
+     },
+     {
+      "group": "Momentum",
+      "name": "RSI 14",
+      "status": "neutral",
+      "detail": "42"
+     },
+     {
+      "group": "Momentum",
+      "name": "MACD histogram",
+      "status": "neutral",
+      "detail": "+0.33 (falling)"
+     },
+     {
+      "group": "Momentum",
+      "name": "WaveTrend cross",
+      "status": "neutral",
+      "detail": "bearish cross 4 bars ago in the middle (WT2 -27.0)"
+     },
+     {
+      "group": "Volume",
+      "name": "Last bar volume",
+      "status": "neutral",
+      "detail": "0.1x the 20-day average on a up day"
+     },
+     {
+      "group": "Patterns",
+      "name": "Open chart patterns",
+      "status": "good",
+      "detail": "2 bullish / 0 bearish open"
+     },
+     {
+      "group": "Risk",
+      "name": "Reward / risk",
+      "status": "good",
+      "detail": "stop 120.02 (-7.5%) \u00b7 target 159.08 (+22.6%) \u00b7 3.0 : 1"
+     }
+    ],
+    "features": {
+     "price": 129.75,
+     "ema21": 138.6644,
+     "sma50": 154.9789,
+     "sma200": 162.0374,
+     "s200_rising": true,
+     "stage": 4,
+     "rsi": 41.8285,
+     "h0": 0.3343,
+     "h1": 0.4828,
+     "ext": -2.26,
+     "rr": 3.0137,
+     "good": 3,
+     "bad": 4,
+     "capit": false,
+     "ob_sell": false,
+     "n_alert": 4,
+     "risk_on": false,
+     "sup": 121.99
+    },
+    "sell_checks": [
+     {
+      "name": "Trailing stop (3 ATR below the 22-day high)",
+      "status": "alert",
+      "detail": "stop 146.75 (high 158.58); price is 11.6% below it"
+     },
+     {
+      "name": "Close below the 21-day average",
+      "status": "alert",
+      "detail": "EMA21 138.66 \u2014 short-term trend lost"
+     },
+     {
+      "name": "Close below the 50-day average",
+      "status": "alert",
+      "detail": "SMA50 154.98 \u2014 swing trend lost"
+     },
+     {
+      "name": "Close below the 200-day average",
+      "status": "alert",
+      "detail": "SMA200 162.04 \u2014 long-term trend lost"
+     },
+     {
+      "name": "Overbought and rolling over",
+      "status": "ok",
+      "detail": "RSI peaked at 45 in the last 5 bars, now 42"
+     },
+     {
+      "name": "Bearish RSI divergence",
+      "status": "ok",
+      "detail": "no divergence"
+     },
+     {
+      "name": "WaveTrend bearish cross in the overbought zone",
+      "status": "ok",
+      "detail": "none in the last 5 bars"
+     },
+     {
+      "name": "MACD bearish cross (last 3 bars)",
+      "status": "ok",
+      "detail": "histogram +0.33"
+     },
+     {
+      "name": "Distribution day (down on heavy volume)",
+      "status": "ok",
+      "detail": "0.1x average volume"
+     },
+     {
+      "name": "At resistance / target zone",
+      "status": "ok",
+      "detail": "resistance 159.08"
+     },
+     {
+      "name": "Bearish pattern open",
+      "status": "ok",
+      "detail": "0 bearish pattern(s) open"
+     }
+    ],
+    "sell_alerts": 4,
+    "trailing_stop": 146.75,
+    "levels": {
+     "price": 129.75,
+     "ema21": 138.66,
+     "sma50": 154.98,
+     "sma200": 162.04,
+     "support": 121.99,
+     "resistance": 159.08,
+     "stop": 120.02,
+     "target": 159.08,
+     "rr": 3.01,
+     "rsi": 41.8
+    }
+   },
+   "open_patterns": [
+    {
+     "type": "Parallel channel (rising)",
+     "bias": "bullish",
+     "start": "2025-12-10",
+     "end": "2026-12-10",
+     "status": "active",
+     "target": null,
+     "note": "3+2 touches, width 60.0%, +0.80%/bar, now 127.48-318.49"
+    },
+    {
+     "type": "Rising support trendline",
+     "bias": "bullish",
+     "start": "2025-12-17",
+     "end": "2026-11-25",
+     "status": "active",
+     "target": null,
+     "note": "3 touches over 236 bars, +0.11%/bar, now at 119.28"
+    }
+   ],
+   "recent_signals": [],
+   "recent_breaks": [
+    {
+     "type": "Falling resistance trendline",
+     "bias": "bearish",
+     "status": "broke up 2026-12-01",
+     "target": null
+    },
+    {
+     "type": "Broadening (falling)",
+     "bias": "neutral",
+     "status": "broke up 2026-12-01",
+     "target": null
+    }
+   ],
+   "vs_spy_pct": {
+    "1d": 0.89,
+    "5d": -2.22,
+    "1m": -8.99
+   },
+   "next_earnings": null,
+   "mtf": {
+    "summary": {
+     "dir": "down",
+     "from_swing": {
+      "price": 131.02,
+      "when": "2026-12-10 15:30"
+     },
+     "steps": [
+      {
+       "tf": "5m",
+       "status": "confirmed",
+       "when": "2026-12-10 15:55",
+       "level": 129.5
+      },
+      {
+       "tf": "15m",
+       "status": "already trending down",
+       "when": "2026-12-10 13:15",
+       "level": 130.1
+      },
+      {
+       "tf": "1h",
+       "status": "already trending down",
+       "when": "2026-12-10 12:30",
+       "level": 130.1
+      },
+      {
+       "tf": "4h",
+       "status": "already trending down",
+       "when": "2026-12-10 13:30",
+       "level": 129.68
+      },
+      {
+       "tf": "1D",
+       "status": "pending",
+       "level": 128.56,
+       "distance_pct": -1.09
+      }
+     ],
+     "next": {
+      "tf": "1D",
+      "status": "pending",
+      "level": 128.56,
+      "distance_pct": -1.09
+     }
+    },
+    "timeframes": [
+     {
+      "tf": "5m",
+      "trend": "down",
+      "rsi": 46.3,
+      "last_turn": {
+       "dir": "down",
+       "kind": "continuation",
+       "when": "2026-12-10 15:55",
+       "level": 129.5,
+       "swing": {
+        "price": 131.02,
+        "when": "2026-12-10 15:30"
+       }
+      },
+      "pending": {
+       "dir": "down",
+       "kind": "continuation",
+       "level": 128.8,
+       "from_swing": {
+        "price": 129.85,
+        "when": "2026-12-11 09:45",
+        "confirmed": false
+       },
+       "distance_pct": -0.81
+      }
+     },
+     {
+      "tf": "15m",
+      "trend": "down",
+      "rsi": 42.2,
+      "last_turn": {
+       "dir": "down",
+       "kind": "continuation",
+       "when": "2026-12-10 13:15",
+       "level": 130.1,
+       "swing": {
+        "price": 137.2,
+        "when": "2026-12-10 09:45"
+       }
+      },
+      "pending": {
+       "dir": "up",
+       "kind": "turn",
+       "level": 137.2,
+       "from_swing": {
+        "price": 128.58,
+        "when": "2026-12-10 15:45",
+        "confirmed": false
+       },
+       "distance_pct": 5.66
+      }
+     },
+     {
+      "tf": "1h",
+      "trend": "down",
+      "rsi": 41.9,
+      "last_turn": {
+       "dir": "down",
+       "kind": "reversal",
+       "when": "2026-12-10 12:30",
+       "level": 130.1,
+       "swing": {
+        "price": 137.2,
+        "when": "2026-12-10 09:30"
+       }
+      },
+      "pending": {
+       "dir": "up",
+       "kind": "turn",
+       "level": 137.2,
+       "from_swing": {
+        "price": 128.58,
+        "when": "2026-12-10 15:30",
+        "confirmed": false
+       },
+       "distance_pct": 5.59
+      }
+     },
+     {
+      "tf": "4h",
+      "trend": "down",
+      "rsi": 42.1,
+      "last_turn": {
+       "dir": "down",
+       "kind": "reversal",
+       "when": "2026-12-10 13:30",
+       "level": 129.68,
+       "swing": {
+        "price": 137.2,
+        "when": "2026-12-10 09:30"
+       }
+      },
+      "pending": {
+       "dir": "up",
+       "kind": "turn",
+       "level": 137.2,
+       "from_swing": {
+        "price": 128.58,
+        "when": "2026-12-10 13:30",
+        "confirmed": false
+       },
+       "distance_pct": 5.58
+      }
+     },
+     {
+      "tf": "1D",
+      "trend": "down",
+      "rsi": 42.0,
+      "last_turn": {
+       "dir": "up",
+       "kind": "reversal",
+       "when": "2026-12-01",
+       "level": 142.27,
+       "swing": {
+        "price": 118.18,
+        "when": "2026-11-25"
+       }
+      },
+      "pending": {
+       "dir": "up",
+       "kind": "continuation",
+       "level": 148.45,
+       "from_swing": {
+        "price": 128.56,
+        "when": "2026-12-10",
+        "confirmed": false
+       },
+       "distance_pct": 14.21
+      }
+     }
+    ]
+   },
+   "mtf_text": "SOXX turn ladder\n  5m   trend down  RSI  46.3 MACD -\u2191 | turned down (continuation) 2026-12-10 15:55: closed below the prior swing low 129.5 after the high 131.02 (2026-12-10 15:30) | next continuation down: close below 128.8 (-0.81%)\n  15m  trend down  RSI  42.2 MACD -\u2191 | turned down (continuation) 2026-12-10 13:15: closed below the prior swing low 130.1 after the high 137.2 (2026-12-10 09:45) | next turn up: close above 137.2 (+5.66%)\n  1h   trend down  RSI  41.9 MACD -\u2191 | turned down (reversal) 2026-12-10 12:30: closed below the prior swing low 130.1 after the high 137.2 (2026-12-10 09:30) | next turn up: close above 137.2 (+5.59%)\n  4h   trend down  RSI  42.1 MACD -\u2191 | turned down (reversal) 2026-12-10 13:30: closed below the prior swing low 129.68 after the high 137.2 (2026-12-10 09:30) | next turn up: close above 137.2 (+5.58%)\n  1D   trend down  RSI  42.0 MACD +\u2193 | turned up (reversal) 2026-12-01: closed above the prior swing high 142.27 after the low 118.18 (2026-11-25) | next continuation up: close above 148.45 (+14.21%)\n  cascade (turn down from the 131.02 swing at 2026-12-10 15:30): 5m confirmed 2026-12-10 15:55; 15m already trending down; 1h already trending down; 4h already trending down; 1D needs a close below 128.56 (-1.09%)",
+   "valuation": {
+    "etf": {
+     "pe": 22.44,
+     "earnings_yield": 0.0446,
+     "equity_risk_premium": -0.0042
+    },
+    "scenarios": null,
+    "implied_growth": null,
+    "flags": [],
+    "text": "SOXX iShares PHLX SOX Semiconductor  \u2014 price 129.85 USD, 10Y 4.88%\n  ETF P/E 22.44, earnings yield 4.46% vs 10Y 4.88% \u2192 equity risk premium -0.42pp"
+   },
+   "volume_vs_20d_avg": 0.13,
+   "today": {
+    "date": "2026-12-11",
+    "open": 130.1,
+    "gap_pct": 1.06,
+    "opening_range_15m": [
+     128.8,
+     130.88
+    ],
+    "high": 130.88,
+    "low": 128.8,
+    "last": 129.75,
+    "last_bar_et": "2026-12-11 09:45"
+   },
+   "h4": {
+    "score": -1.0,
+    "score_5_bars_ago": -1.0,
+    "verdict": "Bearish",
+    "mas": {
+     "EMA9": {
+      "value": 132.37,
+      "price_vs_pct": -1.85,
+      "slope_5_bars_pct": -2.02
+     },
+     "EMA21": {
+      "value": 135.02,
+      "price_vs_pct": -3.78,
+      "slope_5_bars_pct": -1.61
+     },
+     "SMA50": {
+      "value": 138.88,
+      "price_vs_pct": -6.45,
+      "slope_5_bars_pct": -1.48
+     },
+     "SMA200": {
+      "value": 166.21,
+      "price_vs_pct": -21.83,
+      "slope_5_bars_pct": -0.7
+     }
+    },
+    "not_scored": {
+     "WMA20": {
+      "value": 134.74,
+      "price_vs_pct": -3.58,
+      "slope_5_bars_pct": -1.66
+     },
+     "HMA55": {
+      "value": 133.55,
+      "price_vs_pct": -2.72,
+      "slope_5_bars_pct": -0.81,
+      "last_turn": {
+       "direction": "down",
+       "when": "2026-12-08 09:30",
+       "bars_ago": 6
+      }
+     }
+    },
+    "rsi14": 42.1,
+    "rsi14_5_bars_ago": 41.3,
+    "macd": {
+     "line": -2.737,
+     "signal": -2.179,
+     "hist": -0.558,
+     "hist_prev": -0.581,
+     "last_cross": {
+      "when": "2026-12-07 13:30",
+      "type": "bearish",
+      "bars_ago": 7
+     }
+    },
+    "asof": "2026-12-11 09:30"
+   },
+   "session": {
+    "date": "2026-12-11",
+    "open": 130.1,
+    "high": 130.88,
+    "low": 128.8,
+    "last": 129.92,
+    "vwap": 129.87
+   }
+  }
+ ]
+}
