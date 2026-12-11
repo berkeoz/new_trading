@@ -1,5 +1,5 @@
 {
- "generated_et": "2026-12-11 09:46",
+ "generated_et": "2026-12-11 15:46",
  "pillars": [
   "Inflation",
   "Labor",
@@ -7534,13 +7534,13 @@
    "kind": "level",
    "tier1": false,
    "unit": "%",
-   "latest_obs": "2026-12-09",
-   "latest_raw": 4.0,
-   "value": 4.0,
+   "latest_obs": "2026-12-11",
+   "latest_raw": 4.25,
+   "value": 4.25,
    "value_date": "2026-12-31",
    "prev": 4.0,
    "trend": "rising",
-   "pct_rank_10y": 66.0,
+   "pct_rank_10y": 71.0,
    "range_10y": [
     0.25,
     5.5
@@ -7592,7 +7592,7 @@
     },
     {
      "date": "2026-12",
-     "value": 4.0
+     "value": 4.25
     }
    ],
    "hist": {
@@ -7838,7 +7838,7 @@
      4.0,
      4.0,
      4.0,
-     4.0
+     4.25
     ]
    },
    "daily_or_weekly": true
@@ -12896,13 +12896,13 @@
    "kind": "level",
    "tier1": false,
    "unit": "",
-   "latest_obs": "2026-12-09",
-   "latest_raw": 37.04,
-   "value": 37.04,
+   "latest_obs": "2026-12-10",
+   "latest_raw": 36.71,
+   "value": 36.71,
    "value_date": "2026-12-31",
    "prev": 43.45,
    "trend": "falling",
-   "pct_rank_10y": 51.0,
+   "pct_rank_10y": 49.0,
    "range_10y": [
     21.32,
     170.55
@@ -12954,7 +12954,7 @@
     },
     {
      "date": "2026-12",
-     "value": 37.04
+     "value": 36.71
     }
    ],
    "hist": {
@@ -13200,7 +13200,7 @@
      52.24,
      58.48,
      43.45,
-     37.04
+     36.71
     ]
    },
    "daily_or_weekly": true
@@ -13210,11 +13210,11 @@
   "Inflation": "elevated, re-accelerating (core CPI 2.9% y/y, 3.6% 3-month annualized)",
   "Labor": "softening (unemployment 4.0%, payrolls 3-month avg +47k)",
   "Growth": "solid (real GDP 4.3% annualized, retail sales +6.8% y/y)",
-  "Fed & rates": "mildly restrictive (real policy rate ~+0.7pp = fed funds 4.00% minus core PCE 3.3%)",
+  "Fed & rates": "mildly restrictive (real policy rate ~+1.0pp = fed funds 4.25% minus core PCE 3.3%)",
   "Financial conditions": "loose (NFCI -0.42, high-yield spread 3.76pp)",
   "Recession signals": "none flashing (Sahm -0.03, 10Y-2Y +0.15pp, NY Fed 12-month odds 17%, CFNAI -0.05)",
   "Valuation": "rich (stock market value 236% of GDP, 92th percentile of 10 years; dot-com peak 163% in 2000-01, same measure)",
-  "Oil": "WTI $84 (+47% y/y), price trend stable, oil volatility 37 (51th percentile)"
+  "Oil": "WTI $84 (+47% y/y), price trend stable, oil volatility 37 (49th percentile)"
  },
  "fed_futures": {
   "effr": 3.89,
@@ -13232,44 +13232,44 @@
    {
     "month": "2027-02",
     "symbol": "ZQG27.CBT",
-    "implied": 4.32
+    "implied": 4.335
    },
    {
     "month": "2027-03",
     "symbol": "ZQH27.CBT",
-    "implied": 4.4
+    "implied": 4.415
    },
    {
     "month": "2027-04",
     "symbol": "ZQJ27.CBT",
-    "implied": 4.49
+    "implied": 4.505
    },
    {
     "month": "2027-05",
     "symbol": "ZQK27.CBT",
-    "implied": 4.565
+    "implied": 4.58
    },
    {
     "month": "2027-06",
     "symbol": "ZQM27.CBT",
-    "implied": 4.62
+    "implied": 4.64
    },
    {
     "month": "2027-07",
     "symbol": "ZQN27.CBT",
-    "implied": 4.65
+    "implied": 4.665
    },
    {
     "month": "2027-08",
     "symbol": "ZQQ27.CBT",
-    "implied": 4.66
+    "implied": 4.68
    }
   ],
   "meetings": [],
   "note": "Implied from 30-day fed funds futures (Yahoo, ZQ contracts) with the CME FedWatch method; approximate, assumes 25 bp steps.",
   "target_range": [
-   3.75,
-   4.0
+   4.0,
+   4.25
   ]
  },
  "errors": {}
