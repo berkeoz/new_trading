@@ -977,7 +977,20 @@
    "expiry": "2027-01-15",
    "strike": 640,
    "entry": 2.35,
-   "exits": [],
+   "exits": [
+    {
+     "date": "2026-12-10",
+     "price": 4.35,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2131085286150983878"
+    },
+    {
+     "date": "2026-12-10",
+     "price": 4.65,
+     "part": 0.5,
+     "post": "https://x.com/kpakcharts/status/2131091076597391655"
+    }
+   ],
    "post": "https://x.com/kpakcharts/status/2127751400524312629",
    "note": ""
   },
@@ -1005,6 +1018,32 @@
     }
    ],
    "post": "https://x.com/kpakcharts/status/2128227551772590556",
+   "note": ""
+  },
+  {
+   "id": "2131097956531236940",
+   "date": "2026-12-08",
+   "ticker": "META",
+   "kind": "put",
+   "contract": "Jan15 520P",
+   "expiry": "2027-01-15",
+   "strike": 520,
+   "entry": 2.7,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2131097956531236940",
+   "note": "alerted Dec 8 (alert post not captured; linked to his Dec 10 'hit 3.85' follow-up); in his Dec 10 position list"
+  },
+  {
+   "id": "2131051442068681208",
+   "date": "2026-12-10",
+   "ticker": "SPCX",
+   "kind": "put",
+   "contract": "Jan22 115P",
+   "expiry": "2027-01-22",
+   "strike": 115,
+   "entry": 2.31,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2131051442068681208",
    "note": ""
   }
  ]
