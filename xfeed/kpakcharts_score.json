@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-11 09:10 ET",
+ "updated": "2026-12-11 13:10 ET",
  "since": "2026-03-11",
  "method": "Every entry and exit @kpakcharts posted with a price, read from his X posts since Mar 11, 2026. He says losing option trades are not called out ('if I don't post an exit, assume it went to zero'), so an option with no exit post is scored at its value on expiry day (intrinsic value from the underlying's close); a stock/ETF with no exit post is scored with daily prices (his stop, or the close on the day it left his position list). Returns are per trade on the premium (options), on the risk (credit spreads) or on the entry price (shares).",
  "all": {
-  "n": 50,
-  "wins": 24,
+  "n": 52,
+  "wins": 26,
   "losses": 26,
-  "win_rate": 48,
-  "avg_ret": 7.2,
-  "median_ret": -11.3,
+  "win_rate": 50,
+  "avg_ret": 8.0,
+  "median_ret": 5.6,
   "best": 305.1,
   "worst": -100.0,
-  "sum_ret": 357.6
+  "sum_ret": 414.6
  },
  "announced": {
-  "n": 27,
-  "wins": 23,
+  "n": 29,
+  "wins": 25,
   "losses": 4,
-  "win_rate": 85,
-  "avg_ret": 88.0,
-  "median_ret": 79.8,
+  "win_rate": 86,
+  "avg_ret": 83.9,
+  "median_ret": 78.1,
   "best": 305.1,
   "worst": -76.7,
-  "sum_ret": 2376.0
+  "sum_ret": 2433.0
  },
  "silent": {
   "n": 23,
@@ -35,7 +35,7 @@
   "worst": -100.0,
   "sum_ret": -2018.4
  },
- "open": 4,
+ "open": 2,
  "by_kind": {
   "call": {
    "n": 6,
@@ -47,6 +47,17 @@
    "best": 213.8,
    "worst": -100.0,
    "sum_ret": 366.2
+  },
+  "call credit spread": {
+   "n": 1,
+   "wins": 1,
+   "losses": 0,
+   "win_rate": 100,
+   "avg_ret": 51.3,
+   "median_ret": 51.3,
+   "best": 51.3,
+   "worst": 51.3,
+   "sum_ret": 51.3
   },
   "put": {
    "n": 37,
@@ -60,15 +71,15 @@
    "sum_ret": -31.0
   },
   "stock": {
-   "n": 7,
-   "wins": 5,
+   "n": 8,
+   "wins": 6,
    "losses": 2,
-   "win_rate": 71,
-   "avg_ret": 3.2,
+   "win_rate": 75,
+   "avg_ret": 3.5,
    "median_ret": 8.2,
    "best": 13.2,
    "worst": -14.6,
-   "sum_ret": 22.4
+   "sum_ret": 28.1
   }
  },
  "trades": [
@@ -175,9 +186,16 @@
    "expiry": null,
    "strike": null,
    "entry": 9.61,
-   "exits": [],
+   "exits": [
+    {
+     "date": "2026-12-11",
+     "price": 10.16,
+     "part": 1,
+     "post": "https://x.com/kpakcharts/status/2131416440284549284"
+    }
+   ],
    "post": "https://x.com/kpakcharts/status/2127396883597332592",
-   "note": "AAPL 1x bear ETF; stop raised to breakeven Dec 3; open: 100% still held, marked at 10.08",
+   "note": "AAPL 1x bear ETF; stop raised to breakeven Dec 3",
    "stop_pct": 8,
    "stop_moves": [
     {
@@ -185,9 +203,9 @@
      "level": 9.61
     }
    ],
-   "status": "open",
-   "ret_pct": 4.9,
-   "method": "",
+   "status": "win",
+   "ret_pct": 5.7,
+   "method": "his exits",
    "silent": false
   },
   {
@@ -199,13 +217,20 @@
    "expiry": "2027-01-15",
    "strike": 365,
    "entry": 4.13,
-   "exits": [],
+   "exits": [
+    {
+     "date": "2026-12-11",
+     "price": 1.12,
+     "part": 1,
+     "post": "https://x.com/kpakcharts/status/2131415860942426206"
+    }
+   ],
    "post": "https://x.com/kpakcharts/status/2126370615364075705",
-   "note": "open: 100% still held (expires 2027-01-15)",
+   "note": "",
    "strike2": 375,
-   "status": "open",
-   "ret_pct": null,
-   "method": "",
+   "status": "win",
+   "ret_pct": 51.3,
+   "method": "his exits",
    "silent": false
   },
   {
