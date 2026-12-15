@@ -1,13 +1,13 @@
 {
  "start": "2026-10-19",
- "cash": 75747.57453155518,
+ "cash": 75543.17435455322,
  "positions": {
   "JNJ": {
    "shares": 18,
    "entry_price": 267.005,
    "entry_date": "2026-11-19 09:45",
    "spy_entry": 736.9580078125,
-   "last": 259.55,
+   "last": 257.3682,
    "theme": "Quality health care",
    "thesis": "Low-beta pharma and medtech cash flows; Minervini 6/7, Stage 2, at 258.48, below its 50-day average 266.39 but above the rising 200-day 250.26; analyst target 284.7.",
    "conviction": 1,
@@ -29,7 +29,7 @@
    "entry_price": 225.83,
    "entry_date": "2026-11-19 09:45",
    "spy_entry": 736.9580078125,
-   "last": 220.05,
+   "last": 220.325,
    "theme": "Higher-for-longer financials",
    "thesis": "Short rates heading toward 4.5% boost float income while auto pricing keeps pace with claims; forward P/E 14.0, Minervini 5/7, Stage 2, at 223.23 at the 223.69 level (9 touches), above the 215.25 support and the 200-day 212.94.",
    "conviction": 1,
@@ -51,7 +51,7 @@
    "entry_price": 1048.7,
    "entry_date": "2026-11-23 16:16",
    "spy_entry": 722.3900146484375,
-   "last": 1054.8,
+   "last": 1051.21,
    "theme": "Quality health care",
    "thesis": "Largest US drug distributor growing with GLP-1 and specialty volumes without drug-pricing risk; Minervini 7/7, Stage 2, forward P/E 20.4, at 1071.00 above the 1038.61 support and the 50-day 1026.70; analyst target 1174.",
    "conviction": 1,
@@ -68,34 +68,12 @@
     "high": 1050
    }
   },
-  "XLF": {
-   "shares": 88,
-   "entry_price": 56.425,
-   "entry_date": "2026-12-03 13:21",
-   "spy_entry": 738.4949951171875,
-   "last": 53.675,
-   "theme": "Higher-for-longer financials",
-   "thesis": "The rotation model flags financials as favoured by the overheat regime; XLF at 54.29 sits on the 54.12 support and the 200-day 54.06 but has slipped to Stage 3 (Minervini 4/7). The thesis holds only while the 200-day holds; the stop stays at 53.6.",
-   "conviction": 1,
-   "stop": 53.6,
-   "target": 61,
-   "invalidation": "A daily close below 53.6 (under the 200-day and the 54.12 support) or credit stress spreading from regional banks (KRE -14% over 1 month).",
-   "catalysts": [
-    "Bank Q4 results mid-January (dates n/a)",
-    "PPI Dec 15"
-   ],
-   "entry": {
-    "type": "zone",
-    "low": 55.5,
-    "high": 56.5
-   }
-  },
   "XLP": {
    "shares": 55,
    "entry_price": 89.28,
    "entry_date": "2026-12-11 16:15",
    "spy_entry": 705.3699951171875,
-   "last": 89.04,
+   "last": 88.94,
    "theme": "Defensive consumer compounder",
    "thesis": "Staples lead SPY by 13.5pp over 3 months; Minervini 6/7, Stage 2, bought this run at 89.28 on the 88.92 support (7 touches) and the 50-day average.",
    "conviction": 1,
@@ -110,6 +88,28 @@
     "type": "zone",
     "low": 88,
     "high": 89.5
+   }
+  },
+  "WMT": {
+   "shares": 40,
+   "entry_price": 122.37,
+   "entry_date": "2026-12-15 10:05",
+   "spy_entry": 697.4199829101562,
+   "last": 122.37,
+   "theme": "Defensive consumer compounder",
+   "thesis": "The largest beneficiary of consumer trade-down, with grocery share gains and growing ad income; at 124.17 just above the 122.3 support (5 touches) and its 50-day 122.35. The valuation (forward P/E 38.5) argues for buying near support only.",
+   "conviction": 1,
+   "stop": 115.5,
+   "target": 136,
+   "invalidation": "A daily close below 115.5 (under the 116.87 support and the 200-day 118.75).",
+   "catalysts": [
+    "Holiday sales commentary",
+    "Q4 FY27 results in February (date n/a)"
+   ],
+   "entry": {
+    "type": "zone",
+    "low": 121,
+    "high": 123.5
    }
   }
  },
@@ -131,26 +131,7 @@
     "Drug-pricing oversight from the new Congress (January)"
    ],
    "added": "2026-10-19",
-   "last": 1362.92
-  },
-  "WMT": {
-   "theme": "Defensive consumer compounder",
-   "thesis": "The largest beneficiary of consumer trade-down, with grocery share gains and growing ad income; at 124.17 just above the 122.3 support (5 touches) and its 50-day 122.35. The valuation (forward P/E 38.5) argues for buying near support only.",
-   "conviction": 1,
-   "entry": {
-    "type": "zone",
-    "low": 121,
-    "high": 123.5
-   },
-   "stop": 115.5,
-   "target": 136,
-   "invalidation": "A daily close below 115.5 (under the 116.87 support and the 200-day 118.75).",
-   "catalysts": [
-    "Holiday sales commentary",
-    "Q4 FY27 results in February (date n/a)"
-   ],
-   "added": "2026-11-02",
-   "last": 122.62
+   "last": 1358.1899
   },
   "CME": {
    "theme": "Higher-for-longer financials",
@@ -169,7 +150,7 @@
     "FOMC Jan 26-27"
    ],
    "added": "2026-11-20",
-   "last": 314.93
+   "last": 311.13
   },
   "HACK": {
    "theme": "Cybersecurity spending",
@@ -188,7 +169,7 @@
     "Q4 software earnings in late January (dates n/a)"
    ],
    "added": "2026-12-11",
-   "last": 134.19
+   "last": 134.43
   }
  },
  "closed": [
@@ -295,6 +276,19 @@
    "ret_pct": -6.96,
    "reason": "stop 141.5 hit",
    "spy_entry": 767.0499877929688
+  },
+  {
+   "symbol": "XLF",
+   "theme": "Higher-for-longer financials",
+   "shares": 88,
+   "entry_price": 56.425,
+   "entry_date": "2026-12-03 13:21",
+   "exit_price": 53.3,
+   "exit_date": "2026-12-15 10:05",
+   "pnl": -275.0,
+   "ret_pct": -5.54,
+   "reason": "stop 53.6 hit",
+   "spy_entry": 738.4949951171875
   }
  ],
  "equity": [
@@ -482,6 +476,11 @@
    "date": "2026-12-14",
    "equity": 99100.37,
    "spy": 697.39
+  },
+  {
+   "date": "2026-12-15",
+   "equity": 99014.29,
+   "spy": 697.42
   }
  ],
  "events": [
@@ -712,12 +711,24 @@
    "kind": "watch",
    "symbol": "HACK",
    "text": "added to the watch list (Cybersecurity spending): buy zone 120-125, stop 114, target 146, conviction 1"
+  },
+  {
+   "time": "2026-12-15 10:05",
+   "kind": "sell",
+   "symbol": "XLF",
+   "text": "sold 88 at 53.30 (stop 53.6 hit); P&L -275 (-5.5%)"
+  },
+  {
+   "time": "2026-12-15 10:05",
+   "kind": "buy",
+   "symbol": "WMT",
+   "text": "bought 40 at 122.37 (4,895, 5% target weight)"
   }
  ],
  "outlook_id": "2026-12-11",
  "outlook_applied": "2026-12-11T16:22-05:00",
- "updated": "2026-12-14T19:03-05:00",
- "spy_last": 697.3900146484375,
+ "updated": "2026-12-15T10:05-05:00",
+ "spy_last": 697.4199829101562,
  "outlook": {
   "id": "2026-12-11",
   "horizon": "6-12 months",

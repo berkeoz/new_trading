@@ -1,5 +1,5 @@
 {
- "generated_et": "2026-12-14 19:04",
+ "generated_et": "2026-12-15 10:05",
  "pillars": [
   "Inflation",
   "Labor",
@@ -6904,22 +6904,18 @@
    "kind": "level",
    "tier1": false,
    "unit": "",
-   "latest_obs": "2026-11-01",
-   "latest_raw": 7.8,
-   "value": 7.8,
-   "value_date": "2026-11-30",
-   "prev": 25.5,
+   "latest_obs": "2026-12-01",
+   "latest_raw": 15.9,
+   "value": 15.9,
+   "value_date": "2026-12-31",
+   "prev": 7.8,
    "trend": "stable",
-   "pct_rank_10y": 53.0,
+   "pct_rank_10y": 72.0,
    "range_10y": [
     -80.0,
     35.8
    ],
    "table12": [
-    {
-     "date": "2025-12",
-     "value": -3.7
-    },
     {
      "date": "2026-01",
      "value": 7.7
@@ -6963,11 +6959,14 @@
     {
      "date": "2026-11",
      "value": 7.8
+    },
+    {
+     "date": "2026-12",
+     "value": 15.9
     }
    ],
    "hist": {
     "x": [
-     "2016-12",
      "2017-01",
      "2017-02",
      "2017-03",
@@ -7086,10 +7085,10 @@
      "2026-08",
      "2026-09",
      "2026-10",
-     "2026-11"
+     "2026-11",
+     "2026-12"
     ],
     "y": [
-     9.6,
      9.8,
      19.5,
      18.1,
@@ -7208,7 +7207,8 @@
      20.6,
      7.6,
      25.5,
-     7.8
+     7.8,
+     15.9
     ]
    }
   },
@@ -7534,7 +7534,7 @@
    "kind": "level",
    "tier1": false,
    "unit": "%",
-   "latest_obs": "2026-12-14",
+   "latest_obs": "2026-12-15",
    "latest_raw": 4.25,
    "value": 4.25,
    "value_date": "2026-12-31",
@@ -12106,9 +12106,9 @@
    "kind": "level",
    "tier1": false,
    "unit": "%",
-   "latest_obs": "2026-12-11",
-   "latest_raw": 236.656,
-   "value": 236.656,
+   "latest_obs": "2026-12-14",
+   "latest_raw": 234.072,
+   "value": 234.072,
    "value_date": "2026-12-31",
    "prev": 254.662,
    "trend": "rising",
@@ -12164,7 +12164,7 @@
     },
     {
      "date": "2026-12",
-     "value": 236.656
+     "value": 234.072
     }
    ],
    "hist": {
@@ -12250,7 +12250,7 @@
      220.236,
      258.949,
      254.662,
-     236.656
+     234.072
     ]
    },
    "daily_or_weekly": true
@@ -13213,7 +13213,7 @@
   "Fed & rates": "mildly restrictive (real policy rate ~+1.0pp = fed funds 4.25% minus core PCE 3.3%)",
   "Financial conditions": "loose (NFCI -0.42, high-yield spread 3.80pp)",
   "Recession signals": "none flashing (Sahm -0.03, 10Y-2Y +0.14pp, NY Fed 12-month odds 18%, CFNAI -0.05)",
-  "Valuation": "rich (stock market value 237% of GDP, 92th percentile of 10 years; dot-com peak 163% in 2000-01, same measure)",
+  "Valuation": "rich (stock market value 234% of GDP, 92th percentile of 10 years; dot-com peak 163% in 2000-01, same measure)",
   "Oil": "WTI $84 (+47% y/y), price trend stable, oil volatility 40 (60th percentile)"
  },
  "fed_futures": {
@@ -13222,47 +13222,47 @@
    {
     "month": "2026-12",
     "symbol": "ZQZ26.CBT",
-    "implied": 4.065
+    "implied": 4.067
    },
    {
     "month": "2027-01",
     "symbol": "ZQF27.CBT",
-    "implied": 4.165
+    "implied": 4.17
    },
    {
     "month": "2027-02",
     "symbol": "ZQG27.CBT",
-    "implied": 4.35
+    "implied": 4.355
    },
    {
     "month": "2027-03",
     "symbol": "ZQH27.CBT",
-    "implied": 4.425
+    "implied": 4.435
    },
    {
     "month": "2027-04",
     "symbol": "ZQJ27.CBT",
-    "implied": 4.515
+    "implied": 4.535
    },
    {
     "month": "2027-05",
     "symbol": "ZQK27.CBT",
-    "implied": 4.58
+    "implied": 4.605
    },
    {
     "month": "2027-06",
     "symbol": "ZQM27.CBT",
-    "implied": 4.63
+    "implied": 4.655
    },
    {
     "month": "2027-07",
     "symbol": "ZQN27.CBT",
-    "implied": 4.65
+    "implied": 4.675
    },
    {
     "month": "2027-08",
     "symbol": "ZQQ27.CBT",
-    "implied": 4.655
+    "implied": 4.675
    }
   ],
   "meetings": [],
