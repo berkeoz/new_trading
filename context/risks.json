@@ -1,109 +1,410 @@
-{"updated": "2026-12-14 19:30", "full_review": "2026-12-10 20:40",
- "summary": "The Fed's hiking path remains the top market risk: the 13-week bill hit a 3-month high (4.26%) and Polymarket prices about 77% for a January hike before Tuesday's PPI, while Musalem says rates are still too low. AI-capex financing is the second: chips fell about 3% on Dec 14 despite Oracle's beat after the bell, with Lutnick's export-control testimony on Dec 17. The Trump-Xi dinner on Dec 15 is the main upside catalyst; the funding fight and Israel's government formation are resolved, and Hormuz incidents carry no lasting oil premium (Brent 84.5).",
+{
+ "updated": "2026-12-15 15:50",
+ "full_review": "2026-12-10 20:40",
+ "summary": "The Fed's hiking path is the top market risk: core PPI rose 0.4% m/m (vs 0.2%) and Williams said further tightening is likely next year, putting January hike odds near 85% (FedWatch). AI chips are second: Nvidia halted China shipments of several export-compliant chips and hit a new 52-week low ahead of Lutnick's Dec 17 testimony and Micron. Tonight's Trump-Xi dinner is the main upside catalyst; Hormuz incidents still carry no oil premium (Brent 81.7, a 3-month low).",
  "risks": [
-  {"id": "fed-hawkish", "title": "Fed hiking path (Chair Warsh)", "region": "United States", "category": "policy",
-   "status": "Dec 14: Musalem says rates are still too low and more hikes are needed; the 13-week bill rose to 4.263% (3-month high) while the 10Y fell to 4.859%. Polymarket prices a January 27 hike at about 77% (Dec 13). Background: the FOMC hiked to 4.00-4.25% on Dec 9 (dots: at least two 2027 hikes); November CPI core 2.9% y/y. Next: PPI Dec 15 (consensus -0.2% m/m, core +0.2%), retail sales Dec 16, PCE Dec 23, FOMC Jan 26-27", "next_date": "2026-12-15",
-   "odds": "January 2027 hike about 77% (Polymarket, Dec 13); 74-76% (CME FedWatch, Dec 10); futures imply 4.165% Jan, 4.63% Jun 2027", "trend": "rising", "channels": ["rates", "dollar", "tech", "small caps", "housing", "regional banks"],
-   "affected": ["QQQ", "SOXX", "SPY", "IWM", "KRE", "Higher-for-longer financials theme (PGR, CME, XLF)"],
-   "market_pricing": "13-week bill 4.263% (3-month high); 10Y 4.859%; DXY 105.93 (3-month high); VIX 24.61 with VIX9D 25.27 above it",
+  {
+   "id": "fed-hawkish",
+   "title": "Fed hiking path (Chair Warsh)",
+   "region": "United States",
+   "category": "policy",
+   "status": "Dec 15: November core PPI +0.4% m/m (vs +0.2%), 4.9% y/y; headline -0.1% m/m, 5.7% y/y. NY Fed's Williams (voter) said 'some further tightening' will likely be appropriate next year and called inflation much too high. 13-week bill 4.272% (3-month high) while the 10Y fell to 4.839%. Next: retail sales Dec 16, PCE Dec 23, FOMC Jan 26-27",
+   "next_date": "2026-12-16",
+   "odds": "January 2027 hike about 85% (CME FedWatch, Dec 15, via Startup Fortune); about 77% (Polymarket, Dec 13); futures imply 4.165% Jan, 4.345% Feb, 4.625% Jun 2027",
+   "trend": "rising",
+   "channels": [
+    "rates",
+    "dollar",
+    "tech",
+    "small caps",
+    "housing",
+    "regional banks"
+   ],
+   "affected": [
+    "QQQ",
+    "SOXX",
+    "SPY",
+    "IWM",
+    "KRE",
+    "Higher-for-longer financials theme (PGR, CME, XLF)"
+   ],
+   "market_pricing": "13-week bill 4.272% (3-month high); 10Y 4.839% (3-month low); DXY 105.73; VIX 24.49 with VIX9D 24.94",
    "impact": "A hot PPI/PCE would lock in January and push the 10Y back toward 5%, extending the tech de-rating; soft December data would lower hike odds and relieve long-duration growth",
-   "sources": ["https://unusualwhales.com/news/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13", "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html", "https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back"]},
-  {"id": "ai-chips-nvidia", "title": "AI trade: Nvidia probes, AI-capex financing and export controls", "region": "United States", "category": "policy",
-   "status": "Dec 14: Nvidia erased a 2% gain and closed about -3% near $123.6 (below its $126.60 #1 volume level); the chip index fell 3.07%. Oracle beat after the bell (EPS $2.04 vs $1.89, revenue $22.1B, cloud +80%, guide above) but capex of about $30.8B left free cash flow negative and backlog fell to about $638B; shares rose about 3-6% after hours. Commerce Secretary Lutnick testifies Dec 17 on how Nvidia chips reached China; Micron reports Dec 17", "next_date": "2026-12-17",
-   "odds": "n/a", "trend": "rising", "channels": ["semis", "AI capex", "Nasdaq", "industrials", "utilities", "credit"],
-   "affected": ["SOXX", "QQQ", "SPY", "XLU", "XLI"],
-   "market_pricing": "SOXX 129.36 (-3.28%), rejected under the 137.20 FVG; QQQ 631.80 near 629.67 support; SMH -15.8pp vs SPY over 3 months",
+   "sources": [
+    "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+    "https://startupfortune.com/hot-core-ppi-keeps-a-january-fed-hike-firmly-in-play-as-retail-sales-loom/",
+    "https://www.bls.gov/news.release/ppi.nr0.htm"
+   ]
+  },
+  {
+   "id": "ai-chips-nvidia",
+   "title": "AI trade: Nvidia probes, AI-capex financing and export controls",
+   "region": "United States",
+   "category": "policy",
+   "status": "Dec 15: Reuters reported Nvidia halted China shipments of several AI chips that meet US export rules (L20, RTX Pro 5000/6000D among them); Nvidia hit a new 52-week low near $119.76 (CNBC). Oracle rose about 4-8% after its beat. SOXX still closed the session green (+0.9% at 15:45). Lutnick testifies at Senate Banking Dec 17; Micron reports Dec 17 after the close",
+   "next_date": "2026-12-17",
+   "odds": "n/a",
+   "trend": "rising",
+   "channels": [
+    "semis",
+    "AI capex",
+    "Nasdaq",
+    "industrials",
+    "utilities",
+    "credit"
+   ],
+   "affected": [
+    "SOXX",
+    "QQQ",
+    "SPY",
+    "XLU",
+    "XLI"
+   ],
+   "market_pricing": "SOXX 130.50 (+0.89%), holding 128.56; QQQ 631.41 on 629.27 support; SMH -15.9pp vs SPY over 3 months",
    "impact": "New probe findings, a weak Micron guide or more project pauses would push SOXX toward 122-119 and QQQ toward 619-609; a sustained Oracle rally and a strong Micron would let semis rebuild toward 134.8-137.2",
-   "sources": ["https://unusualwhales.com/news/stock-market-close-tech-slides-oracle-after-hours-2026-12-14", "https://chipdispatch.com/articles/oracle-lifts-guidance-after-22-1b-quarter-but-burns-24-4b-in-cash", "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-14", "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"]},
-  {"id": "china-taiwan-chips", "title": "US-China trade truce, export controls and Taiwan", "region": "Asia", "category": "trade",
-   "status": "Xi arrived in Miami Dec 13 for the G20 (Dec 14-15) and attended the first plenary with Trump; a bilateral dinner is set for Tuesday evening Dec 15. Trump said Dec 10 he will extend the truce (expires Jan 10) but sidestepped questions on it; no readout yet. Chip-smuggling probes overshadow the talks", "next_date": "2026-12-15",
-   "odds": "n/a", "trend": "stable", "channels": ["semis", "tech", "supply chains", "rare earths", "agriculture"],
-   "affected": ["SOXX", "QQQ"],
-   "market_pricing": "No relief priced: SOXX -3.28% on Dec 14",
+   "sources": [
+    "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
+    "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+    "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+   ]
+  },
+  {
+   "id": "china-taiwan-chips",
+   "title": "US-China trade truce, export controls and Taiwan",
+   "region": "Asia",
+   "category": "trade",
+   "status": "Trump hosts Xi for a bilateral dinner tonight (Dec 15) at the close of the Miami G20; Trump said Dec 14 he is confident the truce (expires Jan 10) will be extended; China refers questions to 'competent authorities'. No readout yet; Nvidia's China shipment halt and chip probes overshadow the talks",
+   "next_date": "2026-12-15",
+   "odds": "n/a",
+   "trend": "stable",
+   "channels": [
+    "semis",
+    "tech",
+    "supply chains",
+    "rare earths",
+    "agriculture"
+   ],
+   "affected": [
+    "SOXX",
+    "QQQ"
+   ],
+   "market_pricing": "No relief priced: SOXX near its 130.14 record print, -4.4pp vs SPY over 1 month",
    "impact": "A formal extension and rare-earth assurances would remove a January cliff for semis; a cold dinner, rare-earth curbs or retaliation for the Section 301 plan would hit semis first",
-   "sources": ["https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/", "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage", "https://www.bloomberg.com/news/articles/2026-12-10/trump-says-us-will-extend-its-trade-truce-with-china"]},
-  {"id": "japan-yen", "title": "Japan: yen near 162, intervention risk and the BOJ", "region": "Japan", "category": "policy",
-   "status": "USD/JPY about 161.9 (ECB fix, Dec 14), above its July peak area; Japan spent about ¥27.1T on intervention in 2026; December warnings verbal only. The BOJ meets Dec 17-18; most economists expect a hike to 1.5%. DXY made a new 3-month high on Dec 14", "next_date": "2026-12-18",
-   "odds": "BOJ December hike: 86% of economists polled expect it; about 95% market-priced (Japan Times, Dec 2)", "trend": "rising", "channels": ["dollar", "yen carry trade", "global bonds"],
-   "affected": ["QQQ", "SOXX", "SPY"],
-   "market_pricing": "DXY 105.93 (3-month high); USD/JPY about 161.9",
+   "sources": [
+    "https://www.aninews.in/news/world/us/trump-xi-set-for-fourth-meeting-this-year-over-g20-dinner-in-miami-amid-trade-chip-tensions20261215211714/",
+    "https://www.investing.com/news/economy-news/trump-to-host-xi-for-dinner-at-end-of-miami-g20-summit--reuters-5083603"
+   ]
+  },
+  {
+   "id": "japan-yen",
+   "title": "Japan: yen near 162, intervention risk and the BOJ",
+   "region": "Japan",
+   "category": "policy",
+   "status": "USD/JPY about 161.5, inside the 160-163 intervention zone (July intervention near 163). The BOJ decides Dec 18; a hike to 1.5% is near-certain, so the yen hinges on Ueda's guidance; analysts warn of a 'hike and sell' reaction",
+   "next_date": "2026-12-18",
+   "odds": "BOJ December hike: 86% of economists polled expect it; about 95% market-priced (Japan Times, Dec 2)",
+   "trend": "rising",
+   "channels": [
+    "dollar",
+    "yen carry trade",
+    "global bonds"
+   ],
+   "affected": [
+    "QQQ",
+    "SOXX",
+    "SPY"
+   ],
+   "market_pricing": "DXY 105.73 near its 3-month high; USD/JPY about 161.5",
    "impact": "Intervention near 162-164 or a hawkish BOJ guide could unwind yen carry trades and hit high-beta tech (as in Aug 2024); a stable yen keeps it background",
-   "sources": ["https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-14", "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/"]},
-  {"id": "fed-independence-cook", "title": "Fed independence: White House hearing on removing Governor Cook", "region": "United States", "category": "policy",
-   "status": "The White House held its hearing on alleged mortgage-application misstatements by Fed Governor Cook on Dec 14 as scheduled; her lawyer called it unfair and she said she would not attend. The panel will recommend whether there is cause to fire her; the outcome was not found. The Supreme Court ruled in June that she needs notice and a chance to respond; the related lawsuit has an update due in early January", "next_date": "",
-   "odds": "n/a", "trend": "rising", "channels": ["rates", "dollar", "term premium", "gold"],
-   "affected": ["SPY", "QQQ"],
+   "sources": [
+    "https://investinglive.com/central-banks/a-december-boj-hike-may-not-be-enough-why-a-fuzzy-endpoint-keeps-yen-bears-circling/",
+    "https://www.thestar.com.my/business/insight/2026/12/11/the-yens-quiet-unravelling-poised-to-test-tokyos-nerve-further"
+   ]
+  },
+  {
+   "id": "fed-independence-cook",
+   "title": "Fed independence: White House hearing on removing Governor Cook",
+   "region": "United States",
+   "category": "policy",
+   "status": "The Dec 14 White House hearing on Governor Cook went ahead without her; the committee will recommend to Trump on cause after a further written statement from Cook. No recommendation reported as of Dec 15",
+   "next_date": "",
+   "odds": "n/a",
+   "trend": "rising",
+   "channels": [
+    "rates",
+    "dollar",
+    "term premium",
+    "gold"
+   ],
+   "affected": [
+    "SPY",
+    "QQQ"
+   ],
    "market_pricing": "No visible reaction; long yields fell on Dec 14",
    "impact": "A removal would raise questions about Fed independence and could lift term premia and weaken the dollar; a stalled process keeps it a headline risk",
-   "sources": ["https://news.bgov.com/banking-law/white-house-keeps-monday-hearing-on-feds-cook-despite-rebuff", "https://stockanalysis.com/news/fed-cook-to-skip-white-house-hearing/", "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"]},
-  {"id": "us-iran-hormuz", "title": "US-Iran war and the Strait of Hormuz", "region": "Middle East", "category": "war",
-   "status": "Dec 14: UKMTO reported a tanker leaving the strait struck by an unknown projectile 11nm northeast of Limah, Oman (fire, no casualties); the IRGC claims five tankers hit mines since Sunday, which CENTCOM rejects. Crude bounced from a 4-month low, then gave it back. Trump has said he is 'not rushing' on Iran until the new year", "next_date": "",
-   "odds": "14-day US-strike pause beginning by Dec 31: 74.8% (Polymarket, Dec 2); US-Iran final deal this year about 5% (Polymarket, mid-November)", "trend": "stable", "channels": ["oil", "LNG", "rates", "inflation", "defense", "shipping"],
-   "affected": ["SPY", "QQQ", "SOXX", "Energy supply squeeze theme (EOG)", "LMT", "XLE"],
-   "market_pricing": "Brent 84.47, WTI 77.25 (near 4-month lows; -22% / -27% over 3 months): no lasting war premium",
+   "sources": [
+    "https://news.bgov.com/banking-law/white-house-keeps-monday-hearing-on-feds-cook-despite-rebuff",
+    "https://stockanalysis.com/news/fed-cook-to-skip-white-house-hearing/",
+    "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+   ]
+  },
+  {
+   "id": "us-iran-hormuz",
+   "title": "US-Iran war and the Strait of Hormuz",
+   "region": "Middle East",
+   "category": "war",
+   "status": "Dec 15: UKMTO reported another tanker hit by an unknown projectile in the strait (fire); CENTCOM still denies the IRGC's mine claims. Brent fell to its lowest since early August on surplus fears regardless. Trump has said he is 'not rushing' on Iran until the new year",
+   "next_date": "",
+   "odds": "14-day US-strike pause beginning by Dec 31: 74.8% (Polymarket, Dec 2); US-Iran final deal this year about 5% (Polymarket, mid-November)",
+   "trend": "stable",
+   "channels": [
+    "oil",
+    "LNG",
+    "rates",
+    "inflation",
+    "defense",
+    "shipping"
+   ],
+   "affected": [
+    "SPY",
+    "QQQ",
+    "SOXX",
+    "Energy supply squeeze theme (EOG)",
+    "LMT",
+    "XLE"
+   ],
+   "market_pricing": "Brent 81.70 (-3.6%), WTI 76.00: 3-month lows, no war premium",
    "impact": "A verified hit on Gulf export infrastructure would send Brent back above $100 and add to hike pricing; a strike pause or deal would push Brent toward the low $80s or below, helping consumers and transports and hurting energy and defense",
-   "sources": ["https://commodity-board.com/crude-oil-prices-rebound-on-reported-mine-strikes-near-hormuz", "https://energynews.pro/en/crude-rebounds-after-new-tanker-attacks-in-the-strait-of-hormuz", "https://wisevoter.com/world/us/2026/12/02/polymarket-odds-iran-strike-pause-74-8"]},
-  {"id": "crypto-quantum", "title": "Crypto crash after the NSA post-quantum advisory", "region": "United States", "category": "policy",
-   "status": "Bitcoin fell to about $45.7K on Dec 14 (-3.9%; -25% over a month), close to the about $43K low hit after the Dec 2-3 NSA post-quantum advisory; Dec 14 coverage ties the drop to more Fed hikes being priced. No practical quantum attack on Bitcoin has been shown", "next_date": "",
-   "odds": "n/a", "trend": "rising", "channels": ["crypto", "speculative tech", "margin"],
-   "affected": ["QQQ", "SPY"],
-   "market_pricing": "Bitcoin 45,754 (-44% over 3 months); Ether 1,385 (-5.8%)",
+   "sources": [
+    "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/",
+    "https://commodity-board.com/crude-oil-prices-rebound-on-reported-mine-strikes-near-hormuz",
+    "https://wisevoter.com/world/us/2026/12/02/polymarket-odds-iran-strike-pause-74-8"
+   ]
+  },
+  {
+   "id": "crypto-quantum",
+   "title": "Crypto crash after the NSA post-quantum advisory",
+   "region": "United States",
+   "category": "policy",
+   "status": "Bitcoin about 45.4K on Dec 15 (-0.6%), about 5% above the 43K low after the Dec 2-3 NSA post-quantum advisory; hike pricing keeps pressure on. No practical quantum attack shown",
+   "next_date": "",
+   "odds": "n/a",
+   "trend": "rising",
+   "channels": [
+    "crypto",
+    "speculative tech",
+    "margin"
+   ],
+   "affected": [
+    "QQQ",
+    "SPY"
+   ],
+   "market_pricing": "Bitcoin 45,439 (-45% over 3 months); Ether 1,407 (+1.7%)",
    "impact": "A break of the $43K low with forced selling could spread to high-beta and crypto-linked stocks; stabilisation keeps it contained",
-   "sources": ["https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html", "https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/"]},
-  {"id": "section-301-tariffs", "title": "Section 301 excess-capacity tariffs on 14 economies", "region": "Global", "category": "trade",
-   "status": "Nov 25: USTR proposed tariffs on 14 economies (incl. China, the EU, Japan, Korea, Taiwan, India, Vietnam), up to 40% on China if talks fail; China opposes. Public hearings reportedly start Jan 5, 2027, so duties are not imminent", "next_date": "2027-01-05",
-   "odds": "n/a", "trend": "stable", "channels": ["semis", "tech hardware", "dollar", "Asia / EM", "inflation"],
-   "affected": ["SOXX", "QQQ", "SPY"],
+   "sources": [
+    "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
+    "https://cryptoslate.com/bitcoin-crashes-to-two-year-low-as-quantum-fears-mount-and-nearly-2-billion-in-crypto-bets-unravel/"
+   ]
+  },
+  {
+   "id": "section-301-tariffs",
+   "title": "Section 301 excess-capacity tariffs on 14 economies",
+   "region": "Global",
+   "category": "trade",
+   "status": "Nov 25: USTR proposed tariffs on 14 economies (incl. China, the EU, Japan, Korea, Taiwan, India, Vietnam), up to 40% on China if talks fail; China opposes. Public hearings reportedly start Jan 5, 2027, so duties are not imminent",
+   "next_date": "2027-01-05",
+   "odds": "n/a",
+   "trend": "stable",
+   "channels": [
+    "semis",
+    "tech hardware",
+    "dollar",
+    "Asia / EM",
+    "inflation"
+   ],
+   "affected": [
+    "SOXX",
+    "QQQ",
+    "SPY"
+   ],
    "market_pricing": "Quiet",
    "impact": "Final rates above the proposals or retaliation would extend the semis de-rating and add to goods inflation; carve-outs after the hearings would relieve Asian supply chains",
-   "sources": ["https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"]},
-  {"id": "us-fiscal", "title": "US government funding and the debt limit", "region": "United States", "category": "policy",
-   "status": "Resolved for now: the Senate passed the House stopgap 82-14 late Dec 11, funding most agencies through March 19, and sent it to the president (signature not confirmed in sources found). Next: the new Democrat-controlled Congress is sworn in Jan 4; the debt limit could bind as soon as February 2027", "next_date": "2027-03-19",
-   "odds": "n/a", "trend": "resolved", "channels": ["rates", "data releases", "consumer", "defense"],
-   "affected": ["SPY"],
+   "sources": [
+    "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+   ]
+  },
+  {
+   "id": "us-fiscal",
+   "title": "US government funding and the debt limit",
+   "region": "United States",
+   "category": "policy",
+   "status": "Resolved for now: the Senate passed the House stopgap 82-14 late Dec 11, funding most agencies through March 19, and sent it to the president (signature not confirmed in sources found). Next: the new Democrat-controlled Congress is sworn in Jan 4; the debt limit could bind as soon as February 2027",
+   "next_date": "2027-03-19",
+   "odds": "n/a",
+   "trend": "resolved",
+   "channels": [
+    "rates",
+    "data releases",
+    "consumer",
+    "defense"
+   ],
+   "affected": [
+    "SPY"
+   ],
    "market_pricing": "No visible pricing",
    "impact": "The March 19 deadline and the debt limit under a divided government are the next fiscal flashpoints; no near-term market effect",
-   "sources": ["https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/", "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"]},
-  {"id": "israel-government", "title": "Israel government formation (Eisenkot)", "region": "Israel", "category": "election",
-   "status": "Resolved: the Knesset approved Gadi Eisenkot's minority government 58-50 on Dec 10, ending Netanyahu's tenure; Netanyahu vowed to bring it down. Oil fell on Dec 11 partly on de-escalation hopes", "next_date": "",
-   "odds": "n/a", "trend": "resolved", "channels": ["oil", "defense", "geopolitics"],
-   "affected": ["LMT", "Energy supply squeeze theme", "SPY"],
+   "sources": [
+    "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/",
+    "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+   ]
+  },
+  {
+   "id": "israel-government",
+   "title": "Israel government formation (Eisenkot)",
+   "region": "Israel",
+   "category": "election",
+   "status": "Resolved: the Knesset approved Gadi Eisenkot's minority government 58-50 on Dec 10, ending Netanyahu's tenure; Netanyahu vowed to bring it down. Oil fell on Dec 11 partly on de-escalation hopes",
+   "next_date": "",
+   "odds": "n/a",
+   "trend": "resolved",
+   "channels": [
+    "oil",
+    "defense",
+    "geopolitics"
+   ],
+   "affected": [
+    "LMT",
+    "Energy supply squeeze theme",
+    "SPY"
+   ],
    "market_pricing": "Brent at 3-4 month lows",
    "impact": "A more cautious Iran policy is mildly bearish for oil and defense; a fragile minority coalition could fall and bring a new election",
-   "sources": ["https://gvwire.com/2026/12/10/israels-knesset-approves-eisenkot-government-in-58-50-vote-ending-netanyahus-tenure/", "https://www.al-monitor.com/originals/2026/12/eisenkot-becomes-israels-prime-minister-ousting-netanyahu"]},
-  {"id": "houthi-saudi", "title": "Houthi attacks on Saudi Arabia and Red Sea shipping", "region": "Middle East", "category": "war",
-   "status": "Dec 3: debris from an intercepted Houthi missile hit central Riyadh (at least four wounded); Houthi claims of strikes on the East-West Pipeline and Shuqaiq power station remain unconfirmed. No new major incident found since", "next_date": "",
-   "odds": "n/a", "trend": "stable", "channels": ["oil", "shipping", "insurance"],
-   "affected": ["Energy supply squeeze theme (EOG)", "IYT", "XLE"],
+   "sources": [
+    "https://gvwire.com/2026/12/10/israels-knesset-approves-eisenkot-government-in-58-50-vote-ending-netanyahus-tenure/",
+    "https://www.al-monitor.com/originals/2026/12/eisenkot-becomes-israels-prime-minister-ousting-netanyahu"
+   ]
+  },
+  {
+   "id": "houthi-saudi",
+   "title": "Houthi attacks on Saudi Arabia and Red Sea shipping",
+   "region": "Middle East",
+   "category": "war",
+   "status": "Dec 3: debris from an intercepted Houthi missile hit central Riyadh (at least four wounded); Houthi claims of strikes on the East-West Pipeline and Shuqaiq power station remain unconfirmed. No new major incident found since",
+   "next_date": "",
+   "odds": "n/a",
+   "trend": "stable",
+   "channels": [
+    "oil",
+    "shipping",
+    "insurance"
+   ],
+   "affected": [
+    "Energy supply squeeze theme (EOG)",
+    "IYT",
+    "XLE"
+   ],
    "market_pricing": "No visible premium; Brent near a 4-month low",
    "impact": "A confirmed hit on the East-West Pipeline, Ras Tanura or Yanbu would be a major oil shock; continued interceptions keep being faded",
-   "sources": ["https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"]},
-  {"id": "opec-plus", "title": "OPEC+ output policy (2027 quotas)", "region": "Global", "category": "geopolitics",
-   "status": "Nov 29: OPEC+ deferred 2027 quotas to its June 6, 2027 meeting after Iraq rejected its capacity assessment; current targets hold through Q1 2027. Oil fell to 4-month lows in mid-December on demand and inventory worries", "next_date": "2027-06-06",
-   "odds": "n/a", "trend": "stable", "channels": ["oil", "energy", "inflation"],
-   "affected": ["Energy supply squeeze theme (EOG)", "XLE"],
-   "market_pricing": "WTI 77.25, -27% over 3 months",
+   "sources": [
+    "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+   ]
+  },
+  {
+   "id": "opec-plus",
+   "title": "OPEC+ output policy (2027 quotas)",
+   "region": "Global",
+   "category": "geopolitics",
+   "status": "Nov 29: OPEC+ deferred 2027 quotas to its June 6, 2027 meeting after Iraq rejected its capacity assessment; current targets hold through Q1 2027. Oil fell to 4-month lows in mid-December on demand and inventory worries",
+   "next_date": "2027-06-06",
+   "odds": "n/a",
+   "trend": "stable",
+   "channels": [
+    "oil",
+    "energy",
+    "inflation"
+   ],
+   "affected": [
+    "Energy supply squeeze theme (EOG)",
+    "XLE"
+   ],
+   "market_pricing": "WTI 76.00, Brent 81.70: new 3-month lows",
    "impact": "Quota cheating would extend the oversupply (bad for energy, good for inflation); restraint leaves Gulf security as the main oil driver",
-   "sources": ["https://www.washingtonpost.com/world/2026/11/29/opec-set-oil-production-targets-2027-amid-internal-divisions/", "https://commodity-board.com/crude-oil-prices-rebound-on-reported-mine-strikes-near-hormuz"]},
-  {"id": "cms-managed-care", "title": "CMS anti-fraud rule for managed care (Medicare Advantage)", "region": "United States", "category": "policy",
-   "status": "CMS proposed an anti-fraud rule (CRUSH) on Nov 18; UnitedHealth fell about 18% over five days. The comment period is under way; no final rule yet. XLV leads SPY by 14.5pp over 3 months", "next_date": "",
-   "odds": "n/a", "trend": "stable", "channels": ["health care", "Dow"],
-   "affected": ["XLV", "SPY", "Quality health care theme (JNJ, MCK, LLY)"],
+   "sources": [
+    "https://www.washingtonpost.com/world/2026/11/29/opec-set-oil-production-targets-2027-amid-internal-divisions/",
+    "https://commodity-board.com/crude-oil-prices-rebound-on-reported-mine-strikes-near-hormuz"
+   ]
+  },
+  {
+   "id": "cms-managed-care",
+   "title": "CMS anti-fraud rule for managed care (Medicare Advantage)",
+   "region": "United States",
+   "category": "policy",
+   "status": "CMS proposed an anti-fraud rule (CRUSH) on Nov 18; UnitedHealth fell about 18% over five days. The comment period is under way; no final rule yet. XLV leads SPY by 14.5pp over 3 months",
+   "next_date": "",
+   "odds": "n/a",
+   "trend": "stable",
+   "channels": [
+    "health care",
+    "Dow"
+   ],
+   "affected": [
+    "XLV",
+    "SPY",
+    "Quality health care theme (JNJ, MCK, LLY)"
+   ],
    "market_pricing": "XLV +14.5pp vs SPY over 3 months",
    "impact": "A broad final rule would cut managed-care margins; a narrowed rule would let the group extend its leadership",
-   "sources": ["https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html"]},
-  {"id": "russia-ukraine", "title": "Russia-Ukraine war and peace talks", "region": "Europe", "category": "war",
-   "status": "No date set for the next round after the Nov 10-11 Abu Dhabi talks; strikes continue. No new market-moving development found Dec 11-14", "next_date": "",
-   "odds": "Ceasefire by Dec 31 9.5%, by Mar 31 2027 23.5% (Polymarket via Rio Times, early Nov; no newer reading found)", "trend": "stable", "channels": ["oil", "gas", "defense", "Europe"],
-   "affected": ["LMT", "Energy supply squeeze theme"],
+   "sources": [
+    "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html"
+   ]
+  },
+  {
+   "id": "russia-ukraine",
+   "title": "Russia-Ukraine war and peace talks",
+   "region": "Europe",
+   "category": "war",
+   "status": "No date set for the next round after the Nov 10-11 Abu Dhabi talks; strikes continue. No new market-moving development found Dec 11-14",
+   "next_date": "",
+   "odds": "Ceasefire by Dec 31 9.5%, by Mar 31 2027 23.5% (Polymarket via Rio Times, early Nov; no newer reading found)",
+   "trend": "stable",
+   "channels": [
+    "oil",
+    "gas",
+    "defense",
+    "Europe"
+   ],
+   "affected": [
+    "LMT",
+    "Energy supply squeeze theme"
+   ],
    "market_pricing": "No visible premium shift",
    "impact": "Real progress would be mildly bearish for defense and European gas; a collapse keeps the defense theme supported",
-   "sources": ["https://www.riotimesonline.com/ukraine-ceasefire-odds-fall-polymarket-2026/"]},
-  {"id": "brazil-lula", "title": "Brazil after Lula's re-election", "region": "Brazil", "category": "election",
-   "status": "Lula won the Oct 25 runoff 51.76% to 48.24%; the real and Brazilian stocks fell on fiscal fears. No new market-moving development found", "next_date": "",
-   "odds": "n/a", "trend": "falling", "channels": ["EM", "Latin America", "commodities"],
-   "affected": ["EM equities (EWZ)"],
+   "sources": [
+    "https://www.riotimesonline.com/ukraine-ceasefire-odds-fall-polymarket-2026/"
+   ]
+  },
+  {
+   "id": "brazil-lula",
+   "title": "Brazil after Lula's re-election",
+   "region": "Brazil",
+   "category": "election",
+   "status": "Lula won the Oct 25 runoff 51.76% to 48.24%; the real and Brazilian stocks fell on fiscal fears. No new market-moving development found",
+   "next_date": "",
+   "odds": "n/a",
+   "trend": "falling",
+   "channels": [
+    "EM",
+    "Latin America",
+    "commodities"
+   ],
+   "affected": [
+    "EM equities (EWZ)"
+   ],
    "market_pricing": "A strong dollar (DXY 105.9) is a headwind for EM",
    "impact": "A fiscal blowout would weigh on EM sentiment; a credible budget would let Brazilian assets recover; little direct effect on the watchlist",
-   "sources": ["https://aljazeera.com/economy/2026/10/26/brazils-real-sinks-after-lulas-re-election-victory"]}
- ]}
+   "sources": [
+    "https://aljazeera.com/economy/2026/10/26/brazils-real-sinks-after-lulas-re-election-victory"
+   ]
+  }
+ ]
+}
