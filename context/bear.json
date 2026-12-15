@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-10",
- "updated": "2026-12-11 16:15",
- "state": "Caution",
- "signs_on": 3,
+ "asof": "2026-12-14",
+ "updated": "2026-12-14 19:04",
+ "state": "Bear-market warning",
+ "signs_on": 5,
  "signs_total": 10,
  "signs": [
   {
    "key": "below200",
    "label": "SPY below its 200-day average",
    "on": true,
-   "detail": "SPY 703.50 vs 200-day 733.13"
+   "detail": "SPY 697.43 vs 200-day 733.32"
   },
   {
    "key": "ma200_falling",
@@ -33,18 +33,18 @@
    "key": "mom12",
    "label": "12-month return negative",
    "on": false,
-   "detail": "12-month return +4.1%"
+   "detail": "12-month return +2.3%"
   },
   {
    "key": "dd10",
    "label": "10%+ below the 52-week high",
-   "on": false,
-   "detail": "-9.7% from the 52-week high"
+   "on": true,
+   "detail": "-10.5% from the 52-week high"
   },
   {
    "key": "breadth",
    "label": "Under 40% of sectors above their 200-day",
-   "on": false,
+   "on": true,
    "detail": ""
   },
   {
@@ -66,16 +66,8 @@
    "detail": ""
   }
  ],
- "drawdown_pct": -9.7,
+ "drawdown_pct": -10.5,
  "history": [
-  [
-   "2024-11-13",
-   1
-  ],
-  [
-   "2024-11-14",
-   1
-  ],
   [
    "2024-11-15",
    1
@@ -2147,18 +2139,18 @@
   [
    "2026-12-10",
    3
+  ],
+  [
+   "2026-12-11",
+   3
+  ],
+  [
+   "2026-12-14",
+   5
   ]
  ],
  "state_history": [
   [
-   "2024-11-13",
-   "Bull"
-  ],
-  [
-   "2024-11-14",
-   "Bull"
-  ],
-  [
    "2024-11-15",
    "Bull"
   ],
@@ -4229,6 +4221,14 @@
   [
    "2026-12-10",
    "Caution"
+  ],
+  [
+   "2026-12-11",
+   "Caution"
+  ],
+  [
+   "2026-12-14",
+   "Bear-market warning"
   ]
  ],
  "test": {
@@ -4292,15 +4292,15 @@
     "max_drawdown": -24.5
    }
   ],
-  "warning_episodes": 50,
-  "false_alarms": 29,
+  "warning_episodes": 51,
+  "false_alarms": 30,
   "step_aside": {
    "cagr": 9.1,
    "max_dd": -22.0,
    "sharpe": 0.71
   },
   "buy_hold": {
-   "cagr": 9.7,
+   "cagr": 9.6,
    "max_dd": -55.2,
    "sharpe": 0.57
   },
