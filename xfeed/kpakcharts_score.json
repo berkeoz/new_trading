@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 19:35 ET",
+ "updated": "2026-12-17 09:24 ET",
  "since": "2026-03-11",
  "method": "Every entry and exit @kpakcharts posted with a price, read from his X posts since Mar 11, 2026. He says losing option trades are not called out ('if I don't post an exit, assume it went to zero'), so an option with no exit post is scored at its value on expiry day (intrinsic value from the underlying's close); a stock/ETF with no exit post is scored with daily prices (his stop, or the close on the day it left his position list). Returns are per trade on the premium (options), on the risk (credit spreads) or on the entry price (shares).",
  "all": {
@@ -91,10 +91,10 @@
    "contract": "Jan22 115P",
    "expiry": "2027-01-22",
    "strike": 115,
-   "entry": 2.31,
+   "entry": 1.65,
    "exits": [],
    "post": "https://x.com/kpakcharts/status/2131051442068681208",
-   "note": "open: 100% still held (expires 2027-01-22)",
+   "note": "first entry 2.31; averaged down Dec 16, added equal size @ 0.98 for a stated 1.65 average (https://x.com/kpakcharts/status/2133213975194042494); open: 100% still held (expires 2027-01-22)",
    "status": "open",
    "ret_pct": null,
    "method": "",
