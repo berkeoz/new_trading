@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-16 19:50",
+ "updated": "2026-12-17 16:40",
  "full_review": "2026-12-10 20:40",
- "summary": "The Fed's hiking path is still the top market risk: the retail control group beat (+0.7%), yields rose 5-6bp and January hike odds hold near 80% (FedWatch). Chip-export policy is now two-sided: Beijing says Trump told Xi the US is willing to export more chips (unconfirmed by the White House), lifting SOXX 6.6%, while Lutnick testifies Dec 17 and no truce extension was announced. The BOJ (Dec 18) and renewed Gulf tanker incidents (Brent +2%) are the next swing risks.",
+ "summary": "The Fed's hiking path is still the top market risk: claims fell to 181K, the ECB hiked to 2.75% and the 10Y rose 7.6bp to 4.97% even as stocks jumped 3%. Chip-export risk eased for now: Lutnick's Senate testimony was read as lowering pressure on Nvidia (+11%), and Micron beat and guided $68B, though its shares slipped after hours. The BOJ (Dec 18, hike to 1.5% near-certain) and the Jan 10 US-China truce expiry are the next swing risks.",
  "risks": [
   {
    "id": "fed-hawkish",
    "title": "Fed hiking path (Chair Warsh)",
    "region": "United States",
    "category": "policy",
-   "status": "Dec 16: November retail sales flat (consensus 0.0%) but the control group +0.7% (vs about +0.4%); yields rose 5-6bp (10Y 4.895%) and the dollar hit a 3-month high. Dec 15: core PPI +0.4% m/m and Williams said further tightening is likely next year; Goldman moved its last hike call to January. Next: claims and Philly Fed Dec 17, PCE Dec 23, FOMC Jan 26-27",
-   "next_date": "2026-12-17",
+   "status": "Dec 17: initial claims 181K (consensus about 195K), Philly Fed 2.3 (vs 12); the ECB hiked 25bp to 2.75%; the 10Y rose 7.6bp to 4.971% and the 13-week bill hit a 3-month high (4.28%). Dec 16: retail control group +0.7%. Dec 15: core PPI +0.4% m/m; Williams said further tightening is likely next year. Next: PCE Dec 23, FOMC Jan 26-27",
+   "next_date": "2026-12-23",
    "odds": "January 2027 hike about 80% (CME FedWatch, Dec 16, via FXBrokerTrust); about 85% on Dec 15; futures imply 4.165% Jan, 4.345% Feb, 4.625% Jun 2027",
    "trend": "rising",
    "channels": [
@@ -28,7 +28,7 @@
     "KRE",
     "Higher-for-longer financials theme (PGR, CME, XLF)"
    ],
-   "market_pricing": "13-week bill 4.275% (3-month high); 10Y 4.895% (+5.6bp); DXY 106.59 (3-month high); VIX 23.77 with VIX9D 23.25",
+   "market_pricing": "13-week bill 4.28% (3-month high); 10Y 4.971% (+7.6bp Dec 17); fed funds futures 4.17% Jan, 4.355% Feb, 4.67% Jun 2027; DXY 106.05",
    "impact": "A hot PPI/PCE would lock in January and push the 10Y back toward 5%, extending the tech de-rating; soft December data would lower hike odds and relieve long-duration growth",
    "sources": [
     "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
@@ -43,8 +43,8 @@
    "title": "AI trade: Nvidia probes, AI-capex financing and export controls",
    "region": "United States",
    "category": "policy",
-   "status": "Dec 16: Micron rose about 7-8% on an $8.5B deal to make modem memory for Apple in Virginia (from 2028); chip stocks added about $530B and SOXX rose 6.6%, recapturing the 130.14 record print. Dec 15: Reuters reported Nvidia halted China shipments of several export-compliant chips; Nvidia hit a new 52-week low. Lutnick testifies at Senate Banking Dec 17; Micron reports Dec 17 after the close (options imply about 8%)",
-   "next_date": "2026-12-17",
+   "status": "Dec 17: Lutnick's Senate Banking testimony on Nvidia chips reaching China was read as easing pressure on Nvidia (he expects a former Megaspeed executive to be indicted); NVDA rose about 11% and the Nasdaq 4.1%, helped by a report that Anthropic is raising about $17B of debt for Nvidia chips. Micron then beat (revenue $63.61B, EPS $39.93) and guided Q2 revenue to $68B (vs about $67.6B expected); shares slipped after hours. Dec 15: Reuters reported Nvidia halted some China shipments",
+   "next_date": "2027-01-10",
    "odds": "n/a",
    "trend": "rising",
    "channels": [
@@ -62,9 +62,12 @@
     "XLU",
     "XLI"
    ],
-   "market_pricing": "SOXX 136.84 (+6.57%), at its EMA21 137.05; QQQ 638.94 (+1.98%); SMH -14.4pp vs SPY over 3 months",
-   "impact": "A weak Micron guide or new probe findings would send SOXX back to 134-132 and the 128.4 gap; a strong guide would clear 138.25 and open the 141.6-147 gaps",
+   "market_pricing": "SOXX 148.79 at the close (about +8.7%, +14.8% in two days), at the 148.15-150.01 resistance cluster; about 146.6 after hours; SMH -12.7pp vs SPY over 3 months",
+   "impact": "A 'sell the news' fade after Micron or new probe findings would send SOXX back to 141.6-138; a hold above 150 would open 158.8 and the 159.7-170.3 gap",
    "sources": [
+    "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-howard-lutnick-senate-nvidia-huang-china-epstein-live-updates-rcna615075",
+    "https://247wallst.com/investing/2026/12/17/live-microns-q1-2027-earnings-tonight-could-determine-whether-the-ai-stock-rally-has-legs/",
+    "https://www.tipranks.com/news/micron-stock-mu-slips-despite-a-strong-q1-report",
     "https://finance.yahoo.com/markets/stocks/articles/micron-stock-rises-apple-commits-172127875.html",
     "https://www.benzinga.com/markets/equities/26/12/64233275/chip-stocks-530-billion-micron-apple-deal-trump-hoover",
     "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
@@ -181,7 +184,7 @@
     "LMT",
     "XLE"
    ],
-   "market_pricing": "Brent 84.88 (+2.1%), WTI 78.73 (+3.5%) bouncing off 3-month lows; a small premium returning",
+   "market_pricing": "WTI 80.65 (+2.95%) and Brent 87.48 (+1.51%) on Dec 17, a second day of bounce; still -19.6% (WTI) over 3 months; OVX 38.9",
    "impact": "A verified hit on Gulf export infrastructure would send Brent back above $100 and add to hike pricing; a strike pause or deal would push Brent toward the low $80s or below, helping consumers and transports and hurting energy and defense",
    "sources": [
     "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
