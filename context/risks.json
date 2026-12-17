@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-15 15:50",
+ "updated": "2026-12-16 19:50",
  "full_review": "2026-12-10 20:40",
- "summary": "The Fed's hiking path is the top market risk: core PPI rose 0.4% m/m (vs 0.2%) and Williams said further tightening is likely next year, putting January hike odds near 85% (FedWatch). AI chips are second: Nvidia halted China shipments of several export-compliant chips and hit a new 52-week low ahead of Lutnick's Dec 17 testimony and Micron. Tonight's Trump-Xi dinner is the main upside catalyst; Hormuz incidents still carry no oil premium (Brent 81.7, a 3-month low).",
+ "summary": "The Fed's hiking path is still the top market risk: the retail control group beat (+0.7%), yields rose 5-6bp and January hike odds hold near 80% (FedWatch). Chip-export policy is now two-sided: Beijing says Trump told Xi the US is willing to export more chips (unconfirmed by the White House), lifting SOXX 6.6%, while Lutnick testifies Dec 17 and no truce extension was announced. The BOJ (Dec 18) and renewed Gulf tanker incidents (Brent +2%) are the next swing risks.",
  "risks": [
   {
    "id": "fed-hawkish",
    "title": "Fed hiking path (Chair Warsh)",
    "region": "United States",
    "category": "policy",
-   "status": "Dec 15: November core PPI +0.4% m/m (vs +0.2%), 4.9% y/y; headline -0.1% m/m, 5.7% y/y. NY Fed's Williams (voter) said 'some further tightening' will likely be appropriate next year and called inflation much too high. 13-week bill 4.272% (3-month high) while the 10Y fell to 4.839%. Next: retail sales Dec 16, PCE Dec 23, FOMC Jan 26-27",
-   "next_date": "2026-12-16",
-   "odds": "January 2027 hike about 85% (CME FedWatch, Dec 15, via Startup Fortune); about 77% (Polymarket, Dec 13); futures imply 4.165% Jan, 4.345% Feb, 4.625% Jun 2027",
+   "status": "Dec 16: November retail sales flat (consensus 0.0%) but the control group +0.7% (vs about +0.4%); yields rose 5-6bp (10Y 4.895%) and the dollar hit a 3-month high. Dec 15: core PPI +0.4% m/m and Williams said further tightening is likely next year; Goldman moved its last hike call to January. Next: claims and Philly Fed Dec 17, PCE Dec 23, FOMC Jan 26-27",
+   "next_date": "2026-12-17",
+   "odds": "January 2027 hike about 80% (CME FedWatch, Dec 16, via FXBrokerTrust); about 85% on Dec 15; futures imply 4.165% Jan, 4.345% Feb, 4.625% Jun 2027",
    "trend": "rising",
    "channels": [
     "rates",
@@ -28,12 +28,14 @@
     "KRE",
     "Higher-for-longer financials theme (PGR, CME, XLF)"
    ],
-   "market_pricing": "13-week bill 4.272% (3-month high); 10Y 4.839% (3-month low); DXY 105.73; VIX 24.49 with VIX9D 24.94",
+   "market_pricing": "13-week bill 4.275% (3-month high); 10Y 4.895% (+5.6bp); DXY 106.59 (3-month high); VIX 23.77 with VIX9D 23.25",
    "impact": "A hot PPI/PCE would lock in January and push the 10Y back toward 5%, extending the tech de-rating; soft December data would lower hike odds and relieve long-duration growth",
    "sources": [
     "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
     "https://startupfortune.com/hot-core-ppi-keeps-a-january-fed-hike-firmly-in-play-as-retail-sales-loom/",
-    "https://www.bls.gov/news.release/ppi.nr0.htm"
+    "https://www.bls.gov/news.release/ppi.nr0.htm",
+    "https://www.fxbrokertrust.com/insights/us-retail-sales-flat-in-november-fed-hike-bets-hold",
+    "https://financefeeds.com/stock-market-today-retail-sales-land-a-day-after-the-dow-lost-its-2026-gains/"
    ]
   },
   {
@@ -41,7 +43,7 @@
    "title": "AI trade: Nvidia probes, AI-capex financing and export controls",
    "region": "United States",
    "category": "policy",
-   "status": "Dec 15: Reuters reported Nvidia halted China shipments of several AI chips that meet US export rules (L20, RTX Pro 5000/6000D among them); Nvidia hit a new 52-week low near $119.76 (CNBC). Oracle rose about 4-8% after its beat. SOXX still closed the session green (+0.9% at 15:45). Lutnick testifies at Senate Banking Dec 17; Micron reports Dec 17 after the close",
+   "status": "Dec 16: Micron rose about 7-8% on an $8.5B deal to make modem memory for Apple in Virginia (from 2028); chip stocks added about $530B and SOXX rose 6.6%, recapturing the 130.14 record print. Dec 15: Reuters reported Nvidia halted China shipments of several export-compliant chips; Nvidia hit a new 52-week low. Lutnick testifies at Senate Banking Dec 17; Micron reports Dec 17 after the close (options imply about 8%)",
    "next_date": "2026-12-17",
    "odds": "n/a",
    "trend": "rising",
@@ -60,9 +62,11 @@
     "XLU",
     "XLI"
    ],
-   "market_pricing": "SOXX 130.50 (+0.89%), holding 128.56; QQQ 631.41 on 629.27 support; SMH -15.9pp vs SPY over 3 months",
-   "impact": "New probe findings, a weak Micron guide or more project pauses would push SOXX toward 122-119 and QQQ toward 619-609; a sustained Oracle rally and a strong Micron would let semis rebuild toward 134.8-137.2",
+   "market_pricing": "SOXX 136.84 (+6.57%), at its EMA21 137.05; QQQ 638.94 (+1.98%); SMH -14.4pp vs SPY over 3 months",
+   "impact": "A weak Micron guide or new probe findings would send SOXX back to 134-132 and the 128.4 gap; a strong guide would clear 138.25 and open the 141.6-147 gaps",
    "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/micron-stock-rises-apple-commits-172127875.html",
+    "https://www.benzinga.com/markets/equities/26/12/64233275/chip-stocks-530-billion-micron-apple-deal-trump-hoover",
     "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html",
     "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
     "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
@@ -73,10 +77,10 @@
    "title": "US-China trade truce, export controls and Taiwan",
    "region": "Asia",
    "category": "trade",
-   "status": "Trump hosts Xi for a bilateral dinner tonight (Dec 15) at the close of the Miami G20; Trump said Dec 14 he is confident the truce (expires Jan 10) will be extended; China refers questions to 'competent authorities'. No readout yet; Nvidia's China shipment halt and chip probes overshadow the talks",
-   "next_date": "2026-12-15",
+   "status": "The Dec 15 Trump-Xi dinner in Doral ended with no announced extension of the truce (expires Jan 10). Chinese state media say Trump told Xi the US is willing to export more chips and both sides will work together on chips; the White House has released no readout and lawmakers push back. USTR Greer reportedly prefers short extensions",
+   "next_date": "2027-01-10",
    "odds": "n/a",
-   "trend": "stable",
+   "trend": "falling",
    "channels": [
     "semis",
     "tech",
@@ -88,9 +92,11 @@
     "SOXX",
     "QQQ"
    ],
-   "market_pricing": "No relief priced: SOXX near its 130.14 record print, -4.4pp vs SPY over 1 month",
-   "impact": "A formal extension and rare-earth assurances would remove a January cliff for semis; a cold dinner, rare-earth curbs or retaliation for the Section 301 plan would hit semis first",
+   "market_pricing": "Relief partly priced: SOXX +6.6% on Dec 16 (+5.47pp vs SPY)",
+   "impact": "A formal extension and confirmed chip-export easing would remove a January cliff for semis; a White House walk-back, rare-earth curbs or retaliation for the Section 301 plan would reverse the Dec 16 rally",
    "sources": [
+    "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735",
+    "https://www.latintimes.com/g20-summit-brazil-rejects-doral-declaration-trump-xi-truce-602874",
     "https://www.aninews.in/news/world/us/trump-xi-set-for-fourth-meeting-this-year-over-g20-dinner-in-miami-amid-trade-chip-tensions20261215211714/",
     "https://www.investing.com/news/economy-news/trump-to-host-xi-for-dinner-at-end-of-miami-g20-summit--reuters-5083603"
    ]
@@ -102,7 +108,7 @@
    "category": "policy",
    "status": "USD/JPY about 161.5, inside the 160-163 intervention zone (July intervention near 163). The BOJ decides Dec 18; a hike to 1.5% is near-certain, so the yen hinges on Ueda's guidance; analysts warn of a 'hike and sell' reaction",
    "next_date": "2026-12-18",
-   "odds": "BOJ December hike: 86% of economists polled expect it; about 95% market-priced (Japan Times, Dec 2)",
+   "odds": "BOJ December hike: about 96% market-priced (Forex.com weekly outlook, mid-December); 86% of economists polled (Japan Times, Dec 2)",
    "trend": "rising",
    "channels": [
     "dollar",
@@ -114,11 +120,12 @@
     "SOXX",
     "SPY"
    ],
-   "market_pricing": "DXY 105.73 near its 3-month high; USD/JPY about 161.5",
+   "market_pricing": "DXY 106.59 (+0.82% Dec 16), a 3-month high; USD/JPY coiling below 162; asset managers cut net yen exposure by a record weekly amount (Forex.com)",
    "impact": "Intervention near 162-164 or a hawkish BOJ guide could unwind yen carry trades and hit high-beta tech (as in Aug 2024); a stable yen keeps it background",
    "sources": [
     "https://investinglive.com/central-banks/a-december-boj-hike-may-not-be-enough-why-a-fuzzy-endpoint-keeps-yen-bears-circling/",
-    "https://www.thestar.com.my/business/insight/2026/12/11/the-yens-quiet-unravelling-poised-to-test-tokyos-nerve-further"
+    "https://www.thestar.com.my/business/insight/2026/12/11/the-yens-quiet-unravelling-poised-to-test-tokyos-nerve-further",
+    "https://www.forex.com/en/news-and-analysis/usd-jpy-weekly-outlook-boj-hike-no-guarantee-of-yen-strength/"
    ]
   },
   {
@@ -126,7 +133,7 @@
    "title": "Fed independence: White House hearing on removing Governor Cook",
    "region": "United States",
    "category": "policy",
-   "status": "The Dec 14 White House hearing on Governor Cook went ahead without her; the committee will recommend to Trump on cause after a further written statement from Cook. No recommendation reported as of Dec 15",
+   "status": "The Dec 14 White House hearing on Governor Cook went ahead without her, after an official told her lawyers the Justice Department is not pursuing criminal charges; the committee will recommend to Trump on cause. No recommendation reported as of Dec 16",
    "next_date": "",
    "odds": "n/a",
    "trend": "rising",
@@ -143,6 +150,7 @@
    "market_pricing": "No visible reaction; long yields fell on Dec 14",
    "impact": "A removal would raise questions about Fed independence and could lift term premia and weaken the dollar; a stalled process keeps it a headline risk",
    "sources": [
+    "https://investmentnews.com/regulation-legal-compliance/lisa-cook-hearing-proceeds-as-white-house-admits-no-doj-probe-exists/269469",
     "https://news.bgov.com/banking-law/white-house-keeps-monday-hearing-on-feds-cook-despite-rebuff",
     "https://stockanalysis.com/news/fed-cook-to-skip-white-house-hearing/",
     "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
@@ -153,7 +161,7 @@
    "title": "US-Iran war and the Strait of Hormuz",
    "region": "Middle East",
    "category": "war",
-   "status": "Dec 15: UKMTO reported another tanker hit by an unknown projectile in the strait (fire); CENTCOM still denies the IRGC's mine claims. Brent fell to its lowest since early August on surplus fears regardless. Trump has said he is 'not rushing' on Iran until the new year",
+   "status": "Dec 16: UKMTO received multiple reports of incidents near the strait; the IRGC claimed four tankers hit (two by mines); Iraqi media reported drone attacks on tankers in Iraqi waters (details unverified). With a 2.07M-barrel EIA draw, WTI rose 3.5% to 78.73 and Brent 2.1% to 84.88 off 3-month lows. Trump has said he is 'not rushing' on Iran until the new year",
    "next_date": "",
    "odds": "14-day US-strike pause beginning by Dec 31: 74.8% (Polymarket, Dec 2); US-Iran final deal this year about 5% (Polymarket, mid-November)",
    "trend": "stable",
@@ -173,11 +181,12 @@
     "LMT",
     "XLE"
    ],
-   "market_pricing": "Brent 81.70 (-3.6%), WTI 76.00: 3-month lows, no war premium",
+   "market_pricing": "Brent 84.88 (+2.1%), WTI 78.73 (+3.5%) bouncing off 3-month lows; a small premium returning",
    "impact": "A verified hit on Gulf export infrastructure would send Brent back above $100 and add to hike pricing; a strike pause or deal would push Brent toward the low $80s or below, helping consumers and transports and hurting energy and defense",
    "sources": [
+    "https://gulfnews.com/world/mena/middle-east-war-iran-moves-to-challenge-us-blockade-as-tankers-hit-in-hormuz-1.500785421",
+    "https://finscans.com/news/2026/12/16/wti-and-brent-rally-as-eia-reports-21-million-barrel-crude",
     "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/",
-    "https://commodity-board.com/crude-oil-prices-rebound-on-reported-mine-strikes-near-hormuz",
     "https://wisevoter.com/world/us/2026/12/02/polymarket-odds-iran-strike-pause-74-8"
    ]
   },
@@ -186,7 +195,7 @@
    "title": "Crypto crash after the NSA post-quantum advisory",
    "region": "United States",
    "category": "policy",
-   "status": "Bitcoin about 45.4K on Dec 15 (-0.6%), about 5% above the 43K low after the Dec 2-3 NSA post-quantum advisory; hike pricing keeps pressure on. No practical quantum attack shown",
+   "status": "Bitcoin about 44.4K on Dec 16 (+0.3%), about 3% above the 43K low after the Dec 2-3 NSA post-quantum advisory; the crypto fear & greed index hit an extreme 6. No practical quantum attack shown",
    "next_date": "",
    "odds": "n/a",
    "trend": "rising",
@@ -199,7 +208,7 @@
     "QQQ",
     "SPY"
    ],
-   "market_pricing": "Bitcoin 45,439 (-45% over 3 months); Ether 1,407 (+1.7%)",
+   "market_pricing": "Bitcoin 44,355 (-46% over 3 months); Ether 1,368 (-0.8%)",
    "impact": "A break of the $43K low with forced selling could spread to high-beta and crypto-linked stocks; stabilisation keeps it contained",
    "sources": [
     "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",

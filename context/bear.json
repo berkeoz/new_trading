@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-14",
- "updated": "2026-12-15 16:15",
+ "asof": "2026-12-16",
+ "updated": "2026-12-16 19:43",
  "state": "Bear-market warning",
  "signs_on": 5,
  "signs_total": 10,
@@ -9,7 +9,7 @@
    "key": "below200",
    "label": "SPY below its 200-day average",
    "on": true,
-   "detail": "SPY 697.43 vs 200-day 733.32"
+   "detail": "SPY 696.15 vs 200-day 733.47"
   },
   {
    "key": "ma200_falling",
@@ -33,13 +33,13 @@
    "key": "mom12",
    "label": "12-month return negative",
    "on": false,
-   "detail": "12-month return +2.3%"
+   "detail": "12-month return +3.4%"
   },
   {
    "key": "dd10",
    "label": "10%+ below the 52-week high",
    "on": true,
-   "detail": "-10.5% from the 52-week high"
+   "detail": "-10.6% from the 52-week high"
   },
   {
    "key": "breadth",
@@ -66,16 +66,8 @@
    "detail": ""
   }
  ],
- "drawdown_pct": -10.5,
+ "drawdown_pct": -10.6,
  "history": [
-  [
-   "2024-11-15",
-   1
-  ],
-  [
-   "2024-11-18",
-   1
-  ],
   [
    "2024-11-19",
    1
@@ -2146,19 +2138,19 @@
   ],
   [
    "2026-12-14",
+   5
+  ],
+  [
+   "2026-12-15",
+   5
+  ],
+  [
+   "2026-12-16",
    5
   ]
  ],
  "state_history": [
   [
-   "2024-11-15",
-   "Bull"
-  ],
-  [
-   "2024-11-18",
-   "Bull"
-  ],
-  [
    "2024-11-19",
    "Bull"
   ],
@@ -4228,13 +4220,21 @@
   ],
   [
    "2026-12-14",
+   "Bear-market warning"
+  ],
+  [
+   "2026-12-15",
+   "Bear-market warning"
+  ],
+  [
+   "2026-12-16",
    "Bear-market warning"
   ]
  ],
  "test": {
   "by_state": {
    "Bull": {
-    "days_pct": 76.4,
+    "days_pct": 76.3,
     "fwd6_avg": 6.0,
     "fwd6_up_pct": 79,
     "worst6_avg": -5.5
@@ -4246,7 +4246,7 @@
     "worst6_avg": -6.2
    },
    "Bear-market warning": {
-    "days_pct": 13.9,
+    "days_pct": 14.0,
     "fwd6_avg": -0.9,
     "fwd6_up_pct": 48,
     "worst6_avg": -13.8

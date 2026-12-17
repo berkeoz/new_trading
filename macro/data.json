@@ -1,5 +1,5 @@
 {
- "generated_et": "2026-12-15 16:15",
+ "generated_et": "2026-12-16 19:43",
  "pillars": [
   "Inflation",
   "Labor",
@@ -1597,7 +1597,7 @@
    "kind": "level",
    "tier1": false,
    "unit": "%",
-   "latest_obs": "2026-12-14",
+   "latest_obs": "2026-12-16",
    "latest_raw": 2.07,
    "value": 2.07,
    "value_date": "2026-12-31",
@@ -4277,22 +4277,18 @@
    "kind": "pct",
    "tier1": true,
    "unit": "% y/y",
-   "latest_obs": "2026-10-01",
-   "latest_raw": 748220.0,
-   "value": 6.823,
-   "value_date": "2026-10-31",
-   "prev": 6.569,
-   "trend": "stable",
-   "pct_rank_10y": 82.0,
+   "latest_obs": "2026-11-01",
+   "latest_raw": 748738.0,
+   "value": 6.248,
+   "value_date": "2026-11-30",
+   "prev": 6.894,
+   "trend": "rising",
+   "pct_rank_10y": 78.0,
    "range_10y": [
     -19.51,
     51.49
    ],
    "table12": [
-    {
-     "date": "2025-11",
-     "value": 2.879
-    },
     {
      "date": "2025-12",
      "value": 2.092
@@ -4331,16 +4327,19 @@
     },
     {
      "date": "2026-09",
-     "value": 6.569
+     "value": 6.557
     },
     {
      "date": "2026-10",
-     "value": 6.823
+     "value": 6.894
+    },
+    {
+     "date": "2026-11",
+     "value": 6.248
     }
    ],
    "hist": {
     "x": [
-     "2016-11",
      "2016-12",
      "2017-01",
      "2017-02",
@@ -4459,10 +4458,10 @@
      "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "y": [
-     3.035,
      3.947,
      5.686,
      4.761,
@@ -4569,8 +4568,8 @@
      3.654,
      4.434,
      3.64,
-     2.731,
-     2.879,
+     2.728,
+     2.77,
      2.092,
      2.154,
      3.537,
@@ -4580,12 +4579,13 @@
      5.928,
      4.53,
      5.725,
-     6.569,
-     6.823
+     6.557,
+     6.894,
+     6.248
     ]
    },
-   "mom": 0.21,
-   "ann3m": 10.42
+   "mom": 0.01,
+   "ann3m": 4.52
   },
   {
    "id": "INDPRO",
@@ -4594,22 +4594,18 @@
    "kind": "pct",
    "tier1": false,
    "unit": "% y/y",
-   "latest_obs": "2026-10-01",
-   "latest_raw": 102.242,
-   "value": 1.659,
-   "value_date": "2026-10-31",
-   "prev": 1.673,
-   "trend": "stable",
-   "pct_rank_10y": 72.0,
+   "latest_obs": "2026-11-01",
+   "latest_raw": 102.29,
+   "value": 1.841,
+   "value_date": "2026-11-30",
+   "prev": 1.832,
+   "trend": "rising",
+   "pct_rank_10y": 73.0,
    "range_10y": [
     -17.33,
     16.55
    ],
    "table12": [
-    {
-     "date": "2025-11",
-     "value": 1.106
-    },
     {
      "date": "2025-12",
      "value": 0.536
@@ -4636,28 +4632,31 @@
     },
     {
      "date": "2026-06",
-     "value": 0.937
+     "value": 0.907
     },
     {
      "date": "2026-07",
-     "value": 0.92
+     "value": 0.963
     },
     {
      "date": "2026-08",
-     "value": 1.143
+     "value": 1.313
     },
     {
      "date": "2026-09",
-     "value": 1.673
+     "value": 1.81
     },
     {
      "date": "2026-10",
-     "value": 1.659
+     "value": 1.832
+    },
+    {
+     "date": "2026-11",
+     "value": 1.841
     }
    ],
    "hist": {
     "x": [
-     "2016-11",
      "2016-12",
      "2017-01",
      "2017-02",
@@ -4776,10 +4775,10 @@
      "2026-07",
      "2026-08",
      "2026-09",
-     "2026-10"
+     "2026-10",
+     "2026-11"
     ],
     "y": [
-     -1.158,
      -0.014,
      -0.805,
      -0.662,
@@ -4894,15 +4893,16 @@
      0.235,
      0.826,
      1.211,
-     0.937,
-     0.92,
-     1.143,
-     1.673,
-     1.659
+     0.907,
+     0.963,
+     1.313,
+     1.81,
+     1.832,
+     1.841
     ]
    },
-   "mom": -0.43,
-   "ann3m": 0.13
+   "mom": -0.12,
+   "ann3m": 0.21
   },
   {
    "id": "HOUST",
@@ -7534,7 +7534,7 @@
    "kind": "level",
    "tier1": false,
    "unit": "%",
-   "latest_obs": "2026-12-15",
+   "latest_obs": "2026-12-16",
    "latest_raw": 4.25,
    "value": 4.25,
    "value_date": "2026-12-31",
@@ -7850,13 +7850,13 @@
    "kind": "level",
    "tier1": false,
    "unit": "%",
-   "latest_obs": "2026-12-11",
-   "latest_raw": 4.74,
-   "value": 4.74,
+   "latest_obs": "2026-12-15",
+   "latest_raw": 4.67,
+   "value": 4.67,
    "value_date": "2026-12-31",
    "prev": 4.74,
    "trend": "stable",
-   "pct_rank_10y": 91.0,
+   "pct_rank_10y": 89.0,
    "range_10y": [
     0.11,
     5.07
@@ -7908,7 +7908,7 @@
     },
     {
      "date": "2026-12",
-     "value": 4.74
+     "value": 4.67
     }
    ],
    "hist": {
@@ -8154,7 +8154,7 @@
      4.88,
      4.56,
      4.74,
-     4.74
+     4.67
     ]
    },
    "daily_or_weekly": true
@@ -8166,9 +8166,9 @@
    "kind": "level",
    "tier1": false,
    "unit": "%",
-   "latest_obs": "2026-12-11",
-   "latest_raw": 4.88,
-   "value": 4.88,
+   "latest_obs": "2026-12-15",
+   "latest_raw": 4.84,
+   "value": 4.84,
    "value_date": "2026-12-31",
    "prev": 4.93,
    "trend": "stable",
@@ -8224,7 +8224,7 @@
     },
     {
      "date": "2026-12",
-     "value": 4.88
+     "value": 4.84
     }
    ],
    "hist": {
@@ -8470,7 +8470,7 @@
      5.29,
      4.94,
      4.93,
-     4.88
+     4.84
     ]
    },
    "daily_or_weekly": true
@@ -8482,13 +8482,13 @@
    "kind": "level",
    "tier1": false,
    "unit": "pp",
-   "latest_obs": "2026-12-14",
-   "latest_raw": 0.14,
-   "value": 0.14,
+   "latest_obs": "2026-12-16",
+   "latest_raw": 0.19,
+   "value": 0.19,
    "value_date": "2026-12-31",
    "prev": 0.19,
    "trend": "falling",
-   "pct_rank_10y": 28.0,
+   "pct_rank_10y": 32.0,
    "range_10y": [
     -1.06,
     1.58
@@ -8540,7 +8540,7 @@
     },
     {
      "date": "2026-12",
-     "value": 0.14
+     "value": 0.19
     }
    ],
    "hist": {
@@ -8786,7 +8786,7 @@
      0.41,
      0.38,
      0.19,
-     0.14
+     0.19
     ]
    },
    "daily_or_weekly": true
@@ -8798,13 +8798,13 @@
    "kind": "level",
    "tier1": false,
    "unit": "pp",
-   "latest_obs": "2026-12-14",
-   "latest_raw": 0.47,
-   "value": 0.47,
+   "latest_obs": "2026-12-16",
+   "latest_raw": 0.51,
+   "value": 0.51,
    "value_date": "2026-12-31",
    "prev": 0.61,
    "trend": "falling",
-   "pct_rank_10y": 48.0,
+   "pct_rank_10y": 49.0,
    "range_10y": [
     -1.88,
     2.04
@@ -8856,7 +8856,7 @@
     },
     {
      "date": "2026-12",
-     "value": 0.47
+     "value": 0.51
     }
    ],
    "hist": {
@@ -9102,7 +9102,7 @@
      1.09,
      0.78,
      0.61,
-     0.47
+     0.51
     ]
    },
    "daily_or_weekly": true
@@ -9114,9 +9114,9 @@
    "kind": "level",
    "tier1": false,
    "unit": "%",
-   "latest_obs": "2026-12-11",
-   "latest_raw": 2.79,
-   "value": 2.79,
+   "latest_obs": "2026-12-15",
+   "latest_raw": 2.77,
+   "value": 2.77,
    "value_date": "2026-12-31",
    "prev": 2.78,
    "trend": "stable",
@@ -9172,7 +9172,7 @@
     },
     {
      "date": "2026-12",
-     "value": 2.79
+     "value": 2.77
     }
    ],
    "hist": {
@@ -9418,7 +9418,7 @@
      2.93,
      2.6,
      2.78,
-     2.79
+     2.77
     ]
    },
    "daily_or_weekly": true
@@ -9430,9 +9430,9 @@
    "kind": "level",
    "tier1": false,
    "unit": "pp",
-   "latest_obs": "2026-12-14",
-   "latest_raw": 3.85,
-   "value": 3.85,
+   "latest_obs": "2026-12-15",
+   "latest_raw": 3.91,
+   "value": 3.91,
    "value_date": "2026-12-31",
    "prev": 3.6,
    "trend": "rising",
@@ -9488,7 +9488,7 @@
     },
     {
      "date": "2026-12",
-     "value": 3.85
+     "value": 3.91
     }
    ],
    "hist": {
@@ -9568,7 +9568,7 @@
      3.12,
      3.44,
      3.6,
-     3.85
+     3.91
     ]
    },
    "daily_or_weekly": true
@@ -9580,13 +9580,13 @@
    "kind": "level",
    "tier1": false,
    "unit": "",
-   "latest_obs": "2026-12-04",
-   "latest_raw": -0.422,
-   "value": -0.422,
+   "latest_obs": "2026-12-11",
+   "latest_raw": -0.433,
+   "value": -0.433,
    "value_date": "2026-12-31",
-   "prev": -0.423,
+   "prev": -0.426,
    "trend": "rising",
-   "pct_rank_10y": 70.0,
+   "pct_rank_10y": 66.0,
    "range_10y": [
     -0.69,
     0.27
@@ -9606,7 +9606,7 @@
     },
     {
      "date": "2026-04",
-     "value": -0.496
+     "value": -0.495
     },
     {
      "date": "2026-05",
@@ -9630,15 +9630,15 @@
     },
     {
      "date": "2026-10",
-     "value": -0.45
+     "value": -0.449
     },
     {
      "date": "2026-11",
-     "value": -0.423
+     "value": -0.426
     },
     {
      "date": "2026-12",
-     "value": -0.422
+     "value": -0.433
     }
    ],
    "hist": {
@@ -9782,7 +9782,7 @@
      -0.495,
      -0.537,
      -0.563,
-     -0.537,
+     -0.538,
      -0.561,
      -0.596,
      -0.591,
@@ -9803,8 +9803,8 @@
      -0.553,
      -0.619,
      -0.293,
-     0.266,
-     0.159,
+     0.265,
+     0.16,
      -0.268,
      -0.385,
      -0.474,
@@ -9840,7 +9840,7 @@
      -0.306,
      -0.27,
      -0.151,
-     -0.189,
+     -0.188,
      -0.212,
      -0.227,
      -0.279,
@@ -9864,7 +9864,7 @@
      -0.509,
      -0.481,
      -0.41,
-     -0.392,
+     -0.391,
      -0.466,
      -0.496,
      -0.518,
@@ -9876,15 +9876,15 @@
      -0.564,
      -0.508,
      -0.46,
-     -0.496,
+     -0.495,
      -0.506,
      -0.509,
      -0.537,
      -0.543,
      -0.508,
-     -0.45,
-     -0.423,
-     -0.422
+     -0.449,
+     -0.426,
+     -0.433
     ]
    },
    "daily_or_weekly": true
@@ -11162,12 +11162,12 @@
    "tier1": false,
    "unit": "%",
    "latest_obs": "2026-12-31",
-   "latest_raw": 17.63,
-   "value": 17.63,
+   "latest_raw": 18.032,
+   "value": 18.032,
    "value_date": "2026-12-31",
    "prev": 16.868,
    "trend": "stable",
-   "pct_rank_10y": 42.0,
+   "pct_rank_10y": 43.0,
    "range_10y": [
     3.68,
     71.38
@@ -11219,7 +11219,7 @@
     },
     {
      "date": "2026-12",
-     "value": 17.63
+     "value": 18.032
     }
    ],
    "hist": {
@@ -11465,7 +11465,7 @@
      13.554,
      13.436,
      16.868,
-     17.63
+     18.032
     ]
    }
   },
@@ -12106,9 +12106,9 @@
    "kind": "level",
    "tier1": false,
    "unit": "%",
-   "latest_obs": "2026-12-14",
-   "latest_raw": 234.072,
-   "value": 234.072,
+   "latest_obs": "2026-12-15",
+   "latest_raw": 231.108,
+   "value": 231.108,
    "value_date": "2026-12-31",
    "prev": 254.662,
    "trend": "rising",
@@ -12164,7 +12164,7 @@
     },
     {
      "date": "2026-12",
-     "value": 234.072
+     "value": 231.108
     }
    ],
    "hist": {
@@ -12250,7 +12250,7 @@
      220.236,
      258.949,
      254.662,
-     234.072
+     231.108
     ]
    },
    "daily_or_weekly": true
@@ -12262,13 +12262,13 @@
    "kind": "level",
    "tier1": false,
    "unit": "$",
-   "latest_obs": "2026-12-08",
-   "latest_raw": 84.21,
-   "value": 84.21,
+   "latest_obs": "2026-12-15",
+   "latest_raw": 77.73,
+   "value": 77.73,
    "value_date": "2026-12-31",
    "prev": 82.77,
    "trend": "stable",
-   "pct_rank_10y": 85.0,
+   "pct_rank_10y": 72.0,
    "range_10y": [
     19.23,
     114.38
@@ -12320,7 +12320,7 @@
     },
     {
      "date": "2026-12",
-     "value": 84.21
+     "value": 77.73
     }
    ],
    "hist": {
@@ -12566,10 +12566,10 @@
      97.18,
      107.56,
      82.77,
-     84.21
+     77.73
     ]
    },
-   "yoy": 47.1,
+   "yoy": 35.7,
    "daily_or_weekly": true
   },
   {
@@ -12579,13 +12579,13 @@
    "kind": "level",
    "tier1": false,
    "unit": "$",
-   "latest_obs": "2026-12-08",
-   "latest_raw": 101.36,
-   "value": 101.36,
+   "latest_obs": "2026-12-15",
+   "latest_raw": 83.33,
+   "value": 83.33,
    "value_date": "2026-12-31",
    "prev": 99.13,
-   "trend": "rising",
-   "pct_rank_10y": 91.0,
+   "trend": "stable",
+   "pct_rank_10y": 76.0,
    "range_10y": [
     14.85,
     126.69
@@ -12637,7 +12637,7 @@
     },
     {
      "date": "2026-12",
-     "value": 101.36
+     "value": 83.33
     }
    ],
    "hist": {
@@ -12883,10 +12883,10 @@
      115.91,
      120.15,
      99.13,
-     101.36
+     83.33
     ]
    },
-   "yoy": 65.2,
+   "yoy": 35.8,
    "daily_or_weekly": true
   },
   {
@@ -12896,13 +12896,13 @@
    "kind": "level",
    "tier1": false,
    "unit": "",
-   "latest_obs": "2026-12-14",
-   "latest_raw": 40.11,
-   "value": 40.11,
+   "latest_obs": "2026-12-15",
+   "latest_raw": 40.45,
+   "value": 40.45,
    "value_date": "2026-12-31",
    "prev": 43.45,
    "trend": "falling",
-   "pct_rank_10y": 60.0,
+   "pct_rank_10y": 62.0,
    "range_10y": [
     21.32,
     170.55
@@ -12954,7 +12954,7 @@
     },
     {
      "date": "2026-12",
-     "value": 40.11
+     "value": 40.45
     }
    ],
    "hist": {
@@ -13200,7 +13200,7 @@
      52.24,
      58.48,
      43.45,
-     40.11
+     40.45
     ]
    },
    "daily_or_weekly": true
@@ -13209,12 +13209,12 @@
  "regimes": {
   "Inflation": "elevated, re-accelerating (core CPI 2.9% y/y, 3.6% 3-month annualized)",
   "Labor": "softening (unemployment 4.0%, payrolls 3-month avg +47k)",
-  "Growth": "solid (real GDP 4.3% annualized, retail sales +6.8% y/y)",
+  "Growth": "solid (real GDP 4.3% annualized, retail sales +6.2% y/y)",
   "Fed & rates": "mildly restrictive (real policy rate ~+1.0pp = fed funds 4.25% minus core PCE 3.3%)",
-  "Financial conditions": "loose (NFCI -0.42, high-yield spread 3.85pp)",
-  "Recession signals": "none flashing (Sahm -0.03, 10Y-2Y +0.14pp, NY Fed 12-month odds 18%, CFNAI -0.05)",
-  "Valuation": "rich (stock market value 234% of GDP, 92th percentile of 10 years; dot-com peak 163% in 2000-01, same measure)",
-  "Oil": "WTI $84 (+47% y/y), price trend stable, oil volatility 40 (60th percentile)"
+  "Financial conditions": "loose (NFCI -0.43, high-yield spread 3.91pp)",
+  "Recession signals": "none flashing (Sahm -0.03, 10Y-2Y +0.19pp, NY Fed 12-month odds 18%, CFNAI -0.05)",
+  "Valuation": "rich (stock market value 231% of GDP, 92th percentile of 10 years; dot-com peak 163% in 2000-01, same measure)",
+  "Oil": "WTI $78 (+36% y/y), price trend stable, oil volatility 40 (62th percentile)"
  },
  "fed_futures": {
   "effr": 4.14,
@@ -13227,7 +13227,7 @@
    {
     "month": "2027-01",
     "symbol": "ZQF27.CBT",
-    "implied": 4.17
+    "implied": 4.165
    },
    {
     "month": "2027-02",
@@ -13237,32 +13237,32 @@
    {
     "month": "2027-03",
     "symbol": "ZQH27.CBT",
-    "implied": 4.425
+    "implied": 4.42
    },
    {
     "month": "2027-04",
     "symbol": "ZQJ27.CBT",
-    "implied": 4.51
+    "implied": 4.515
    },
    {
     "month": "2027-05",
     "symbol": "ZQK27.CBT",
-    "implied": 4.575
+    "implied": 4.58
    },
    {
     "month": "2027-06",
     "symbol": "ZQM27.CBT",
-    "implied": 4.62
+    "implied": 4.625
    },
    {
     "month": "2027-07",
     "symbol": "ZQN27.CBT",
-    "implied": 4.64
+    "implied": 4.65
    },
    {
     "month": "2027-08",
     "symbol": "ZQQ27.CBT",
-    "implied": 4.63
+    "implied": 4.645
    }
   ],
   "meetings": [],
