@@ -1,13 +1,13 @@
 {
  "start": "2026-10-19",
- "cash": 75543.17435455322,
+ "cash": 67669.79447174072,
  "positions": {
   "JNJ": {
    "shares": 18,
    "entry_price": 267.005,
    "entry_date": "2026-11-19 09:45",
    "spy_entry": 736.9580078125,
-   "last": 253.03,
+   "last": 254.27,
    "theme": "Quality health care",
    "thesis": "Low-beta pharma and medtech cash flows; Minervini 6/7, Stage 2, at 258.48, below its 50-day average 266.39 but above the rising 200-day 250.26; analyst target 284.7.",
    "conviction": 1,
@@ -29,7 +29,7 @@
    "entry_price": 225.83,
    "entry_date": "2026-11-19 09:45",
    "spy_entry": 736.9580078125,
-   "last": 225.83,
+   "last": 227.96,
    "theme": "Higher-for-longer financials",
    "thesis": "Short rates heading toward 4.5% boost float income while auto pricing keeps pace with claims; forward P/E 14.0, Minervini 5/7, Stage 2, at 223.23 at the 223.69 level (9 touches), above the 215.25 support and the 200-day 212.94.",
    "conviction": 1,
@@ -51,7 +51,7 @@
    "entry_price": 1048.7,
    "entry_date": "2026-11-23 16:16",
    "spy_entry": 722.3900146484375,
-   "last": 1030.63,
+   "last": 1068.72,
    "theme": "Quality health care",
    "thesis": "Largest US drug distributor growing with GLP-1 and specialty volumes without drug-pricing risk; Minervini 7/7, Stage 2, forward P/E 20.4, at 1071.00 above the 1038.61 support and the 50-day 1026.70; analyst target 1174.",
    "conviction": 1,
@@ -73,7 +73,7 @@
    "entry_price": 89.28,
    "entry_date": "2026-12-11 16:15",
    "spy_entry": 705.3699951171875,
-   "last": 88.04,
+   "last": 89.565,
    "theme": "Defensive consumer compounder",
    "thesis": "Staples lead SPY by 13.5pp over 3 months; Minervini 6/7, Stage 2, bought this run at 89.28 on the 88.92 support (7 touches) and the 50-day average.",
    "conviction": 1,
@@ -95,7 +95,7 @@
    "entry_price": 122.37,
    "entry_date": "2026-12-15 10:05",
    "spy_entry": 697.4199829101562,
-   "last": 120.12,
+   "last": 122.22,
    "theme": "Defensive consumer compounder",
    "thesis": "The largest beneficiary of consumer trade-down, with grocery share gains and growing ad income; at 124.17 just above the 122.3 support (5 touches) and its 50-day 122.35. The valuation (forward P/E 38.5) argues for buying near support only.",
    "conviction": 1,
@@ -111,18 +111,16 @@
     "low": 121,
     "high": 123.5
    }
-  }
- },
- "watch": {
+  },
   "LLY": {
+   "shares": 6,
+   "entry_price": 1312.23,
+   "entry_date": "2026-12-18 12:18",
+   "spy_entry": 727.780029296875,
+   "last": 1312.23,
    "theme": "Quality health care",
    "thesis": "Obesity-drug volume growth gives cycle-independent earnings; Minervini 7/7, Stage 2, at 1374.62, 3% above its rising 50-day average 1332.25 and 6.8% below its 52-week high. Wait for a pullback toward the 50-day average.",
    "conviction": 2,
-   "entry": {
-    "type": "zone",
-    "low": 1290,
-    "high": 1320
-   },
    "stop": 1205,
    "target": 1520,
    "invalidation": "A daily close below 1205 or a GLP-1 pricing shock.",
@@ -130,9 +128,14 @@
     "Obesity-drug data and pricing headlines",
     "Drug-pricing oversight from the new Congress (January)"
    ],
-   "added": "2026-10-19",
-   "last": 1325.735
-  },
+   "entry": {
+    "type": "zone",
+    "low": 1290,
+    "high": 1320
+   }
+  }
+ },
+ "watch": {
   "CME": {
    "theme": "Higher-for-longer financials",
    "thesis": "Futures volumes rise with rate uncertainty and a hiking Fed; Minervini 6/7, Stage 2, at 314.63, 3% below its 52-week high and above the rising 50-day 302.64. Buy a pullback to the 301.28 support.",
@@ -150,7 +153,7 @@
     "FOMC Jan 26-27"
    ],
    "added": "2026-11-20",
-   "last": 306.77
+   "last": 313.115
   },
   "HACK": {
    "theme": "Cybersecurity spending",
@@ -169,7 +172,7 @@
     "Q4 software earnings in late January (dates n/a)"
    ],
    "added": "2026-12-11",
-   "last": 142.33
+   "last": 150.07
   }
  },
  "closed": [
@@ -491,6 +494,11 @@
    "date": "2026-12-17",
    "equity": 98835.49,
    "spy": 719.09
+  },
+  {
+   "date": "2026-12-18",
+   "equity": 99224.91,
+   "spy": 727.78
   }
  ],
  "events": [
@@ -733,12 +741,18 @@
    "kind": "buy",
    "symbol": "WMT",
    "text": "bought 40 at 122.37 (4,895, 5% target weight)"
+  },
+  {
+   "time": "2026-12-18 12:18",
+   "kind": "buy",
+   "symbol": "LLY",
+   "text": "bought 6 at 1312.23 (7,873, 8% target weight)"
   }
  ],
  "outlook_id": "2026-12-11",
  "outlook_applied": "2026-12-11T16:22-05:00",
- "updated": "2026-12-17T16:15-05:00",
- "spy_last": 719.0900268554688,
+ "updated": "2026-12-18T12:18-05:00",
+ "spy_last": 727.780029296875,
  "outlook": {
   "id": "2026-12-11",
   "horizon": "6-12 months",
