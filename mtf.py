@@ -492,7 +492,7 @@ def _pt_frame(df):
             "low10": round(float(lo.iloc[-10:].min()), 2), "high20": round(float(h.iloc[-20:].max()), 2)}
 
 
-def key_levels(d1, price, atr):
+def key_levels(d1, price, atr, fib=None):
     """Major support / resistance: swing pivots from daily (2 years) and weekly (6 years) bars, clustered
     within half a daily ATR, plus the 52-week and prior week / month highs and lows. Score = daily touches
     + 2 x weekly touches + 1 per reference level; 4 or more = major."""
@@ -511,6 +511,8 @@ def key_levels(d1, price, atr):
     for lab, v in (("52-week high", y["High"].max()), ("52-week low", y["Low"].min()), ("last week's high", last_w["High"]),
                    ("last week's low", last_w["Low"]), ("last month's high", last_m["High"]), ("last month's low", last_m["Low"])):
         cands.append({"price": float(v), "w": 1, "src": lab, "date": ""})
+    for x in (fib or {}).get("levels", []):      # Fibonacci levels count as reference levels
+        cands.append({"price": x["price"], "w": 1, "src": f"fib {x['ratio']} {x['set']}", "date": ""})
     cands.sort(key=lambda c: c["price"])
     groups, cur = [], []
     for c in cands:
@@ -553,8 +555,13 @@ def pretrade(sym):
     frames = [("2H", P._session_bars(h1, 2)), ("4H", P._session_bars(h1, 4)), ("1D", d1), ("1W", _period_bars(d1, "W-FRI"))]
     out = {tf: _pt_frame(df) for tf, df in frames}
     price = round(float(h1["Close"].iloc[-1]), 2)
+    try:
+        import fibs as F
+        fib = F.fib_levels(F.load_raw(sym), price)
+    except Exception as e:
+        fib = {"error": str(e), "levels": [], "swings": [], "confluence": []}
     return {"symbol": sym, "price": price, "asof": f"{h1.index[-1]:%Y-%m-%d %H:%M}",
-            "timeframes": [f[0] for f in frames], "frames": out, "levels": key_levels(d1, price, out["1D"]["atr"])}
+            "timeframes": [f[0] for f in frames], "frames": out, "levels": key_levels(d1, price, out["1D"]["atr"], fib), "fib": fib}
 
 
 def text(l):

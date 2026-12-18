@@ -28,6 +28,7 @@ import pandas as pd
 import yfinance as yf
 
 import patterns as P
+import fibs as F
 import valuation as V
 import mtf as M
 import macro as MAC
@@ -190,9 +191,11 @@ def _frame(r):
     return df, close, label
 
 
-def key_levels(r, df, state, price):
+def key_levels(r, df, state, price, fib=None):
     """Nearest supports below and resistances above the current price."""
     lv = []
+    for x in (fib or {}).get("levels", []):
+        lv.append((x["price"], x["label"] + (" [confluence]" if x["confluence"] else "")))
     for l in r["levels"]:
         lv.append((l["price"], f"horizontal level ({l['touches']} touches)"))
     for p in r["patterns"]:
@@ -286,6 +289,10 @@ def ticker_snapshot(sym, spy=None):
     df, close, label = _frame(d)
     st = trend_state(close, label)
     price = d["price"]
+    try:
+        fib = F.fib_levels(F.load_raw(sym), price)
+    except Exception as e:
+        fib = {"error": str(e), "levels": [], "swings": [], "confluence": []}
     out = {
         "symbol": sym, "last_close": price, "last_close_date": d["asof"],
         "prev_close": round(float(df["Close"].iloc[-2]), 2),
@@ -296,7 +303,8 @@ def ticker_snapshot(sym, spy=None):
         "low_52w": round(float(df["Low"].tail(252).min()), 2),
         "live": _live_price(sym),
         "daily": st,
-        "levels": key_levels(d, df, st, price),
+        "levels": key_levels(d, df, st, price, fib),
+        "fib": fib,
         "fvgs": [g for g in P.fair_value_gaps(df) if abs((g["low"] + g["high"]) / 2 / price - 1) <= 0.15],
         "read30": d.get("read"),
         "templates": d.get("templates"),
@@ -507,6 +515,8 @@ def summary_text(snap):
             L.append(f"  session {s['date']}: open {s['open']} high {s['high']} low {s['low']} last {s['last']} VWAP {s['vwap']}")
         L.append("  supports:    " + "; ".join(f"{x['price']} {x['what']} ({x['distance_pct']:+}%)" for x in t["levels"]["supports"]))
         L.append("  resistances: " + "; ".join(f"{x['price']} {x['what']} ({x['distance_pct']:+}%)" for x in t["levels"]["resistances"]))
+        if t.get("fib", {}).get("swings"):
+            L.append("  " + F.text(t["symbol"], t["fib"]).replace("\n", "\n  "))
         if t.get("fvgs"):
             L.append("  fair value gaps (daily, unfilled part, within 15%): " + "; ".join(
                 f"{g['type']} {g['low']}-{g['high']} from {g['date']} ({g['status']}, {g['size_atr']} ATR"

@@ -80,7 +80,11 @@ input[type=number]{width:110px}
   <div id="lvl-watch" class="sum"></div>
   <div class="wrap"><table id="lvl"></table></div>
   <div class="sub">Levels are price zones where the market turned before: daily swing highs and lows (last 2 years) and weekly ones (last 6 years), grouped when within half a daily ATR, plus the 52-week and last week's / month's highs and lows.
-    Strength = daily touches + 2 × weekly touches + 1 per reference level; <span class="tag t-x">MAJOR</span> = 4 or more. A level counts as broken on a daily <i>close</i> through it, not an intraday poke. Old support that breaks becomes resistance, and the reverse.</div>
+    Strength = daily touches + 2 × weekly touches + 1 per reference level; <span class="tag t-x">MAJOR</span> = 4 or more. A level counts as broken on a daily <i>close</i> through it, not an intraday poke. Old support that breaks becomes resistance, and the reverse. Fibonacci levels (below) also count as reference levels.</div>
+  <h3>Fibonacci levels</h3>
+  <div id="fib-sum" class="sum"></div>
+  <div class="wrap"><table id="fib"></table></div>
+  <div class="sub">Drawn the way chart traders draw them: retracements of the whole move from the 2-year low to the high ("cycle") and of the last leg into the high, plus the first move away from the high extended 1.236 / 1.618 / 2×. In a downtrend the mirror image. <span class="tag t-x">ZONE</span> = levels from different swings, or an old swing high/low, within 0.6% of each other: those are the levels that matter. Unadjusted prices, so they match TradingView; levels more than 30% away are left out.</div>
 </section>
 
 <section><h2>3 · Checklist</h2>
@@ -244,7 +248,7 @@ function show() {
     $('#read').innerHTML = `Trend: weekly ${word(W.trend)}, daily ${word(D.trend)}, 4H ${word(H4.trend)}, 2H ${word(H2.trend)} · Momentum: weekly ${word(W.momS)}, daily ${word(D.momS)}, 4H ${word(H4.momS)}, 2H ${word(H2.momS)}` +
       ` · Supertrend: weekly ${stw('1W')}, daily ${stw('1D')}, 4H ${stw('4H')}, 2H ${stw('2H')}<br><b>${setup}</b>`;
     CTX.S = S;
-    drawLevels(d);
+    drawLevels(d); drawFib(d);
     sizer(true); drawChecklist(); eqTable();
   }).catch(e => { $('#asof').textContent = CUR + ': ' + e.message; });
 }
@@ -259,6 +263,16 @@ function lvInfo(d) {
   const nearSup = L.supports.find(l => (p - l.price) <= atr);
   const atRes = L.resistances.find(l => l.major && (l.price - p) <= 0.5 * atr);
   return {L, r1, s1, rM, sM, lost, reclaimed, nearSup, atRes, atr};
+}
+function drawFib(d) {
+  const f = d.fib || {}, p = d.price;
+  if (!f.swings || !f.swings.length) { $('#fib-sum').textContent = f.error ? 'Fibonacci levels unavailable: ' + f.error : 'No swing large enough for Fibonacci levels.'; $('#fib').innerHTML = ''; return; }
+  $('#fib-sum').innerHTML = f.swings.map(s => `<b>${esc(s.name)}</b> ${esc(s.kind)}: ${esc(s.swing)}`).join('<br>') +
+    (f.confluence.length ? '<br>' + f.confluence.map(c => `<span class="tag t-x">ZONE</span> <b>${fx(c.low)}${c.high != c.low ? '–' + fx(c.high) : ''}</b> <span class="${c.role == 'support' ? 'bull' : c.role == 'resistance' ? 'bear' : ''}">${esc(c.role)}</span> (${c.dist_pct > 0 ? '+' : ''}${fx(c.dist_pct, 1)}%): ${esc(c.members.join(', '))}`).join('<br>') : '');
+  const rows = f.levels.map(x => `<tr><td><b>${fx(x.price)}</b>${x.confluence ? '<span class="tag t-x">ZONE</span>' : ''}</td><td class="${x.role == 'support' ? 'bull' : 'bear'}">${x.role}</td><td>${x.dist_pct > 0 ? '+' : ''}${fx(x.dist_pct, 1)}%</td><td>${x.ratio}</td><td class="mu">${esc(x.set)}</td></tr>`);
+  const k = f.levels.findIndex(x => x.price < p);
+  if (k >= 0) rows.splice(k, 0, `<tr><td colspan="5" style="background:#1b2130"><b>Price ${fx(p)}</b></td></tr>`); else rows.push(`<tr><td colspan="5" style="background:#1b2130"><b>Price ${fx(p)}</b></td></tr>`);
+  $('#fib').innerHTML = '<tr><th>Level</th><th>Role</th><th>Distance</th><th>Ratio</th><th>Swing</th></tr>' + rows.join('');
 }
 function drawLevels(d) {
   const z = lvInfo(d), p = d.price;
