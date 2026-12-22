@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-22 09:16",
+ "updated": "2026-12-22 09:46",
  "tickers": [
   {
    "symbol": "QQQ",
-   "price": 678.0,
-   "asof": "2026-12-21 15:30",
+   "price": 667.3,
+   "asof": "2026-12-22 09:30",
    "timeframes": {
     "1H": {
-     "up": 9,
+     "up": 6,
      "of": 13,
-     "label": "bullish",
+     "label": "mixed",
      "st_dir": "up",
      "st_level": 666.68,
      "st_flip": "2026-12-17 09:30"
     },
     "2H": {
-     "up": 11,
+     "up": 8,
      "of": 13,
-     "label": "bullish",
+     "label": "mixed",
      "st_dir": "up",
      "st_level": 660.94,
      "st_flip": "2026-12-17 09:30"
@@ -31,49 +31,49 @@
      "st_flip": "2026-12-17 09:30"
     },
     "1D": {
-     "up": 9,
+     "up": 8,
      "of": 13,
-     "label": "bullish",
+     "label": "mixed",
      "st_dir": "down",
      "st_level": 682.91,
      "st_flip": "2026-10-14"
     },
     "1W": {
-     "up": 6,
+     "up": 4,
      "of": 13,
-     "label": "mixed",
+     "label": "bearish",
      "st_dir": "down",
      "st_level": 744.36,
      "st_flip": "2026-11-02"
     }
    },
-   "short_term": "bullish",
-   "weekly": "mixed",
+   "short_term": "mixed",
+   "weekly": "bearish",
    "levels": {
     "daily_supertrend": 682.91,
     "weekly_supertrend": 744.36,
-    "sma200": 685.56,
+    "sma200": 685.88,
     "high_52w": 758.34,
     "minus10": 682.5,
     "minus20": 606.67,
-    "from_high_pct": -10.6
+    "from_high_pct": -12.0
    }
   },
   {
    "symbol": "SPY",
-   "price": 731.54,
-   "asof": "2026-12-21 15:30",
+   "price": 727.65,
+   "asof": "2026-12-22 09:30",
    "timeframes": {
     "1H": {
-     "up": 11,
+     "up": 7,
      "of": 13,
-     "label": "bullish",
+     "label": "mixed",
      "st_dir": "up",
      "st_level": 723.09,
      "st_flip": "2026-12-17 09:30"
     },
     "2H": {
-     "up": 11,
+     "up": 10,
      "of": 13,
      "label": "bullish",
      "st_dir": "up",
@@ -110,46 +110,46 @@
    "levels": {
     "daily_supertrend": 691.52,
     "weekly_supertrend": 788.72,
-    "sma200": 731.88,
+    "sma200": 732.16,
     "high_52w": 776.56,
     "minus10": 698.9,
     "minus20": 621.25,
-    "from_high_pct": -5.8
+    "from_high_pct": -6.3
    }
   },
   {
    "symbol": "SOXX",
-   "price": 147.5,
-   "asof": "2026-12-21 15:30",
+   "price": 139.5,
+   "asof": "2026-12-22 09:30",
    "timeframes": {
     "1H": {
-     "up": 9,
-     "of": 13,
-     "label": "bullish",
-     "st_dir": "up",
-     "st_level": 142.17,
-     "st_flip": "2026-12-16 13:30"
-    },
-    "2H": {
-     "up": 7,
+     "up": 5,
      "of": 13,
      "label": "mixed",
-     "st_dir": "up",
-     "st_level": 139.69,
-     "st_flip": "2026-12-16 13:30"
+     "st_dir": "down",
+     "st_level": 147.08,
+     "st_flip": "2026-12-22 09:30"
+    },
+    "2H": {
+     "up": 3,
+     "of": 13,
+     "label": "bearish",
+     "st_dir": "down",
+     "st_level": 149.4,
+     "st_flip": "2026-12-22 09:30"
     },
     "4H": {
-     "up": 11,
+     "up": 8,
      "of": 13,
-     "label": "bullish",
+     "label": "mixed",
      "st_dir": "up",
      "st_level": 134.25,
      "st_flip": "2026-12-17 09:30"
     },
     "1D": {
-     "up": 9,
+     "up": 6,
      "of": 13,
-     "label": "bullish",
+     "label": "mixed",
      "st_dir": "down",
      "st_level": 153.49,
      "st_flip": "2026-10-12"
@@ -163,16 +163,16 @@
      "st_flip": "2026-10-26"
     }
    },
-   "short_term": "bullish",
+   "short_term": "mixed",
    "weekly": "bearish",
    "levels": {
     "daily_supertrend": 153.49,
     "weekly_supertrend": 186.15,
-    "sma200": 162.61,
+    "sma200": 162.75,
     "high_52w": 217.86,
     "minus10": 196.07,
     "minus20": 174.29,
-    "from_high_pct": -32.3
+    "from_high_pct": -36.0
    }
   }
  ],
