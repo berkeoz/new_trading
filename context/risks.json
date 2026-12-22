@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-21 18:20",
+ "updated": "2026-12-22 15:46",
  "full_review": "2026-12-18 12:30",
- "summary": "The Fed's hiking path is the top market risk: the 10Y closed at 5.01% on Dec 21 and a January hike is priced above 80%, with November PCE on Dec 23 the next test. Congress passed the AI chip-export package (House 331-0 on Dec 21), which now goes to Trump; it hit chip-equipment stocks and adds to the Jan 10 US-China truce risk. Iran's tanker attacks keep oil bid inside a 3-month downtrend.",
+ "summary": "The AI chip-export package awaiting Trump's decision is the most active risk: SOXX fell about 5% on Dec 22 and China threatens countermeasures if it becomes law. The Fed's hiking path is next, with the 10Y at 5.01% and November PCE due Dec 23. Iran's tanker attacks keep oil bid inside a 3-month downtrend, and Trump meets Israeli PM Eisenkot on Dec 22 with Iran on the agenda.",
  "risks": [
   {
    "id": "fed-hawkish",
    "title": "Fed hiking path (Chair Warsh)",
    "region": "United States",
    "category": "policy",
-   "status": "Dec 21: 10Y closed at 5.01% (+3.1bp; +15bp over 5 days), 13-week bill 4.303% (3-month high); yields moved with oil. Williams (Dec 15) said the outlook implies higher rates; Goolsbee (Dec 17) warned of overheating. No Fed speakers this holiday week. Next: PCE Dec 23 (core m/m consensus 0.2%), FOMC Jan 26-27",
+   "status": "Dec 22: 10Y 5.011% (flat; +17bp over 5 days), 13-week bill 4.33% (3-month high). A strong 20-year auction (5.440%, 2.80 cover) steadied yields, while consumer confidence missed (92.2 vs about 102). Williams (Dec 15) said the outlook implies higher rates; Goolsbee (Dec 17) warned of overheating. No Fed speakers this holiday week. Next: PCE Dec 23 (core m/m consensus 0.2%), FOMC Jan 26-27",
    "next_date": "2026-12-23",
    "odds": "January 2027 hike better than 80% (traders' pricing per AP/BNN Bloomberg, Dec 21); about 85% on CME FedWatch Dec 18 (Admiral Markets); futures imply 4.17% Jan, 4.35% Feb, 4.695% Jun 2027",
    "trend": "rising",
@@ -17,6 +17,7 @@
    "market_pricing": "10Y 5.01%; 13-week bill 4.303%; fed funds futures 4.17% Jan, 4.35% Feb; KRE -14.9pp and ITB -10.5pp vs SPY over 1 month; ITB -1.22%, XLRE -0.81% on Dec 21",
    "impact": "A hot PCE or a 10Y close above 5% would lock in January, add March, and extend the tech de-rating. Soft data would lower hike odds and relieve long-duration growth, housing and banks",
    "sources": [
+    "https://thecompanychronicle.com/story/twenty-year-treasury-auction-5-44-percent-december-22-2026",
     "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892",
     "https://cryptobriefing.com/feds-williams-says-current-outlook-implies-higher-rates/",
     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
@@ -30,15 +31,17 @@
    "title": "US-Iran war and the Strait of Hormuz",
    "region": "Middle East",
    "category": "war",
-   "status": "Dec 17-18: Reuters' maritime sources say Iran hit at least 8 tankers in 24 hours, the most since the war began in February. The IRGC claims mine explosions north of Khasab and a 'new phase of management' of the strait. There were also drone hits near Basra and damage off Fujairah. The US blockade of Iranian ports and tanker escorts continue; CENTCOM earlier denied some mine claims",
+   "status": "Dec 21-22: two ships were hit on Monday per the UK maritime agency; Iran's claim of two more mine strikes on Dec 22 is unverified. Trump meets Israeli PM Eisenkot on Dec 22 with Iran on the agenda. Dec 17-18: Reuters' maritime sources say Iran hit at least 8 tankers in 24 hours, the most since the war began in February. The IRGC claims mine explosions north of Khasab and a 'new phase of management' of the strait. There were also drone hits near Basra and damage off Fujairah. The US blockade of Iranian ports and tanker escorts continue; CENTCOM earlier denied some mine claims",
    "next_date": "",
    "odds": "Polymarket: US-Iran effective ceasefire (no US strike on Iranian territory) through Dec 22 about 83% (mid-December); through Dec 25 35.5% on Dec 14. Snapshots conflict",
    "trend": "rising",
    "channels": ["oil", "LNG", "rates", "inflation", "defense", "shipping"],
    "affected": ["SPY", "QQQ", "SOXX", "Energy supply squeeze theme (EOG)", "LMT", "XLE"],
-   "market_pricing": "Dec 21: WTI 81.72 (+0.58%, +5.4% over 5 days), Brent 88.69 in our feed (front-month traded near $90-91 early as Iran stepped up tanker attacks); XLE +0.83%",
+   "market_pricing": "Dec 22, 15:46 ET: WTI 84.56 (+3.2%, +11% over 5 days), Brent 91.47 (+1.0%, +10% over 5 days); XLE +1.6%",
    "impact": "A verified hit on Gulf export infrastructure or a full shipping halt would send Brent back above $100 and add to hike pricing. A US-Iran pause or deal would push Brent toward the low $80s, helping consumers and transports and hurting energy and defense",
    "sources": [
+    "https://thecompanychronicle.com/story/oil-prices-rise-hormuz-tanker-risk-diesel-december-22-2026",
+    "https://www.jta.org/2026/12/22/israel/trump-to-welcome-eisenkot-to-mar-a-lago",
     "https://ynetnews.com/article/bytct911b7g",
     "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz",
     "https://dailycaller.com/2026/12/18/iran-oil-tankers-attacks-strikes-strait-of-hormuz-war-irna-routes",
@@ -51,15 +54,17 @@
    "title": "AI trade: Nvidia, AI-capex financing and export controls",
    "region": "United States",
    "category": "policy",
-   "status": "Dec 20-21: Congress passed the AI chip-export package (Senate by unanimous consent, House 331-0); it goes to Trump. It creates 'restricted' (Blackwell) and 'covered' (H200) chip tiers, adds congressional oversight, restricts high-end tool sales and presses allies (ASML, Japanese toolmakers). KLA, AMAT, LRCX fell about 5%; NVDA swung from +3.3% to flat; SOXX low 144.10, close 147.52. Dec 18: Micron's guide disappointed",
-   "next_date": "2027-01-10",
+   "status": "Dec 20-21: Congress passed the AI chip-export package (Senate by unanimous consent, House 331-0); it goes to Trump. It creates 'restricted' (Blackwell) and 'covered' (H200) chip tiers, adds congressional oversight, restricts high-end tool sales and presses allies (ASML, Japanese toolmakers). Dec 22: no decision from Trump reported and the White House has not said whether he will sign; S&P cut Nvidia to AA- (negative outlook), citing possible export-control violations and executive oversight. If the bill was presented on Dec 22, the signing window ends Jan 2 (presentment unconfirmed)",
+   "next_date": "2027-01-02",
    "odds": "n/a",
    "trend": "rising",
    "channels": ["semis", "AI capex", "Nasdaq", "industrials", "utilities", "credit"],
    "affected": ["SOXX", "QQQ", "SPY", "XLU", "XLI"],
-   "market_pricing": "SOXX 147.52 on Dec 21 (+14% over 5 days), under 148.5-149.8 resistance; SMH -0.99% Dec 21, -18.2pp vs SPY over 3 months",
-   "impact": "A quick signing with strict tool limits or license revocations would send SOXX back to 143-139. A softened implementation plus strong AI financing would carry it through 150 toward 158.8",
+   "market_pricing": "SOXX 140.11 on Dec 22 before the close (-5.0%; low 138.11); SMH -5.0%, -21.3pp vs SPY over 3 months",
+   "impact": "A quick signing would put 138.11 at risk, then 136.7-137.3 and 132.57. A veto, delay or softened implementation would help SOXX reclaim 143.20 and reopen 146.30-147.67",
    "sources": [
+    "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+    "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm",
     "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
     "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
@@ -73,15 +78,17 @@
    "title": "US-China trade truce, export controls and Taiwan",
    "region": "Asia",
    "category": "trade",
-   "status": "No extension announced after the Dec 15 Trump-Xi dinner; the truce expires Jan 10. USTR Greer prefers 'shorter' extensions and ties a longer one to rare-earth flows. China says 'stay tuned' and threatens retaliation over NDAA chip-access provisions",
+   "status": "Dec 17: China's Commerce Ministry said the truce will be extended beyond Jan 10, after Trump said the same on Dec 10; duration and terms are unpublished. USTR Greer prefers 'shorter' extensions and ties a longer one to rare-earth flows. Dec 22: Beijing threatens countermeasures, none named, if the US chip-export bill becomes law",
    "next_date": "2027-01-10",
    "odds": "n/a",
    "trend": "stable",
    "channels": ["semis", "tech", "supply chains", "rare earths", "agriculture"],
    "affected": ["SOXX", "QQQ"],
-   "market_pricing": "Little priced: semis rallied on chip-export hopes",
-   "impact": "A short extension removes the January cliff for semis. A lapse, rare-earth curbs or retaliation over NDAA/Section 301 would reverse the December semis rally",
+   "market_pricing": "SOXX -5.0% on Dec 22 on the bill and the retaliation threat",
+   "impact": "Published extension terms would remove the January cliff for semis. A lapse, rare-earth curbs or retaliation over the chip bill or Section 301 would extend the semis' drop",
    "sources": [
+    "https://www.inquirer.com/news/nation-world/china-extending-trade-truce-united-states-20261217.html",
+    "https://www.forbes.com/sites/siladityaray/2026/12/22/china-threatens-retaliation-after-congress-passes-sweeping-ai-chip-export-curbs/",
     "https://theedgemalaysia.com/node/829918",
     "https://www.usnews.com/news/world/articles/2026-12-15/us-trade-chief-eyes-short-term-china-truce-extension-ahead-of-trump-xi-dinner",
     "https://www.roic.ai/news/us-china-on-right-trajectory-to-extend-trade-truce-ustr-greer-says-12-15-2026"
@@ -183,8 +190,8 @@
    "title": "Russia-Ukraine war and peace talks",
    "region": "Europe",
    "category": "war",
-   "status": "After calls with Trump, Moscow and Kyiv agreed a holiday truce for Dec 31-Jan 2; a Dec 24-26 pause is still on the table. The Kremlin says no new talks are planned before 2027, while US envoy Witkoff wants an immediate follow-up round. Russian strikes continue (at least 32 killed on Dec 11)",
-   "next_date": "2026-12-31",
+   "status": "After calls with Trump, Moscow and Kyiv agreed a holiday truce around New Year. On Dec 14 Russia also announced a pause for Dec 24-26 (reports differ on the exact end dates); Peskov said on Dec 17 it excludes the Black Sea, and no formal Ukrainian response was found. The Kremlin says no new talks are planned before 2027, while US envoy Witkoff wants an immediate follow-up round. Russian strikes continue (at least 32 killed on Dec 11)",
+   "next_date": "2026-12-24",
    "odds": "Ceasefire by Mar 31 2027 23.5% (Polymarket via Rio Times, early November; no newer reading found)",
    "trend": "stable",
    "channels": ["oil", "gas", "defense", "Europe"],
@@ -192,6 +199,7 @@
    "market_pricing": "No visible premium shift",
    "impact": "A truce that holds and leads to talks would be mildly bearish for defense and European gas; a breakdown keeps the defense theme supported",
    "sources": [
+    "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine",
     "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
     "https://www.intellinews.com/kremlin-says-no-new-ukraine-peace-talks-are-planned-before-2027/",
     "https://aa.com.tr/en/russia-ukraine-war/us-eyes-immediate-follow-up-russia-ukraine-peace-talks/4161228"
@@ -247,23 +255,6 @@
    "impact": "A broad final rule would cut managed-care margins; a narrowed rule would let the group extend its leadership",
    "sources": [
     "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html"
-   ]
-  },
-  {
-   "id": "israel-government",
-   "title": "Israel government (Eisenkot minority coalition)",
-   "region": "Israel",
-   "category": "election",
-   "status": "Resolved Dec 10: the Knesset approved Gadi Eisenkot's minority government 58-50, ending Netanyahu's tenure; Netanyahu vowed to bring it down. To be dropped after Dec 17 unless the coalition wobbles",
-   "next_date": "",
-   "odds": "n/a",
-   "trend": "resolved",
-   "channels": ["oil", "defense", "geopolitics"],
-   "affected": ["LMT", "Energy supply squeeze theme", "SPY"],
-   "market_pricing": "No visible effect",
-   "impact": "A coalition collapse would bring a new election and uncertainty over Iran policy",
-   "sources": [
-    "https://gvwire.com/2026/12/10/israels-knesset-approves-eisenkot-government-in-58-50-vote-ending-netanyahus-tenure/"
    ]
   }
  ]
