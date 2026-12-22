@@ -1,26 +1,28 @@
 {
- "updated": "2026-12-18 12:30",
+ "updated": "2026-12-21 18:20",
  "full_review": "2026-12-18 12:30",
- "summary": "The Fed's hiking path is still the top market risk: the 10Y is at 4.985%, about 1.5bp from 5%, and a January hike is priced at about 80-82% after Williams' and Goolsbee's hawkish comments. The BOJ hiked to 1.5% without a yen shock, so carry-unwind risk eased. The Iran war is escalating again at sea, with at least 8 tankers hit in 24 hours, and oil is the channel. The US-China truce expires Jan 10, and only short extensions are expected.",
+ "summary": "The Fed's hiking path is the top market risk: the 10Y closed at 5.01% on Dec 21 and a January hike is priced above 80%, with November PCE on Dec 23 the next test. Congress passed the AI chip-export package (House 331-0 on Dec 21), which now goes to Trump; it hit chip-equipment stocks and adds to the Jan 10 US-China truce risk. Iran's tanker attacks keep oil bid inside a 3-month downtrend.",
  "risks": [
   {
    "id": "fed-hawkish",
    "title": "Fed hiking path (Chair Warsh)",
    "region": "United States",
    "category": "policy",
-   "status": "Dec 18: 10Y 4.985% (+10bp over 5 days), 13-week bill 4.287% (3-month high). Williams (Dec 15) said the outlook implies higher rates; Goolsbee (Dec 17) said inflation is 'transitioning into something like overheating'; Goldman moved its last hike to January. Next: PCE Dec 23, FOMC Jan 26-27",
+   "status": "Dec 21: 10Y closed at 5.01% (+3.1bp; +15bp over 5 days), 13-week bill 4.303% (3-month high); yields moved with oil. Williams (Dec 15) said the outlook implies higher rates; Goolsbee (Dec 17) warned of overheating. No Fed speakers this holiday week. Next: PCE Dec 23 (core m/m consensus 0.2%), FOMC Jan 26-27",
    "next_date": "2026-12-23",
-   "odds": "January 2027 hike about 82% (CME FedWatch via Reuters/Investing.com, Dec 15-16); Polymarket January hike about 80-82.5% (mid-December); futures imply 4.17% Jan, 4.355% Feb, 4.68% Jun 2027",
+   "odds": "January 2027 hike better than 80% (traders' pricing per AP/BNN Bloomberg, Dec 21); about 85% on CME FedWatch Dec 18 (Admiral Markets); futures imply 4.17% Jan, 4.35% Feb, 4.695% Jun 2027",
    "trend": "rising",
    "channels": ["rates", "dollar", "tech", "small caps", "housing", "regional banks"],
    "affected": ["QQQ", "SOXX", "SPY", "IWM", "KRE", "Higher-for-longer financials theme (PGR, CME, XLF)"],
-   "market_pricing": "10Y 4.985%; 13-week bill 4.287%; fed funds futures 4.17% Jan, 4.355% Feb; KRE -11.9pp and ITB -7.7pp vs SPY over 1 month",
+   "market_pricing": "10Y 5.01%; 13-week bill 4.303%; fed funds futures 4.17% Jan, 4.35% Feb; KRE -14.9pp and ITB -10.5pp vs SPY over 1 month; ITB -1.22%, XLRE -0.81% on Dec 21",
    "impact": "A hot PCE or a 10Y close above 5% would lock in January, add March, and extend the tech de-rating. Soft data would lower hike odds and relieve long-duration growth, housing and banks",
    "sources": [
     "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892",
     "https://cryptobriefing.com/feds-williams-says-current-outlook-implies-higher-rates/",
     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
-    "https://kalkine.com/news/general-news/what-prediction-markets-say-about-a-january-fed-hike"
+    "https://kalkine.com/news/general-news/what-prediction-markets-say-about-a-january-fed-hike",
+    "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
+    "https://www.kitco.com/news/article/2026-12-21/federal-reserve-wants-wait-markets-and-data-could-force-january-hike"
    ]
   },
   {
@@ -34,13 +36,14 @@
    "trend": "rising",
    "channels": ["oil", "LNG", "rates", "inflation", "defense", "shipping"],
    "affected": ["SPY", "QQQ", "SOXX", "Energy supply squeeze theme (EOG)", "LMT", "XLE"],
-   "market_pricing": "WTI 80.95 (-0.7% Dec 18, +4.9% over 5 days), Brent 87.91; OVX 40.3; XLE +2.44% Dec 18",
+   "market_pricing": "Dec 21: WTI 81.72 (+0.58%, +5.4% over 5 days), Brent 88.69 in our feed (front-month traded near $90-91 early as Iran stepped up tanker attacks); XLE +0.83%",
    "impact": "A verified hit on Gulf export infrastructure or a full shipping halt would send Brent back above $100 and add to hike pricing. A US-Iran pause or deal would push Brent toward the low $80s, helping consumers and transports and hurting energy and defense",
    "sources": [
     "https://ynetnews.com/article/bytct911b7g",
     "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz",
     "https://dailycaller.com/2026/12/18/iran-oil-tankers-attacks-strikes-strait-of-hormuz-war-irna-routes",
-    "https://www.riotimesonline.com/iran-ceasefire-odds-fall-to-34-5-percent-by-dec-25/"
+    "https://www.riotimesonline.com/iran-ceasefire-odds-fall-to-34-5-percent-by-dec-25/",
+    "https://www.nationthailand.com/news/world/40074861"
    ]
   },
   {
@@ -48,15 +51,17 @@
    "title": "AI trade: Nvidia, AI-capex financing and export controls",
    "region": "United States",
    "category": "policy",
-   "status": "Dec 18: Micron fell about 6-8% after its $68B Q2 guide missed hopes of 'beyond $70B', but SOXX recovered from 143.2 to 148.1. Dec 17: NVDA +11.75% to 137.77 after Lutnick's testimony and Trump's comment that he would welcome 'non-elite' AI chip sales to China; a US official said policy is unchanged. Senators of both parties are pressing Lutnick to revoke Nvidia's China licenses",
+   "status": "Dec 20-21: Congress passed the AI chip-export package (Senate by unanimous consent, House 331-0); it goes to Trump. It creates 'restricted' (Blackwell) and 'covered' (H200) chip tiers, adds congressional oversight, restricts high-end tool sales and presses allies (ASML, Japanese toolmakers). KLA, AMAT, LRCX fell about 5%; NVDA swung from +3.3% to flat; SOXX low 144.10, close 147.52. Dec 18: Micron's guide disappointed",
    "next_date": "2027-01-10",
    "odds": "n/a",
-   "trend": "stable",
+   "trend": "rising",
    "channels": ["semis", "AI capex", "Nasdaq", "industrials", "utilities", "credit"],
    "affected": ["SOXX", "QQQ", "SPY", "XLU", "XLI"],
-   "market_pricing": "SOXX 148.12 (-0.44% Dec 18, +10.9% over 5 days), at 148.6-149.8 resistance; SMH -15.5pp vs SPY over 3 months",
-   "impact": "License revocations or new probe findings would send SOXX back to 143-139. Confirmed export easing plus strong AI financing would carry it through 150 toward 158.8",
+   "market_pricing": "SOXX 147.52 on Dec 21 (+14% over 5 days), under 148.5-149.8 resistance; SMH -0.99% Dec 21, -18.2pp vs SPY over 3 months",
+   "impact": "A quick signing with strict tool limits or license revocations would send SOXX back to 143-139. A softened implementation plus strong AI financing would carry it through 150 toward 158.8",
    "sources": [
+    "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
     "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
     "https://chipdispatch.com/articles/nvidia-rallies-12-to-137-77-on-trump-china-chip-remark",
     "https://beincrypto.com/nvidia-stock-trump-china-chip-halt/",
