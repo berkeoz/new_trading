@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 09:16 ET",
+ "updated": "2026-12-22 13:12 ET",
  "since": "2026-03-11",
  "method": "Every entry and exit @kpakcharts posted with a price, read from his X posts since Mar 11, 2026. He says losing option trades are not called out ('if I don't post an exit, assume it went to zero'), so an option with no exit post is scored at its value on expiry day (intrinsic value from the underlying's close); a stock/ETF with no exit post is scored with daily prices (his stop, or the close on the day it left his position list). Returns are per trade on the premium (options), on the risk (credit spreads) or on the entry price (shares).",
  "all": {
@@ -35,7 +35,7 @@
   "worst": -100.0,
   "sum_ret": -2018.4
  },
- "open": 3,
+ "open": 4,
  "by_kind": {
   "call": {
    "n": 6,
@@ -83,6 +83,23 @@
   }
  },
  "trades": [
+  {
+   "id": "2135425198048579748",
+   "date": "2026-12-22",
+   "ticker": "AAPL",
+   "kind": "put",
+   "contract": "Feb19 290P",
+   "expiry": "2027-02-19",
+   "strike": 290,
+   "entry": 2.03,
+   "exits": [],
+   "post": "https://x.com/kpakcharts/status/2135425198048579748",
+   "note": "12:20 ET alert; expects a move down to the head-and-shoulders neckline; open: 100% still held (expires 2027-02-19)",
+   "status": "open",
+   "ret_pct": null,
+   "method": "",
+   "silent": false
+  },
   {
    "id": "2133612003860336960",
    "date": "2026-12-17",
