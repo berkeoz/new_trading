@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 03:03",
+ "updated": "2026-12-23 01:58",
  "asof": "2026-12-21",
  "spy_ytd_pct": 8.3,
  "regime": {
@@ -26,20 +26,20 @@
    "+ core CPI 3.56% 3-month pace vs 2.927% y/y",
    "+ core PCE 3.63% 3-month pace vs 3.261% y/y",
    "\u2212 WTI $77.73, stable",
-   "\u2212 5-year inflation expectations 2.11%, stable"
+   "\u2212 5-year inflation expectations 2.13%, stable"
   ],
   "rates": "hikes",
-  "rates_text": "futures price fed funds 4.72% by 2027-08 vs 4.14% now (+58 bp)",
-  "as_of": "2026-12-18 16:15",
+  "rates_text": "futures price fed funds 4.75% by 2027-08 vs 4.14% now (+61 bp)",
+  "as_of": "2026-12-22 16:16",
   "pillars": {
    "Inflation": "elevated, re-accelerating (core CPI 2.9% y/y, 3.6% 3-month annualized)",
    "Labor": "softening (unemployment 4.0%, payrolls 3-month avg +47k)",
    "Growth": "solid (real GDP 4.3% annualized, retail sales +6.2% y/y)",
    "Fed & rates": "mildly restrictive (real policy rate ~+1.0pp = fed funds 4.25% minus core PCE 3.3%)",
-   "Financial conditions": "loose (NFCI -0.43, high-yield spread 3.71pp)",
-   "Recession signals": "none flashing (Sahm -0.03, 10Y-2Y +0.18pp, NY Fed 12-month odds 18%, CFNAI -0.05)",
-   "Valuation": "rich (stock market value 241% of GDP, 92th percentile of 10 years; dot-com peak 163% in 2000-01, same measure)",
-   "Oil": "WTI $78 (+36% y/y), price trend stable, oil volatility 40 (61th percentile)"
+   "Financial conditions": "loose (NFCI -0.43, high-yield spread 3.57pp)",
+   "Recession signals": "none flashing (Sahm -0.03, 10Y-2Y +0.16pp, NY Fed 12-month odds 18%, CFNAI -0.05)",
+   "Valuation": "rich (stock market value 246% of GDP, 92th percentile of 10 years; dot-com peak 163% in 2000-01, same measure)",
+   "Oil": "WTI $78 (+36% y/y), price trend stable, oil volatility 39 (56th percentile)"
   }
  },
  "outlook": {
@@ -97,16 +97,16 @@
    "check": {
     "verdict": "Sell",
     "why": "downtrend: price below falling averages",
-    "ema21": 162.05,
-    "sma50": 170.49,
-    "sma200": 172.83,
+    "ema21": 162.3,
+    "sma50": 169.86,
+    "sma200": 172.96,
     "buy_zone": [
-     168.39,
-     163.78
+     157.23,
+     163.99
     ],
-    "stop": 166.66,
-    "target": 178.62,
-    "rr": 5.2,
+    "stop": 158.03,
+    "target": 168.39,
+    "rr": 0.53,
     "sell_alerts": 3
    },
    "entry": "Not the rotation target",
@@ -135,16 +135,16 @@
    "check": {
     "verdict": "Wait",
     "why": "mixed trend: wait for the averages to line up",
-    "ema21": 109.38,
-    "sma50": 107.16,
+    "ema21": 110.01,
+    "sma50": 107.27,
     "sma200": 110.57,
     "buy_zone": [
      114.4,
-     110.18
+     110.81
     ],
     "stop": 113.6,
-    "target": 117.67,
-    "rr": 1.5,
+    "target": 121.07,
+    "rr": 1.81,
     "sell_alerts": 0
    },
    "entry": "No setup yet",
@@ -171,16 +171,16 @@
    "check": {
     "verdict": "Hold",
     "why": "uptrend, but little room to the next resistance",
-    "ema21": 116.57,
-    "sma50": 116.56,
-    "sma200": 114.91,
+    "ema21": 116.7,
+    "sma50": 116.68,
+    "sma200": 114.93,
     "buy_zone": [
      115.78,
-     117.56
+     117.7
     ],
-    "stop": 114.79,
+    "stop": 114.78,
     "target": 120.24,
-    "rr": 0.98,
+    "rr": 0.66,
     "sell_alerts": 1
    },
    "entry": "No setup yet",
@@ -210,17 +210,17 @@
    "check": {
     "verdict": "Hold",
     "why": "uptrend, but little room to the next resistance",
-    "ema21": 88.89,
-    "sma50": 88.79,
-    "sma200": 83.82,
+    "ema21": 88.8,
+    "sma50": 88.87,
+    "sma200": 83.84,
     "buy_zone": [
-     87.27,
-     89.43
+     87.17,
+     89.34
     ],
-    "stop": 84.69,
-    "target": 90.51,
-    "rr": 1.26,
-    "sell_alerts": 3
+    "stop": 84.68,
+    "target": 91.2,
+    "rr": 1.01,
+    "sell_alerts": 4
    },
    "entry": "Not the rotation target",
    "fit": "favored",
@@ -248,18 +248,18 @@
    "range30_atr": 6.46,
    "price": 60.55,
    "check": {
-    "verdict": "Buy on dip",
-    "why": "uptrend near the 21-day average, but the market regime is risk-off: only on a dip",
-    "ema21": 60.45,
-    "sma50": 63.32,
-    "sma200": 59.52,
+    "verdict": "Hold",
+    "why": "uptrend, but little room to the next resistance",
+    "ema21": 60.54,
+    "sma50": 63.24,
+    "sma200": 59.55,
     "buy_zone": [
-     60.33,
-     61.07
+     60.26,
+     61.14
     ],
-    "stop": 59.74,
+    "stop": 59.66,
     "target": 64.08,
-    "rr": 4.36,
+    "rr": 1.48,
     "sell_alerts": 2
    },
    "entry": "Not the rotation target",
@@ -289,17 +289,17 @@
    "check": {
     "verdict": "Hold",
     "why": "uptrend, but little room to the next resistance",
-    "ema21": 55.1,
-    "sma50": 55.97,
-    "sma200": 53.95,
+    "ema21": 55.11,
+    "sma50": 55.98,
+    "sma200": 53.98,
     "buy_zone": [
-     54.01,
-     55.46
+     54.02,
+     55.47
     ],
     "stop": 52.01,
-    "target": 57.11,
-    "rr": 0.73,
-    "sell_alerts": 4
+    "target": 57.4,
+    "rr": 0.67,
+    "sell_alerts": 2
    },
    "entry": "No setup yet",
    "fit": "favored",
@@ -328,18 +328,18 @@
    "price": 178.06,
    "check": {
     "verdict": "Buy on dip",
-    "why": "uptrend; a better entry is nearer EMA21 179.78 / support 163.85",
-    "ema21": 179.78,
-    "sma50": 180.83,
-    "sma200": 161.99,
+    "why": "uptrend; a better entry is nearer EMA21 179.67 / support 163.85",
+    "ema21": 179.67,
+    "sma50": 180.97,
+    "sma200": 162.13,
     "buy_zone": [
-     176.04,
-     181.03
+     175.91,
+     180.92
     ],
-    "stop": 173.07,
-    "target": 185.54,
+    "stop": 173.56,
+    "target": 186.06,
     "rr": 1.5,
-    "sell_alerts": 4
+    "sell_alerts": 3
    },
    "entry": "Not the rotation target",
    "fit": "favored",
@@ -369,16 +369,16 @@
    "check": {
     "verdict": "Wait",
     "why": "mixed trend: wait for the averages to line up",
-    "ema21": 164.62,
-    "sma50": 165.85,
-    "sma200": 171.32,
+    "ema21": 164.78,
+    "sma50": 165.81,
+    "sma200": 171.31,
     "buy_zone": [
      166.11,
-     165.84
+     166.0
     ],
-    "stop": 164.89,
+    "stop": 164.9,
     "target": 171.51,
-    "rr": 2.56,
+    "rr": 3.31,
     "sell_alerts": 1
    },
    "entry": "No setup yet",
@@ -407,16 +407,16 @@
    "check": {
     "verdict": "Warning",
     "why": "trend is breaking: below the 50-day average",
-    "ema21": 49.69,
-    "sma50": 50.68,
+    "ema21": 49.62,
+    "sma50": 50.67,
     "sma200": 50.37,
     "buy_zone": [
-     48.59,
-     50.06
+     48.51,
+     49.99
     ],
     "stop": 47.2,
-    "target": 51.05,
-    "rr": 1.34,
+    "target": 51.09,
+    "rr": 1.3,
     "sell_alerts": 4
    },
    "entry": "No setup yet",
@@ -445,19 +445,19 @@
    "range30_atr": 3.71,
    "price": 43.94,
    "check": {
-    "verdict": "Hold",
-    "why": "uptrend, but little room to the next resistance",
-    "ema21": 43.42,
-    "sma50": 43.0,
-    "sma200": 42.78,
+    "verdict": "Buy on dip",
+    "why": "uptrend near the 21-day average, but the market regime is risk-off: only on a dip",
+    "ema21": 43.5,
+    "sma50": 43.06,
+    "sma200": 42.8,
     "buy_zone": [
-     42.67,
-     43.72
+     44.14,
+     43.8
     ],
-    "stop": 42.37,
-    "target": 45.75,
-    "rr": 1.15,
-    "sell_alerts": 2
+    "stop": 43.84,
+    "target": 46.06,
+    "rr": 4.51,
+    "sell_alerts": 1
    },
    "entry": "No setup yet",
    "fit": "unfavored",
@@ -485,17 +485,17 @@
    "check": {
     "verdict": "Wait",
     "why": "mixed trend: wait for the averages to line up",
-    "ema21": 42.71,
-    "sma50": 42.72,
-    "sma200": 43.36,
+    "ema21": 42.75,
+    "sma50": 42.76,
+    "sma200": 43.34,
     "buy_zone": [
      42.26,
-     43.03
+     43.06
     ],
-    "stop": 41.95,
-    "target": 44.73,
-    "rr": 2.11,
-    "sell_alerts": 2
+    "stop": 41.94,
+    "target": 45.0,
+    "rr": 1.64,
+    "sell_alerts": 3
    },
    "entry": "No setup yet",
    "fit": "favored",
@@ -524,16 +524,16 @@
    "check": {
     "verdict": "Sell",
     "why": "downtrend: price below falling averages",
-    "ema21": 448.05,
-    "sma50": 483.74,
-    "sma200": 527.18,
+    "ema21": 447.68,
+    "sma50": 480.83,
+    "sma200": 527.43,
     "buy_zone": [
-     427.85,
-     454.78
+     428.42,
+     454.1
     ],
-    "stop": 439.0,
-    "target": 506.33,
-    "rr": 1.5,
+    "stop": 393.66,
+    "target": 472.48,
+    "rr": 0.57,
     "sell_alerts": 4
    },
    "entry": "Not the rotation target",
@@ -560,21 +560,21 @@
    "range30_atr": 4.25,
    "price": 104.61,
    "check": {
-    "verdict": "Hold",
-    "why": "uptrend, but little room to the next resistance",
-    "ema21": 100.06,
-    "sma50": 102.16,
-    "sma200": 96.07,
+    "verdict": "Buy on dip",
+    "why": "uptrend; a better entry is nearer EMA21 100.37 / support 99.98",
+    "ema21": 100.37,
+    "sma50": 102.0,
+    "sma200": 96.15,
     "buy_zone": [
      99.98,
-     101.42
+     101.71
     ],
-    "stop": 98.62,
-    "target": 112.77,
-    "rr": 1.36,
-    "sell_alerts": 2
+    "stop": 98.64,
+    "target": 111.47,
+    "rr": 1.69,
+    "sell_alerts": 1
    },
-   "entry": "No setup yet",
+   "entry": "Wait for the buy zone",
    "fit": "neutral",
    "fit_why": "",
    "turn_missing": [],
@@ -597,16 +597,16 @@
    "price": 150.75,
    "check": {
     "verdict": "Hold",
-    "why": "uptrend but stretched: 4.2 ATR above EMA21; don't add here",
-    "ema21": 135.86,
-    "sma50": 126.44,
-    "sma200": 106.06,
+    "why": "uptrend but stretched: 3.6 ATR above EMA21; don't add here",
+    "ema21": 137.14,
+    "sma50": 126.89,
+    "sma200": 106.42,
     "buy_zone": [
      132.8,
-     137.62
+     138.9
     ],
-    "stop": 143.69,
-    "target": 161.33,
+    "stop": 142.89,
+    "target": 160.51,
     "rr": 1.5,
     "sell_alerts": 0
    },
@@ -633,17 +633,17 @@
    "price": 161.49,
    "check": {
     "verdict": "Buy on dip",
-    "why": "uptrend; a better entry is nearer EMA21 152.19 / support 155.88",
-    "ema21": 152.19,
-    "sma50": 154.99,
-    "sma200": 142.54,
+    "why": "uptrend; a better entry is nearer EMA21 152.98 / support 155.88",
+    "ema21": 152.98,
+    "sma50": 154.76,
+    "sma200": 142.78,
     "buy_zone": [
      155.88,
-     154.23
+     155.02
     ],
     "stop": 153.84,
-    "target": 173.75,
-    "rr": 1.6,
+    "target": 173.12,
+    "rr": 1.73,
     "sell_alerts": 1
    },
    "entry": "Not the rotation target",
@@ -670,16 +670,16 @@
    "check": {
     "verdict": "Wait",
     "why": "downtrend, but oversold / capitulation: watch for a turn, no buy yet",
-    "ema21": 64.33,
-    "sma50": 68.55,
-    "sma200": 69.78,
+    "ema21": 63.99,
+    "sma50": 68.39,
+    "sma200": 69.77,
     "buy_zone": [
-     62.53,
-     64.93
+     62.19,
+     64.59
     ],
     "stop": 57.89,
-    "target": 64.31,
-    "rr": 1.28,
+    "target": 64.21,
+    "rr": 1.32,
     "sell_alerts": 4
    },
    "entry": "No setup yet",
@@ -710,16 +710,16 @@
    "check": {
     "verdict": "Sell",
     "why": "downtrend: price below falling averages",
-    "ema21": 89.8,
+    "ema21": 89.26,
     "sma50": 91.41,
-    "sma200": 92.8,
+    "sma200": 92.74,
     "buy_zone": [
-     86.64,
-     90.85
+     86.08,
+     90.32
     ],
-    "stop": 81.32,
-    "target": 85.77,
-    "rr": 1.26,
+    "stop": 80.76,
+    "target": 90.15,
+    "rr": 2.1,
     "sell_alerts": 5
    },
    "entry": "No setup yet",
@@ -750,16 +750,16 @@
    "check": {
     "verdict": "Sell",
     "why": "downtrend: price below falling averages",
-    "ema21": 79.91,
-    "sma50": 81.09,
-    "sma200": 81.67,
+    "ema21": 79.83,
+    "sma50": 81.07,
+    "sma200": 81.68,
     "buy_zone": [
-     77.96,
-     80.6
+     78.26,
+     80.51
     ],
-    "stop": 77.27,
+    "stop": 77.57,
     "target": 82.19,
-    "rr": 2.2,
+    "rr": 2.15,
     "sell_alerts": 5
    },
    "entry": "No setup yet",
@@ -790,17 +790,17 @@
    "check": {
     "verdict": "Hold",
     "why": "uptrend, but little room to the next resistance",
-    "ema21": 157.14,
-    "sma50": 153.96,
-    "sma200": 146.68,
+    "ema21": 157.0,
+    "sma50": 154.04,
+    "sma200": 146.83,
     "buy_zone": [
-     151.07,
-     159.16
+     151.08,
+     158.97
     ],
-    "stop": 150.06,
-    "target": 170.22,
-    "rr": 1.5,
-    "sell_alerts": 0
+    "stop": 147.68,
+    "target": 160.3,
+    "rr": 0.6,
+    "sell_alerts": 1
    },
    "entry": "Not the rotation target",
    "fit": "unfavored",
@@ -826,17 +826,17 @@
    "check": {
     "verdict": "Warning",
     "why": "trend is breaking: below the 50-day average",
-    "ema21": 164.5,
-    "sma50": 178.51,
-    "sma200": 173.4,
+    "ema21": 164.44,
+    "sma50": 177.93,
+    "sma200": 173.43,
     "buy_zone": [
-     158.43,
-     166.52
+     162.22,
+     166.5
     ],
-    "stop": 148.63,
-    "target": 172.62,
-    "rr": 1.02,
-    "sell_alerts": 6
+    "stop": 160.16,
+    "target": 177.29,
+    "rr": 3.64,
+    "sell_alerts": 5
    },
    "entry": "Not the rotation target",
    "fit": "favored",
@@ -866,16 +866,16 @@
    "check": {
     "verdict": "Wait",
     "why": "mixed trend: wait for the averages to line up",
-    "ema21": 71.86,
-    "sma50": 70.42,
-    "sma200": 74.71,
+    "ema21": 72.09,
+    "sma50": 70.54,
+    "sma200": 74.68,
     "buy_zone": [
      72.64,
-     72.57
+     72.79
     ],
-    "stop": 71.93,
-    "target": 78.9,
-    "rr": 1.55,
+    "stop": 71.94,
+    "target": 78.57,
+    "rr": 1.75,
     "sell_alerts": 3
    },
    "entry": "No setup yet",
@@ -902,17 +902,17 @@
    "check": {
     "verdict": "Sell",
     "why": "downtrend: price below falling averages",
-    "ema21": 29.92,
-    "sma50": 31.87,
-    "sma200": 42.94,
+    "ema21": 29.93,
+    "sma50": 31.72,
+    "sma200": 42.84,
     "buy_zone": [
      28.34,
      30.52
     ],
-    "stop": 27.73,
-    "target": 33.9,
-    "rr": 1.44,
-    "sell_alerts": 3
+    "stop": 27.74,
+    "target": 33.65,
+    "rr": 1.57,
+    "sell_alerts": 4
    },
    "entry": "No setup yet",
    "fit": "favored",
@@ -940,17 +940,17 @@
    "check": {
     "verdict": "Sell",
     "why": "downtrend: price below falling averages",
-    "ema21": 38.06,
-    "sma50": 39.98,
-    "sma200": 51.08,
+    "ema21": 38.07,
+    "sma50": 39.87,
+    "sma200": 51.0,
     "buy_zone": [
-     36.2,
-     38.69
+     36.33,
+     38.65
     ],
-    "stop": 35.57,
-    "target": 42.45,
-    "rr": 1.21,
-    "sell_alerts": 2
+    "stop": 35.58,
+    "target": 39.9,
+    "rr": 0.71,
+    "sell_alerts": 3
    },
    "entry": "No setup yet",
    "fit": "unfavored",
@@ -978,16 +978,16 @@
    "check": {
     "verdict": "Sell",
     "why": "downtrend: price below falling averages",
-    "ema21": 72.86,
-    "sma50": 76.26,
-    "sma200": 78.03,
+    "ema21": 73.11,
+    "sma50": 76.01,
+    "sma200": 78.04,
     "buy_zone": [
      71.33,
-     74.14
+     74.36
     ],
-    "stop": 70.05,
-    "target": 85.2,
-    "rr": 1.03,
+    "stop": 70.08,
+    "target": 83.21,
+    "rr": 1.34,
     "sell_alerts": 2
    },
    "entry": "No setup yet",
@@ -1014,16 +1014,16 @@
    "check": {
     "verdict": "Sell",
     "why": "downtrend: price below falling averages",
-    "ema21": 267.19,
-    "sma50": 271.87,
-    "sma200": 278.36,
+    "ema21": 267.05,
+    "sma50": 271.64,
+    "sma200": 278.44,
     "buy_zone": [
-     260.6,
-     269.39
+     260.55,
+     269.22
     ],
-    "stop": 252.87,
-    "target": 280.68,
-    "rr": 0.89,
+    "stop": 252.89,
+    "target": 278.59,
+    "rr": 1.02,
     "sell_alerts": 4
    },
    "entry": "No setup yet",
