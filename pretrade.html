@@ -88,8 +88,9 @@ input[type=number]{width:110px}
 </section>
 
 <section><h2>3 · Checklist</h2>
-  <div class="tabs"><button data-side="buy" class="on">Before buying</button><button data-side="sell">Before selling / trimming</button>
+  <div class="tabs"><button data-side="buy" class="on">Before buying</button><button data-side="sell">Before selling / trimming</button><button data-side="short">Before shorting</button>
     <span class="sub" style="margin-left:6px" id="cl-score"></span></div>
+  <div id="short-box" class="hidden"></div>
   <ul class="cl" id="cl"></ul>
   <div class="sub" style="margin-top:6px">Left column = your tick (saved in this browser per ticker for today); middle = the page's own check from the data (✔ met, ✖ not met, · you judge).</div>
 </section>
@@ -290,6 +291,43 @@ function drawLevels(d) {
 }
 
 // ── 3. checklist ─────────────────────────────────────────────────────────────
+// ── before shorting: rules 1-4 and the "air change" light, from finished daily / weekly bars ──
+const TESTED = ['SPY', 'QQQ', 'SOXX', 'IWM', 'XLE', 'XLF'];
+function shortInfo(d) {
+  const s = d.short; if (!s) return null;
+  const below = s.sma200 == null ? null : s.close < s.sma200, dDn = s.d_st == 'down', wDn = s.w_st == 'down';
+  const rules = [
+    ['Rule 1: the daily close is below the 200-day average', below, s.sma200 == null ? 'Fewer than 200 days of data' : `Close ${fx(s.close)} · 200-day ${fx(s.sma200)}`],
+    ['Rule 2: daily and weekly Supertrend are both down', dDn && wDn, `Daily ${s.d_st} at ${fx(s.d_line)} · weekly ${s.w_st} at ${fx(s.w_line)}`],
+    ['Rule 3: the daily Supertrend has not turned up in the last 5 days', s.up_ago == null || s.up_ago > 5, s.up_ago == null ? 'No turn up on record' : `Last turned up ${s.up_ago} trading days ago`],
+    ['Rule 4: daily RSI is above 30 (ideally 50 or higher: sell a bounce, not a hole)', s.rsi > 30, `RSI ${fx(s.rsi, 1)}${s.rsi <= 30 ? ': oversold, the worst time to short' : s.rsi < 50 ? ': allowed, not ideal' : s.rsi <= 75 ? ': in the ideal 50–75 zone' : ': above the 50–75 zone that was tested'}`]];
+  let light;
+  if (below === false && !wDn) light = ['bear', 'RED', 'Short side is off', 'Close above the 200-day and weekly Supertrend up'];
+  else if (!dDn) light = ['bear', 'RED', 'The air has likely changed', 'Daily Supertrend is up: close shorts, open no new ones'];
+  else if (s.rsi <= 30) light = ['bear', 'RED', 'Too late to short', 'Oversold: sharp bounces are most likely here'];
+  else if (!below || !wDn) light = ['mix', 'AMBER', 'No confirmed downtrend', below == null ? 'Not enough history for the 200-day average' : below ? 'Weekly Supertrend is still up' : 'Close is still above the 200-day average'];
+  else if (rules[2][1] !== true) light = ['mix', 'AMBER', 'Trend is flipping back and forth', 'Daily Supertrend turned up within the last 5 days'];
+  else if (s.rsi < 50) light = ['mix', 'AMBER', 'Downtrend, but no bounce to sell', 'RSI is under 50: wait for a bounce'];
+  else if (s.rsi > 75) light = ['mix', 'AMBER', 'Bounce is unusually strong', 'RSI is above the 50–75 zone that was tested'];
+  else light = ['bull', 'GREEN', 'Downtrend with a bounce', 'RSI 50–75: the zone the rules were tested on'];
+  // how far the daily close is from turning the daily Supertrend up
+  const gap = dDn ? s.d_line - s.close : null, near = gap != null && gap <= d.frames['1D'].atr;
+  return {s, rules, light, gap, near, ok: rules.every(r => r[1] === true)};
+}
+function drawShort() {
+  const box = $('#short-box'); box.classList.toggle('hidden', SIDE != 'short'); if (SIDE != 'short') return;
+  TICKERS.forEach(t => { if (!DATA[t] && !CTX['err_' + t] && !CTX['req_' + t]) { CTX['req_' + t] = 1; load(t).catch(e => { CTX['err_' + t] = e.message; }).then(() => { CTX['req_' + t] = 0; drawShort(); }); } });
+  const rows = TICKERS.map(t => { const d = DATA[t], q = d && shortInfo(d);
+    if (!q) return `<tr><td><b>${esc(t)}</b></td><td colspan="5" class="mu">${CTX['err_' + t] ? 'not available' : 'loading…'}</td></tr>`;
+    const no = q.rules.map((r, i) => r[1] === true ? 0 : i + 1).filter(Boolean);
+    return `<tr><td><b>${esc(t)}</b></td><td class="${q.light[0]}" style="white-space:nowrap"><b>● ${q.light[1]}</b></td><td><b>${q.light[2]}</b><div class="mu">${q.light[3]}</div></td>` +
+      `<td>${q.gap == null ? '<span class="mu">already up</span>' : `close above <b>${fx(q.s.d_line)}</b><div class="${q.near ? 'mix' : 'mu'}">${fx(q.gap / q.s.close * 100, 1)}% away${q.near ? ': within one normal day' : ''}</div>`}</td>` +
+      `<td>${q.ok ? 'Rules 1–4 met' : 'Blocked by rule ' + no.join(', ')}</td><td class="mu">${esc(q.s.asof)}</td></tr>`; }).join('');
+  box.innerHTML = `<h3>Air change light</h3><div class="wrap"><table><tr><th>Ticker</th><th>Light</th><th>Meaning for shorts</th><th>Air changes on a daily</th><th>Rules 1–4</th><th>Daily close of</th></tr>${rows}</table></div>` +
+    '<div class="sub">Green = rules 1–4 met in the tested zone, amber = wait, red = no shorts. Green is a permission, not a signal: the rest of the checklist still applies. Uses finished daily and weekly bars only, so it does not flip during the day and can differ from the live tables above.</div>' +
+    (TESTED.includes(CUR) ? '' : `<div class="warn bad">${esc(CUR)} was not in the ETF group these rules were tested on. On 8 large stocks the same setup <b>rose</b> 1.8% on average over the next 10 days.</div>`) +
+    '<div class="warn">What the test showed: on 6 index and sector ETFs since 2001, price moved −0.85% on average in the 10 days after a green light, but it was lower only 48% of the time. Nearly all of that came before 2013; since then it <b>rose</b> 0.2% (lower 41% of the time). The rules keep you out of bad shorts; they are not a proven edge.</div>';
+}
 function checks() {
   const d = DATA[CUR]; if (!d) return [];
   const p = d.price, F = d.frames, S = CTX.S, D = F['1D'], W = F['1W'];
@@ -308,6 +346,18 @@ function checks() {
   const ext = (p - D.ma.ema20.v) / D.atr;
   const pctl = CTX.sent && CTX.sent.composite ? CTX.sent.composite.percentile_10y : null;
   const wOB = oscState('rsi', W.osc.rsi).v >= 70 || W.osc.wt.wt2 >= 53, dOB = D.osc.rsi.v >= 70 || D.osc.wt.wt2 >= 53;
+  if (SIDE == 'short') { const q = shortInfo(d); return [
+    ...(q ? q.rules : [['Rules 1–4 could not be calculated: reload the page', null, '']]),
+    ['Rule 5: the stop is above the entry, at least 1 daily ATR away, and the trade risks 1% of the account or less', pz.rr != null || pz.stop ? pz.stopOk && pz.riskPct <= 1.001 : null,
+      pz.stop ? `Stop ${fx(pz.stop)}, ${fx(pz.stopAtr, 1)} daily ATRs away · risk ${fx(pz.riskPct, 2)}%` : 'Fill in section 4'],
+    ['Reward is at least 2× the risk', pz.rr != null ? pz.rr >= 1.995 : null, pz.rr != null ? `R:R ${fx(pz.rr, 1)}` : 'Fill in section 4'],
+    ['The air change light is green', q ? q.light[1] == 'GREEN' : null, q ? `${q.light[2]}: ${q.light[3]}` : ''],
+    ['No CPI, FOMC, jobs report or big earnings in the next 2 days, or I sized down for it', null, 'Check the market brief\'s calendar'],
+    ['Gap risk accepted: a short can open far above my stop, and its loss has no upper limit', null, ''],
+    ['I am not adding to a losing short or moving a stop further away', null, ''],
+    ['I have not just had two losses in a row (if so, take the day off)', null, ''],
+    ['I wrote down why I am shorting and what would make me exit', null, 'The "Copy trade plan" button gives you the text'],
+  ]; }
   if (SIDE == 'buy') return [
     ['Market backdrop is not a bear market', bear == null ? null : !bear, CTX.bear ? `Bear watch: ${CTX.bear.state}, ${CTX.bear.signs_on} of ${CTX.bear.signs_total} signs` : ''],
     ['Weekly trend is up (price above weekly EMA 20, KAMA rising)', p > W.ma.ema20.v && W.ma.kama.v > W.ma.kama.prev, `Weekly EMA 20 ${fx(W.ma.ema20.v)}, KAMA ${W.ma.kama.v > W.ma.kama.prev ? 'rising' : 'falling'}`],
@@ -349,21 +399,24 @@ function checks() {
   ];
 }
 function drawChecklist() {
+  drawShort();
   const L = checks(), key = `pt_cl_${CUR}_${SIDE}_${TODAY}`, saved = ls.get(key, {});
   const autoTxt = a => a === true ? '<span class="bull">✔</span>' : a === false ? '<span class="bear">✖</span>' : '<span class="mu">·</span>';
   $('#cl').innerHTML = L.map(([t, a, why], i) => `<li><input type="checkbox" data-i="${i}" ${saved[i] ? 'checked' : ''}><span class="auto">${autoTxt(a)}</span><span>${esc(t)}</span>${why ? `<span class="why">${esc(why)}</span>` : ''}</li>`).join('');
   document.querySelectorAll('#cl input').forEach(c => c.onchange = () => { saved[c.dataset.i] = c.checked; ls.set(key, saved); score(); });
   const score = () => { const met = L.filter(x => x[1] === true).length, auto = L.filter(x => x[1] != null).length, ticked = Object.values(saved).filter(Boolean).length;
-    $('#cl-score').textContent = SIDE == 'buy' ? `Data checks met: ${met} of ${auto} · you ticked ${ticked} of ${L.length}` : `Sell signals on: ${met} of ${auto} · you ticked ${ticked} of ${L.length}`; };
+    $('#cl-score').textContent = SIDE != 'sell' ? `Data checks met: ${met} of ${auto} · you ticked ${ticked} of ${L.length}` : `Sell signals on: ${met} of ${auto} · you ticked ${ticked} of ${L.length}`; };
   score();
 }
-document.querySelectorAll('[data-side]').forEach(b => b.onclick = () => { SIDE = b.dataset.side; document.querySelectorAll('[data-side]').forEach(x => x.classList.toggle('on', x == b)); drawChecklist(); });
+document.querySelectorAll('[data-side]').forEach(b => b.onclick = () => { const flip = (SIDE == 'short') != (b.dataset.side == 'short'); SIDE = b.dataset.side; document.querySelectorAll('[data-side]').forEach(x => x.classList.toggle('on', x == b)); if (flip) sizer(true); drawChecklist(); });
 
 // ── 4. position size ─────────────────────────────────────────────────────────
 ['acct', 'riskp', 'maxpos', 'open'].forEach(id => { const v = ls.get('pt_' + id, null); if (v != null) $('#' + id).value = v; });
 function stopOptions(d) {
   const p = d.price, F = d.frames, D = F['1D'], H4 = F['4H'];
   const z = lvInfo(d);
+  if (SIDE == 'short') return [['2 daily ATRs above entry', p + 2 * D.atr], ['1.5 daily ATRs above entry', p + 1.5 * D.atr], ['Above the nearest resistance', z.r1 ? z.r1.price + 0.25 * D.atr : null],
+    ['Above the first major resistance', z.rM ? z.rM.price + 0.25 * D.atr : null], ['Daily Supertrend', D.st.dir == 'down' ? D.st.v : null], ['20-day high', D.high20]].filter(x => x[1] != null && x[1] > p);
   const o = [['Under the nearest support', z.s1 ? z.s1.price - 0.25 * D.atr : null], ['Under the first major support', z.sM ? z.sM.price - 0.25 * D.atr : null],
              ['2 daily ATRs below entry', p - 2 * D.atr], ['1.5 daily ATRs below entry', p - 1.5 * D.atr], ['Last 10 days\' low', D.low10],
              ['2 × 4H ATR below entry', p - 2 * H4.atr], ['4H Supertrend', H4.st.dir == 'up' ? H4.st.v : null], ['Daily Supertrend', D.st.dir == 'up' ? D.st.v : null], ['Weekly Supertrend', F['1W'].st.dir == 'up' ? F['1W'].st.v : null],
@@ -380,10 +433,13 @@ function sizer(reset) {
     $('#stop').value = so.length ? so[0][1].toFixed(2) : '';
   }
   const entry = +$('#entry').value, stop = +$('#stop').value;
-  const R = entry - stop;
+  const sh0 = SIDE == 'short', sg = sh0 ? -1 : 1, R = sg * (entry - stop);
   if (reset || !$('#tgt').value) {
     const zl = lvInfo(d), nr = zl.L.resistances.find(l => l.price > entry), nm = zl.L.resistances.find(l => l.major && l.price > entry);
-    const to = [['2R (twice the risk)', entry + 2 * R], ['3R', entry + 3 * R], ['Just under the next resistance', nr ? nr.price - 0.1 * D.atr : null],
+    const ns = zl.L.supports.find(l => l.price < entry), nsm = zl.L.supports.find(l => l.major && l.price < entry);
+    const to = sh0 ? [['2R (twice the risk)', entry - 2 * R], ['3R', entry - 3 * R], ['Just above the next support', ns ? ns.price + 0.1 * D.atr : null],
+                ['Just above the next major support', nsm ? nsm.price + 0.1 * D.atr : null], ['10-day low', D.low10]].filter(x => x[1] != null && x[1] > 0 && x[1] < entry)
+      : [['2R (twice the risk)', entry + 2 * R], ['3R', entry + 3 * R], ['Just under the next resistance', nr ? nr.price - 0.1 * D.atr : null],
                 ['Just under the next major resistance', nm ? nm.price - 0.1 * D.atr : null], ['20-day high', D.high20], ['Daily EMA 50', D.ma.ema50.v], ['Daily EMA 200', D.ma.ema200.v]].filter(x => x[1] > entry);
     $('#tgtsel').innerHTML = to.map(([l, v]) => `<option value="${v.toFixed(2)}">${l}: ${fx(v)}</option>`).join('') + '<option value="">Custom</option>';
     $('#tgt').value = to.length ? to[0][1].toFixed(2) : '';
@@ -391,37 +447,38 @@ function sizer(reset) {
   const tgt = +$('#tgt').value, acct = +$('#acct').value, rp = +$('#riskp').value, maxp = +$('#maxpos').value, open = +$('#open').value, n = +$('#tr').value;
   const riskD = acct * rp / 100;
   let K = '', W = '';
-  if (!(R > 0)) { $('#kpis').innerHTML = '<div class="warn bad">The stop must be below the entry for a long trade.</div>'; CTX.plan = {}; return; }
+  if (!(R > 0)) { $('#kpis').innerHTML = '<div class="warn bad">The stop must be ' + (sh0 ? 'above the entry for a short' : 'below the entry for a long') + ' trade.</div>'; $('#explain').innerHTML = $('#warns').innerHTML = ''; CTX.plan = {}; drawChecklist(); eqTable(); return; }
   let sh = Math.floor(riskD / R), capped = false;
   const maxSh = Math.floor(acct * maxp / 100 / entry);
   if (sh > maxSh) { sh = maxSh; capped = true; }
-  const pos = sh * entry, realRisk = sh * R, rr = tgt > entry ? (tgt - entry) / R : null, stopAtr = R / D.atr;
+  const pos = sh * entry, realRisk = sh * R, rr = tgt > 0 && sg * (tgt - entry) > 0 ? sg * (tgt - entry) / R : null, stopAtr = R / D.atr;
   const total = open + realRisk / acct * 100;
   const per = Math.floor(sh / n);
   K += `<div class="kpi"><div class="l">Shares</div><div class="v">${sh.toLocaleString()}</div></div>`;
   K += `<div class="kpi"><div class="l">Position value</div><div class="v">$${Math.round(pos).toLocaleString()}</div><div class="l">${fx(pos / acct * 100, 1)}% of account</div></div>`;
-  K += `<div class="kpi"><div class="l">Loss if stopped</div><div class="v bear">−$${Math.round(realRisk).toLocaleString()}</div><div class="l">${fx(realRisk / acct * 100, 2)}% · ${fx(R / entry * 100, 1)}% below entry</div></div>`;
-  K += `<div class="kpi"><div class="l">Gain at target</div><div class="v bull">${rr != null ? '+$' + Math.round(sh * (tgt - entry)).toLocaleString() : '—'}</div><div class="l">reward:risk ${rr != null ? fx(rr, 1) : '—'}</div></div>`;
+  K += `<div class="kpi"><div class="l">Loss if stopped</div><div class="v bear">−$${Math.round(realRisk).toLocaleString()}</div><div class="l">${fx(realRisk / acct * 100, 2)}% · ${fx(R / entry * 100, 1)}% ${sh0 ? 'above' : 'below'} entry</div></div>`;
+  K += `<div class="kpi"><div class="l">Gain at target</div><div class="v bull">${rr != null ? '+$' + Math.round(sh * Math.abs(tgt - entry)).toLocaleString() : '—'}</div><div class="l">reward:risk ${rr != null ? fx(rr, 1) : '—'}</div></div>`;
   K += `<div class="kpi"><div class="l">Tranches</div><div class="v">${n} × ${per.toLocaleString()}</div><div class="l">add only while the stop still holds</div></div>`;
   $('#kpis').innerHTML = K;
   const $f = v => '$' + Math.round(v).toLocaleString();
   $('#explain').innerHTML = [
-    `<b>Your risk budget:</b> ${rp}% of ${$f(acct)} = <b>${$f(riskD)}</b>. This is the most you lose if the stop is hit.`,
-    `<b>Risk per share:</b> entry ${fx(entry)} − stop ${fx(stop)} = <b>$${fx(R)}</b> lost on each share if stopped (${fx(R / entry * 100, 1)}%).`,
+    `<b>Your risk budget:</b> ${rp}% of ${$f(acct)} = <b>${$f(riskD)}</b>. This is what you lose if the stop is hit${sh0 ? '; a gap up can cost more' : ''}.`,
+    `<b>Risk per share:</b> ${sh0 ? `stop ${fx(stop)} − entry ${fx(entry)}` : `entry ${fx(entry)} − stop ${fx(stop)}`} = <b>$${fx(R)}</b> lost on each share if stopped (${fx(R / entry * 100, 1)}%).`,
     `<b>Shares:</b> ${$f(riskD)} ÷ $${fx(R)} = <b>${Math.floor(riskD / R).toLocaleString()} shares</b>` + (capped ? `, capped at <b>${sh.toLocaleString()}</b> by the ${maxp}% max-position limit.` : '.'),
-    `<b>Position:</b> ${sh.toLocaleString()} × ${fx(entry)} = <b>${$f(pos)}</b> (${fx(pos / acct * 100, 1)}% of the account). The rest stays in cash or other holdings.`,
-    rr != null ? `<b>If it works:</b> at the target ${fx(tgt)} you make ${$f(sh * (tgt - entry))}, ${fx(rr, 1)}× what you risked. With 2× or better you can be wrong more than half the time and still come out ahead.` : '',
+    `<b>Position:</b> ${sh.toLocaleString()} × ${fx(entry)} = <b>${$f(pos)}</b> (${fx(pos / acct * 100, 1)}% of the account). ${sh0 ? 'Borrow fees and dividends you owe are not included.' : 'The rest stays in cash or other holdings.'}`,
+    rr != null ? `<b>If it works:</b> at the target ${fx(tgt)} you make ${$f(sh * Math.abs(tgt - entry))}, ${fx(rr, 1)}× what you risked. With 2× or better you can be wrong more than half the time and still come out ahead.` : '',
+    n > 1 && sh0 ? `<b>Tranches:</b> short ${per.toLocaleString()} shares now and add only while the trade is working (price below ${fx(entry)}), never to a losing short. Shares added lower risk more each, so enter the new price here and use what the calculator says.` :
     n > 1 ? `<b>Tranches:</b> buy ${per.toLocaleString()} shares now and add the rest in ${n - 1} more step${n > 2 ? 's' : ''} only while the stop still holds. This keeps the loss within the budget only if you add at or below ${fx(entry)}. If you add higher, each new share risks more, so enter the new price here and buy what the calculator says.` : ''
   ].filter(Boolean).map(x => `<li>${x}</li>`).join('');
   if (capped) W += `<div class="warn">Capped by the ${maxp}% max position: the risk budget alone would allow ${Math.floor(riskD / R).toLocaleString()} shares. You lose less than your risk budget if stopped.</div>`;
   if (stopAtr < 1) W += `<div class="warn bad">The stop is only ${fx(stopAtr, 1)} daily ATRs away; normal daily noise (one ATR = ${fx(D.atr)}) can hit it. Widen the stop and buy fewer shares.</div>`;
   if (stopAtr > 4) W += `<div class="warn">The stop is ${fx(stopAtr, 1)} daily ATRs away, a wide stop. That is fine for a long-term position, but the share count is small.</div>`;
-  if (rr != null && rr < 2) W += `<div class="warn">Reward:risk is ${fx(rr, 1)}, below 2. At a 50% hit rate, under 1 loses money after costs.</div>`;
-  if (total > 3) W += `<div class="warn bad">Open risk on SPY / QQQ / SOXX would be ${fx(total, 2)}% of the account. These three move together (correlation around 0.85–0.95), so a market drop hits all of them at once. Treat them as one trade.</div>`;
+  if (rr != null && rr < 1.995) W += `<div class="warn">Reward:risk is ${fx(rr, 1)}, below 2. At a 50% hit rate, under 1 loses money after costs.</div>`;
+  if (total > 3) W += `<div class="warn bad">Open risk on SPY / QQQ / SOXX would be ${fx(total, 2)}% of the account. These three move together (correlation around 0.85–0.95), so a market move against you hits all of them at once. Treat them as one trade.</div>`;
   if (D.atr_avg63 && D.atr / D.atr_avg63 >= 1.3) W += `<div class="warn">Volatility is high: the daily ATR is ${fx(D.atr / D.atr_avg63, 1)}× its 3-month average. Swings are bigger than usual, so consider cutting the risk % (for example to ${fx(rp / 2, 2)}%).</div>`;
   if (rp > 2) W += `<div class="warn">${rp}% risk per trade is aggressive: ten losers in a row (it happens) would cost about ${fx(100 - 100 * Math.pow(1 - rp / 100, 10), 0)}% of the account.</div>`;
   $('#warns').innerHTML = W;
-  CTX.plan = {entry, stop, tgt, rr, stopOk: stopAtr >= 1, stopAtr, total, sh, pos, realRisk};
+  CTX.plan = {entry, stop, tgt, rr, stopOk: stopAtr >= 1, stopAtr, total, sh, pos, realRisk, riskPct: realRisk / acct * 100};
   ['acct', 'riskp', 'maxpos', 'open'].forEach(id => ls.set('pt_' + id, +$('#' + id).value));
   drawChecklist(); eqTable();
 }
@@ -436,7 +493,7 @@ function eqTable() {
   for (const t of CORE) { const d = DATA[t];
     if (!d) { h += `<tr><td>${t}</td><td colspan="6" class="mu">loading…</td></tr>`; continue; }
     const a = d.frames['1D'].atr, R = 2 * a, sh = Math.floor(riskD / R);
-    h += `<tr><td><b>${t}</b></td><td>${fx(d.price)}</td><td>${fx(a)} (${fx(d.frames['1D'].atr_pct, 1)}%)</td><td>${fx(d.price - R)}</td><td>${sh.toLocaleString()}</td><td>$${Math.round(sh * d.price).toLocaleString()}</td><td>${fx(sh * d.price / acct * 100, 1)}%</td></tr>`; }
+    h += `<tr><td><b>${t}</b></td><td>${fx(d.price)}</td><td>${fx(a)} (${fx(d.frames['1D'].atr_pct, 1)}%)</td><td>${fx(SIDE == 'short' ? d.price + R : d.price - R)}</td><td>${sh.toLocaleString()}</td><td>$${Math.round(sh * d.price).toLocaleString()}</td><td>${fx(sh * d.price / acct * 100, 1)}%</td></tr>`; }
   $('#eq').innerHTML = h;
 }
 

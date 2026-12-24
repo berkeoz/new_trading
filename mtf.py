@@ -545,6 +545,25 @@ def key_levels(d1, price, atr, fib=None):
     return {"supports": sup, "resistances": res}
 
 
+def short_state(d1, now=None):
+    """Inputs for the "Before shorting" rules, from finished daily and weekly bars only (no intraday flips)."""
+    now = now or pd.Timestamp.now(tz=ET).tz_localize(None)
+    d = d1.iloc[:-1] if _forming(d1, "D", now) else d1
+    w = _period_bars(d, "W-FRI")
+    if _forming(w, "W", now):
+        w = w.iloc[:-1]
+    c = d["Close"]
+    line, st = supertrend(d)
+    wline, wst = supertrend(w)
+    v = st.values
+    up_ago = next((len(v) - 1 - i for i in range(len(v) - 1, 0, -1) if v[i] == 1 and v[i - 1] == -1), None)
+    name = lambda x: "up" if x == 1 else "down"
+    return {"asof": f"{d.index[-1]:%Y-%m-%d}", "week_of": f"{w.index[-1]:%Y-%m-%d}", "close": _num(c.iloc[-1], 2),
+            "sma200": _num(c.rolling(200).mean().iloc[-1], 2), "ema21": _num(_ema(c, 21).iloc[-1], 2),
+            "rsi": _num(_rsi(c).iloc[-1], 1), "d_st": name(v[-1]), "d_line": _num(line.iloc[-1], 2), "up_ago": up_ago,
+            "w_st": name(wst.iloc[-1]), "w_line": _num(wline.iloc[-1], 2)}
+
+
 def pretrade(sym):
     """2H / 4H / 1D / 1W: RSI, MACD, Stoch RSI, SMI, WaveTrend, KAMA and the 20/50/100/200 EMAs."""
     try:
@@ -561,7 +580,8 @@ def pretrade(sym):
     except Exception as e:
         fib = {"error": str(e), "levels": [], "swings": [], "confluence": []}
     return {"symbol": sym, "price": price, "asof": f"{h1.index[-1]:%Y-%m-%d %H:%M}",
-            "timeframes": [f[0] for f in frames], "frames": out, "levels": key_levels(d1, price, out["1D"]["atr"], fib), "fib": fib}
+            "timeframes": [f[0] for f in frames], "frames": out, "levels": key_levels(d1, price, out["1D"]["atr"], fib), "fib": fib,
+            "short": short_state(d1)}
 
 
 def text(l):
