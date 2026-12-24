@@ -1,15 +1,15 @@
 {
- "asof": "2026-12-22",
- "updated": "2026-12-23 16:15",
+ "asof": "2026-12-23",
+ "updated": "2026-12-24 09:17",
  "state": "Bull",
- "signs_on": 2,
+ "signs_on": 1,
  "signs_total": 10,
  "signs": [
   {
    "key": "below200",
    "label": "SPY below its 200-day average",
-   "on": true,
-   "detail": "SPY 728.68 vs 200-day 732.17"
+   "on": false,
+   "detail": "SPY 734.44 vs 200-day 732.49"
   },
   {
    "key": "ma200_falling",
@@ -33,13 +33,13 @@
    "key": "mom12",
    "label": "12-month return negative",
    "on": false,
-   "detail": "12-month return +8.3%"
+   "detail": "12-month return +8.4%"
   },
   {
    "key": "dd10",
    "label": "10%+ below the 52-week high",
    "on": false,
-   "detail": "-6.2% from the 52-week high"
+   "detail": "-5.4% from the 52-week high"
   },
   {
    "key": "breadth",
@@ -66,12 +66,8 @@
    "detail": ""
   }
  ],
- "drawdown_pct": -6.2,
+ "drawdown_pct": -5.4,
  "history": [
-  [
-   "2024-11-25",
-   1
-  ],
   [
    "2024-11-26",
    1
@@ -2147,14 +2143,14 @@
   [
    "2026-12-22",
    2
+  ],
+  [
+   "2026-12-23",
+   1
   ]
  ],
  "state_history": [
   [
-   "2024-11-25",
-   "Bull"
-  ],
-  [
    "2024-11-26",
    "Bull"
   ],
@@ -4228,6 +4224,10 @@
   ],
   [
    "2026-12-22",
+   "Bull"
+  ],
+  [
+   "2026-12-23",
    "Bull"
   ]
  ],
