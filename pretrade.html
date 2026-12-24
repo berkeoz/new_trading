@@ -300,11 +300,11 @@ function shortInfo(d) {
     ['Rule 1: the daily close is below the 200-day average', below, s.sma200 == null ? 'Fewer than 200 days of data' : `Close ${fx(s.close)} · 200-day ${fx(s.sma200)}`],
     ['Rule 2: daily and weekly Supertrend are both down', dDn && wDn, `Daily ${s.d_st} at ${fx(s.d_line)} · weekly ${s.w_st} at ${fx(s.w_line)}`],
     ['Rule 3: the daily Supertrend has not turned up in the last 5 days', s.up_ago == null || s.up_ago > 5, s.up_ago == null ? 'No turn up on record' : `Last turned up ${s.up_ago} trading days ago`],
-    ['Rule 4: daily RSI is above 30 (ideally 50 or higher: sell a bounce, not a hole)', s.rsi > 30, `RSI ${fx(s.rsi, 1)}${s.rsi <= 30 ? ': oversold, the worst time to short' : s.rsi < 50 ? ': allowed, not ideal' : s.rsi <= 75 ? ': in the ideal 50–75 zone' : ': above the 50–75 zone that was tested'}`]];
+    ['Rule 4: daily RSI is 35 or higher (ideally 50 or higher: sell a bounce, not a hole)', s.rsi >= 35, `RSI ${fx(s.rsi, 1)}${s.rsi < 35 ? ': under 35, no shorts' : s.rsi < 50 ? ': allowed, not ideal' : s.rsi <= 75 ? ': in the ideal 50–75 zone' : ': above the 50–75 zone that was tested'}`]];
   let light;
   if (below === false && !wDn) light = ['bear', 'RED', 'Short side is off', 'Close above the 200-day and weekly Supertrend up'];
   else if (!dDn) light = ['bear', 'RED', 'The air has likely changed', 'Daily Supertrend is up: close shorts, open no new ones'];
-  else if (s.rsi <= 30) light = ['bear', 'RED', 'Too late to short', 'Oversold: sharp bounces are most likely here'];
+  else if (s.rsi < 35) light = ['bear', 'RED', 'Too late to short', 'RSI is under 35: a sharp bounce can come at any time'];
   else if (!below || !wDn) light = ['mix', 'AMBER', 'No confirmed downtrend', below == null ? 'Not enough history for the 200-day average' : below ? 'Weekly Supertrend is still up' : 'Close is still above the 200-day average'];
   else if (rules[2][1] !== true) light = ['mix', 'AMBER', 'Trend is flipping back and forth', 'Daily Supertrend turned up within the last 5 days'];
   else if (s.rsi < 50) light = ['mix', 'AMBER', 'Downtrend, but no bounce to sell', 'RSI is under 50: wait for a bounce'];
