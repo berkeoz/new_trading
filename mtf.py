@@ -553,14 +553,26 @@ def short_state(d1, now=None):
     if _forming(w, "W", now):
         w = w.iloc[:-1]
     c = d["Close"]
+    rsi = _rsi(c)
+    hh, ll = d["High"].rolling(10).max(), d["Low"].rolling(10).min()
+    smi = 200 * _ema(_ema(c - (hh + ll) / 2, 3), 3) / _ema(_ema(hh - ll, 3), 3)
     line, st = supertrend(d)
     wline, wst = supertrend(w)
     v = st.values
     up_ago = next((len(v) - 1 - i for i in range(len(v) - 1, 0, -1) if v[i] == 1 and v[i - 1] == -1), None)
     name = lambda x: "up" if x == 1 else "down"
+
+    def cross10(close):
+        """Bars since the close moved above its 10-day average (0 = that day), None while it is below."""
+        above = (close > close.rolling(10).mean()).values
+        if not above[-1]:
+            return None
+        return next((len(above) - 1 - i for i in range(len(above) - 1, 0, -1) if above[i] and not above[i - 1]), len(above))
     return {"asof": f"{d.index[-1]:%Y-%m-%d}", "week_of": f"{w.index[-1]:%Y-%m-%d}", "close": _num(c.iloc[-1], 2),
             "sma200": _num(c.rolling(200).mean().iloc[-1], 2), "ema21": _num(_ema(c, 21).iloc[-1], 2),
-            "rsi": _num(_rsi(c).iloc[-1], 1), "d_st": name(v[-1]), "d_line": _num(line.iloc[-1], 2), "up_ago": up_ago,
+            "rsi": _num(rsi.iloc[-1], 1), "rsi_prev": _num(rsi.iloc[-2], 1), "rsi_down": bool(rsi.iloc[-1] < rsi.iloc[-2]),
+            "smi": _num(smi.iloc[-1], 1), "smi_prev": _num(smi.iloc[-2], 1), "smi_down": bool(smi.iloc[-1] < smi.iloc[-2]), "d_st": name(v[-1]), "d_line": _num(line.iloc[-1], 2), "up_ago": up_ago,
+            "sma10": _num(c.rolling(10).mean().iloc[-1], 2), "x10_ago": cross10(c), "x10_now": cross10(d1["Close"]) == 0,
             "w_st": name(wst.iloc[-1]), "w_line": _num(wline.iloc[-1], 2)}
 
 

@@ -90,6 +90,7 @@ input[type=number]{width:110px}
 <section><h2>3 · Checklist</h2>
   <div class="tabs"><button data-side="buy" class="on">Before buying</button><button data-side="sell">Before selling / trimming</button><button data-side="short">Before shorting</button>
     <span class="sub" style="margin-left:6px" id="cl-score"></span></div>
+  <div id="buy-box"></div>
   <div id="short-box" class="hidden"></div>
   <ul class="cl" id="cl"></ul>
   <div class="sub" style="margin-top:6px">Left column = your tick (saved in this browser per ticker for today); middle = the page's own check from the data (✔ met, ✖ not met, · you judge).</div>
@@ -296,25 +297,34 @@ const TESTED = ['SPY', 'QQQ', 'SOXX', 'IWM', 'XLE', 'XLF'];
 function shortInfo(d) {
   const s = d.short; if (!s) return null;
   const below = s.sma200 == null ? null : s.close < s.sma200, dDn = s.d_st == 'down', wDn = s.w_st == 'down';
+  const hot = s.rsi > 70, turned = s.rsi_down && s.smi_down;   // over 70: both must turn lower, and half size
   const rules = [
     ['Rule 1: the daily close is below the 200-day average', below, s.sma200 == null ? 'Fewer than 200 days of data' : `Close ${fx(s.close)} · 200-day ${fx(s.sma200)}`],
     ['Rule 2: daily and weekly Supertrend are both down', dDn && wDn, `Daily ${s.d_st} at ${fx(s.d_line)} · weekly ${s.w_st} at ${fx(s.w_line)}`],
     ['Rule 3: the daily Supertrend has not turned up in the last 5 days', s.up_ago == null || s.up_ago > 5, s.up_ago == null ? 'No turn up on record' : `Last turned up ${s.up_ago} trading days ago`],
-    ['Rule 4: daily RSI is 35 or higher (ideally 50 or higher: sell a bounce, not a hole)', s.rsi >= 35, `RSI ${fx(s.rsi, 1)}${s.rsi < 35 ? ': under 35, no shorts' : s.rsi < 50 ? ': allowed, not ideal' : s.rsi <= 75 ? ': in the ideal 50–75 zone' : ': above the 50–75 zone that was tested'}`]];
+    ['Rule 4: daily RSI is 35 or higher (ideally 50 or higher: sell a bounce, not a hole)', s.rsi >= 35, `RSI ${fx(s.rsi, 1)}${s.rsi < 35 ? ': under 35, no shorts' : s.rsi < 50 ? ': allowed, not ideal' : hot ? ': over 70, so rule 6 applies' : ': in the ideal 50–70 zone'}`],
+    ['Rule 5: price has not just crossed above its 10-day average (today or on the last 2 closes)', !(s.x10_now || (s.x10_ago != null && s.x10_ago <= 1)),
+      `10-day average ${fx(s.sma10)}: ` + (s.x10_now ? 'crossing above it today' : s.x10_ago == null ? 'the last close is below it' : s.x10_ago == 0 ? 'crossed above it on the last close' : `crossed above it ${s.x10_ago} trading day${s.x10_ago == 1 ? '' : 's'} before the last close`)],
+    ['Rule 6: if daily RSI is over 70, both SMI and RSI have turned lower (and the size is cut in half)', !hot || turned,
+      hot ? `RSI ${fx(s.rsi_prev, 1)} → ${fx(s.rsi, 1)} ${s.rsi_down ? 'lower' : 'not lower'} · SMI ${fx(s.smi_prev, 1)} → ${fx(s.smi, 1)} ${s.smi_down ? 'lower' : 'not lower'}` : `RSI ${fx(s.rsi, 1)} is not over 70: normal size`]];
   let light;
   if (below === false && !wDn) light = ['bear', 'RED', 'Short side is off', 'Close above the 200-day and weekly Supertrend up'];
   else if (!dDn) light = ['bear', 'RED', 'The air has likely changed', 'Daily Supertrend is up: close shorts, open no new ones'];
   else if (s.rsi < 35) light = ['bear', 'RED', 'Too late to short', 'RSI is under 35: a sharp bounce can come at any time'];
+  else if (!rules[4][1]) light = ['bear', 'RED', 'Just crossed its 10-day average', 'Momentum has just turned up: wait at least 2 closes'];
+  else if (hot && !turned) light = ['bear', 'RED', 'Overbought and still rising', 'Wait until both SMI and RSI turn lower'];
   else if (!below || !wDn) light = ['mix', 'AMBER', 'No confirmed downtrend', below == null ? 'Not enough history for the 200-day average' : below ? 'Weekly Supertrend is still up' : 'Close is still above the 200-day average'];
   else if (rules[2][1] !== true) light = ['mix', 'AMBER', 'Trend is flipping back and forth', 'Daily Supertrend turned up within the last 5 days'];
   else if (s.rsi < 50) light = ['mix', 'AMBER', 'Downtrend, but no bounce to sell', 'RSI is under 50: wait for a bounce'];
-  else if (s.rsi > 75) light = ['mix', 'AMBER', 'Bounce is unusually strong', 'RSI is above the 50–75 zone that was tested'];
-  else light = ['bull', 'GREEN', 'Downtrend with a bounce', 'RSI 50–75: the zone the rules were tested on'];
+  else if (hot) light = ['mix', 'AMBER', 'Allowed at half size only', 'RSI is over 70, and both SMI and RSI have turned lower'];
+  else light = ['bull', 'GREEN', 'Downtrend with a bounce', 'RSI 50–70: the zone the rules were tested on'];
   // how far the daily close is from turning the daily Supertrend up
   const gap = dDn ? s.d_line - s.close : null, near = gap != null && gap <= d.frames['1D'].atr;
-  return {s, rules, light, gap, near, ok: rules.every(r => r[1] === true)};
+  return {s, rules, light, gap, near, half: hot, ok: rules.every(r => r[1] === true)};
 }
 function drawShort() {
+  const cur = DATA[CUR], rsi = cur && cur.frames['1D'].osc.rsi.v;
+  $('#buy-box').innerHTML = SIDE == 'buy' && rsi > 70 ? `<div class="warn bad"><b>No new longs in ${esc(CUR)}:</b> daily RSI is ${fx(rsi, 1)}, over your limit of 70.</div>` : '';
   const box = $('#short-box'); box.classList.toggle('hidden', SIDE != 'short'); if (SIDE != 'short') return;
   TICKERS.forEach(t => { if (!DATA[t] && !CTX['err_' + t] && !CTX['req_' + t]) { CTX['req_' + t] = 1; load(t).catch(e => { CTX['err_' + t] = e.message; }).then(() => { CTX['req_' + t] = 0; drawShort(); }); } });
   const rows = TICKERS.map(t => { const d = DATA[t], q = d && shortInfo(d);
@@ -322,11 +332,11 @@ function drawShort() {
     const no = q.rules.map((r, i) => r[1] === true ? 0 : i + 1).filter(Boolean);
     return `<tr><td><b>${esc(t)}</b></td><td class="${q.light[0]}" style="white-space:nowrap"><b>● ${q.light[1]}</b></td><td><b>${q.light[2]}</b><div class="mu">${q.light[3]}</div></td>` +
       `<td>${q.gap == null ? '<span class="mu">already up</span>' : `close above <b>${fx(q.s.d_line)}</b><div class="${q.near ? 'mix' : 'mu'}">${fx(q.gap / q.s.close * 100, 1)}% away${q.near ? ': within one normal day' : ''}</div>`}</td>` +
-      `<td>${q.ok ? 'Rules 1–4 met' : 'Blocked by rule ' + no.join(', ')}</td><td class="mu">${esc(q.s.asof)}</td></tr>`; }).join('');
-  box.innerHTML = `<h3>Air change light</h3><div class="wrap"><table><tr><th>Ticker</th><th>Light</th><th>Meaning for shorts</th><th>Air changes on a daily</th><th>Rules 1–4</th><th>Daily close of</th></tr>${rows}</table></div>` +
-    '<div class="sub">Green = rules 1–4 met in the tested zone, amber = wait, red = no shorts. Green is a permission, not a signal: the rest of the checklist still applies. Uses finished daily and weekly bars only, so it does not flip during the day and can differ from the live tables above.</div>' +
-    (TESTED.includes(CUR) ? '' : `<div class="warn bad">${esc(CUR)} was not in the ETF group these rules were tested on. On 8 large stocks the same setup <b>rose</b> 1.8% on average over the next 10 days.</div>`) +
-    '<div class="warn">What the test showed: on 6 index and sector ETFs since 2001, price moved −0.85% on average in the 10 days after a green light, but it was lower only 48% of the time. Nearly all of that came before 2013; since then it <b>rose</b> 0.2% (lower 41% of the time). The rules keep you out of bad shorts; they are not a proven edge.</div>';
+      `<td>${q.ok ? 'Rules 1–6 met' : 'Blocked by rule ' + no.join(', ')}</td><td class="mu">${esc(q.s.asof)}</td></tr>`; }).join('');
+  box.innerHTML = `<h3>Air change light</h3><div class="wrap"><table><tr><th>Ticker</th><th>Light</th><th>Meaning for shorts</th><th>Air changes on a daily</th><th>Rules 1–6</th><th>Daily close of</th></tr>${rows}</table></div>` +
+    '<div class="sub">Green = rules 1–6 met in the tested zone, amber = wait (or half size, if it says so), red = no shorts. Green is a permission, not a signal: the rest of the checklist still applies. Uses finished daily and weekly bars only, so it does not flip during the day and can differ from the live tables above. One exception: a move above the 10-day average today blocks the short right away.</div>' +
+    (TESTED.includes(CUR) ? '' : `<div class="warn bad">${esc(CUR)} was not in the ETF group these rules were tested on. On 8 large stocks the same setup <b>rose</b> 1.7% on average over the next 10 days.</div>`) +
+    '<div class="warn">What the test showed: on 6 index and sector ETFs since 2001, price moved −1.1% on average in the 10 days after a green light, and was lower 50% of the time. Most of that came before 2013; since then it is −0.3% (lower 45% of the time). The rules were tuned on this same history, so expect less. They keep you out of bad shorts; they are not a proven edge.</div>';
 }
 function checks() {
   const d = DATA[CUR]; if (!d) return [];
@@ -347,11 +357,11 @@ function checks() {
   const pctl = CTX.sent && CTX.sent.composite ? CTX.sent.composite.percentile_10y : null;
   const wOB = oscState('rsi', W.osc.rsi).v >= 70 || W.osc.wt.wt2 >= 53, dOB = D.osc.rsi.v >= 70 || D.osc.wt.wt2 >= 53;
   if (SIDE == 'short') { const q = shortInfo(d); return [
-    ...(q ? q.rules : [['Rules 1–4 could not be calculated: reload the page', null, '']]),
-    ['Rule 5: the stop is above the entry, at least 1 daily ATR away, and the trade risks 1% of the account or less', pz.rr != null || pz.stop ? pz.stopOk && pz.riskPct <= 1.001 : null,
+    ...(q ? q.rules : [['Rules 1–6 could not be calculated: reload the page', null, '']]),
+    ['Rule 7: the stop is above the entry, at least 1 daily ATR away, and the trade risks ' + (q && q.half ? '0.5% of the account or less (RSI over 70)' : '1% of the account or less'), pz.rr != null || pz.stop ? pz.stopOk && pz.riskPct <= (q && q.half ? 0.501 : 1.001) : null,
       pz.stop ? `Stop ${fx(pz.stop)}, ${fx(pz.stopAtr, 1)} daily ATRs away · risk ${fx(pz.riskPct, 2)}%` : 'Fill in section 4'],
     ['Reward is at least 2× the risk', pz.rr != null ? pz.rr >= 1.995 : null, pz.rr != null ? `R:R ${fx(pz.rr, 1)}` : 'Fill in section 4'],
-    ['The air change light is green', q ? q.light[1] == 'GREEN' : null, q ? `${q.light[2]}: ${q.light[3]}` : ''],
+    ['The air change light is green (or amber with "half size only")', q ? q.light[1] == 'GREEN' || (q.half && q.ok) : null, q ? `${q.light[2]}: ${q.light[3]}` : ''],
     ['No CPI, FOMC, jobs report or big earnings in the next 2 days, or I sized down for it', null, 'Check the market brief\'s calendar'],
     ['Gap risk accepted: a short can open far above my stop, and its loss has no upper limit', null, ''],
     ['I am not adding to a losing short or moving a stop further away', null, ''],
@@ -359,6 +369,7 @@ function checks() {
     ['I wrote down why I am shorting and what would make me exit', null, 'The "Copy trade plan" button gives you the text'],
   ]; }
   if (SIDE == 'buy') return [
+    ['My rule: daily RSI is not over 70 (over 70 = no new longs)', D.osc.rsi.v <= 70, `Daily RSI ${fx(D.osc.rsi.v, 1)}`],
     ['Market backdrop is not a bear market', bear == null ? null : !bear, CTX.bear ? `Bear watch: ${CTX.bear.state}, ${CTX.bear.signs_on} of ${CTX.bear.signs_total} signs` : ''],
     ['Weekly trend is up (price above weekly EMA 20, KAMA rising)', p > W.ma.ema20.v && W.ma.kama.v > W.ma.kama.prev, `Weekly EMA 20 ${fx(W.ma.ema20.v)}, KAMA ${W.ma.kama.v > W.ma.kama.prev ? 'rising' : 'falling'}`],
     ['Daily trend is up (price above daily EMA 50 and 200)', p > D.ma.ema50.v && p > D.ma.ema200.v, `EMA 50 ${fx(D.ma.ema50.v)} · EMA 200 ${fx(D.ma.ema200.v)}`],
@@ -372,7 +383,7 @@ function checks() {
       rAbove ? `Next major resistance ${fx(rAbove.price)}${room != null ? ` = ${fx(room, 1)}× the risk` : ''}` : 'No major resistance nearby'],
     ['Volatility is not spiking: daily ATR under 1.3× its 3-month average (if it is, halve the risk %)', volx == null ? null : volx < 1.3,
       volx != null ? `Daily ATR ${fx(D.atr)} = ${fx(volx, 2)}× its 3-month average of ${fx(D.atr_avg63)}` : ''],
-    ['Not chasing: daily RSI under 70 and price no more than 1.5 daily ATRs above the daily EMA 20', D.osc.rsi.v < 70 && ext < 1.5, `Daily RSI ${fx(D.osc.rsi.v, 1)} · ${ext >= 0 ? fx(ext, 1) + ' ATRs above' : fx(-ext, 1) + ' ATRs below'} the EMA 20`],
+    ['Not chasing: price is no more than 1.5 daily ATRs above the daily EMA 20', ext < 1.5, `${ext >= 0 ? fx(ext, 1) + ' ATRs above' : fx(-ext, 1) + ' ATRs below'} the EMA 20`],
     ['Sentiment is not euphoric (composite below its 90th percentile, mood not "everyone long")', pctl == null && !mood ? null : (pctl == null || pctl < 90) && !/Euphoric/.test(mood), pctl != null ? `Composite at the ${pctl}th percentile` : ''],
     ['I read today\'s Twitter and Discord digests and nothing contradicts the trade', null, 'Section 1 above'],
     ['No CPI, FOMC, jobs report or big earnings (NVDA etc. for SOXX) in the next 2 days, or I sized down for it', null, 'Check the market brief\'s calendar'],
@@ -400,7 +411,7 @@ function checks() {
 }
 function drawChecklist() {
   drawShort();
-  const L = checks(), key = `pt_cl_${CUR}_${SIDE}_${TODAY}`, saved = ls.get(key, {});
+  const L = checks(), key = `pt_cl2_${CUR}_${SIDE}_${TODAY}`, saved = ls.get(key, {});
   const autoTxt = a => a === true ? '<span class="bull">✔</span>' : a === false ? '<span class="bear">✖</span>' : '<span class="mu">·</span>';
   $('#cl').innerHTML = L.map(([t, a, why], i) => `<li><input type="checkbox" data-i="${i}" ${saved[i] ? 'checked' : ''}><span class="auto">${autoTxt(a)}</span><span>${esc(t)}</span>${why ? `<span class="why">${esc(why)}</span>` : ''}</li>`).join('');
   document.querySelectorAll('#cl input').forEach(c => c.onchange = () => { saved[c.dataset.i] = c.checked; ls.set(key, saved); score(); });
@@ -451,6 +462,8 @@ function sizer(reset) {
   let sh = Math.floor(riskD / R), capped = false;
   const maxSh = Math.floor(acct * maxp / 100 / entry);
   if (sh > maxSh) { sh = maxSh; capped = true; }
+  const half = sh0 && !!(shortInfo(d) || {}).half, full = sh;
+  if (half) sh = Math.floor(sh / 2);
   const pos = sh * entry, realRisk = sh * R, rr = tgt > 0 && sg * (tgt - entry) > 0 ? sg * (tgt - entry) / R : null, stopAtr = R / D.atr;
   const total = open + realRisk / acct * 100;
   const per = Math.floor(sh / n);
@@ -464,12 +477,13 @@ function sizer(reset) {
   $('#explain').innerHTML = [
     `<b>Your risk budget:</b> ${rp}% of ${$f(acct)} = <b>${$f(riskD)}</b>. This is what you lose if the stop is hit${sh0 ? '; a gap up can cost more' : ''}.`,
     `<b>Risk per share:</b> ${sh0 ? `stop ${fx(stop)} − entry ${fx(entry)}` : `entry ${fx(entry)} − stop ${fx(stop)}`} = <b>$${fx(R)}</b> lost on each share if stopped (${fx(R / entry * 100, 1)}%).`,
-    `<b>Shares:</b> ${$f(riskD)} ÷ $${fx(R)} = <b>${Math.floor(riskD / R).toLocaleString()} shares</b>` + (capped ? `, capped at <b>${sh.toLocaleString()}</b> by the ${maxp}% max-position limit.` : '.'),
+    `<b>Shares:</b> ${$f(riskD)} ÷ $${fx(R)} = <b>${Math.floor(riskD / R).toLocaleString()} shares</b>` + (capped ? `, capped at <b>${full.toLocaleString()}</b> by the ${maxp}% max-position limit.` : '.') + (half ? ` <b>Cut in half to ${sh.toLocaleString()}</b> because daily RSI is over 70.` : ''),
     `<b>Position:</b> ${sh.toLocaleString()} × ${fx(entry)} = <b>${$f(pos)}</b> (${fx(pos / acct * 100, 1)}% of the account). ${sh0 ? 'Borrow fees and dividends you owe are not included.' : 'The rest stays in cash or other holdings.'}`,
     rr != null ? `<b>If it works:</b> at the target ${fx(tgt)} you make ${$f(sh * Math.abs(tgt - entry))}, ${fx(rr, 1)}× what you risked. With 2× or better you can be wrong more than half the time and still come out ahead.` : '',
     n > 1 && sh0 ? `<b>Tranches:</b> short ${per.toLocaleString()} shares now and add only while the trade is working (price below ${fx(entry)}), never to a losing short. Shares added lower risk more each, so enter the new price here and use what the calculator says.` :
     n > 1 ? `<b>Tranches:</b> buy ${per.toLocaleString()} shares now and add the rest in ${n - 1} more step${n > 2 ? 's' : ''} only while the stop still holds. This keeps the loss within the budget only if you add at or below ${fx(entry)}. If you add higher, each new share risks more, so enter the new price here and buy what the calculator says.` : ''
   ].filter(Boolean).map(x => `<li>${x}</li>`).join('');
+  if (half) W += `<div class="warn bad">Daily RSI is over 70: the short is cut to half size, ${sh.toLocaleString()} shares instead of ${full.toLocaleString()}.</div>`;
   if (capped) W += `<div class="warn">Capped by the ${maxp}% max position: the risk budget alone would allow ${Math.floor(riskD / R).toLocaleString()} shares. You lose less than your risk budget if stopped.</div>`;
   if (stopAtr < 1) W += `<div class="warn bad">The stop is only ${fx(stopAtr, 1)} daily ATRs away; normal daily noise (one ATR = ${fx(D.atr)}) can hit it. Widen the stop and buy fewer shares.</div>`;
   if (stopAtr > 4) W += `<div class="warn">The stop is ${fx(stopAtr, 1)} daily ATRs away, a wide stop. That is fine for a long-term position, but the share count is small.</div>`;
@@ -492,7 +506,7 @@ function eqTable() {
   let h = '<tr><th>Ticker</th><th>Price</th><th>Daily ATR</th><th>Stop (2 ATR)</th><th>Shares</th><th>Position</th><th>% of account</th></tr>';
   for (const t of CORE) { const d = DATA[t];
     if (!d) { h += `<tr><td>${t}</td><td colspan="6" class="mu">loading…</td></tr>`; continue; }
-    const a = d.frames['1D'].atr, R = 2 * a, sh = Math.floor(riskD / R);
+    const a = d.frames['1D'].atr, R = 2 * a, sh = Math.floor(riskD / R / (SIDE == 'short' && (shortInfo(d) || {}).half ? 2 : 1));
     h += `<tr><td><b>${t}</b></td><td>${fx(d.price)}</td><td>${fx(a)} (${fx(d.frames['1D'].atr_pct, 1)}%)</td><td>${fx(SIDE == 'short' ? d.price + R : d.price - R)}</td><td>${sh.toLocaleString()}</td><td>$${Math.round(sh * d.price).toLocaleString()}</td><td>${fx(sh * d.price / acct * 100, 1)}%</td></tr>`; }
   $('#eq').innerHTML = h;
 }
