@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-28",
- "updated": "2026-12-29 13:01",
+ "updated": "2026-12-29 15:46",
  "composite": {
   "score": -35.6,
   "percentile_10y": 34,
@@ -1065,7 +1065,7 @@
    "direction": "contrarian",
    "weight": -0.1806,
    "ic_train": -0.244,
-   "ic_test": -0.049
+   "ic_test": -0.053
   },
   {
    "key": "vix_term",
@@ -1081,7 +1081,7 @@
    "direction": "contrarian",
    "weight": -0.1827,
    "ic_train": -0.246,
-   "ic_test": -0.174
+   "ic_test": -0.178
   },
   {
    "key": "skew",
@@ -1097,7 +1097,7 @@
    "direction": "trend",
    "weight": 0.0832,
    "ic_train": 0.112,
-   "ic_test": 0.072
+   "ic_test": 0.074
   },
   {
    "key": "move",
@@ -1129,7 +1129,7 @@
    "direction": "contrarian",
    "weight": -0.1233,
    "ic_train": -0.166,
-   "ic_test": -0.172
+   "ic_test": -0.174
   },
   {
    "key": "breadth200",
@@ -1145,7 +1145,7 @@
    "direction": "contrarian",
    "weight": -0.0806,
    "ic_train": -0.109,
-   "ic_test": -0.132
+   "ic_test": -0.135
   },
   {
    "key": "rsp_spy",
@@ -1161,7 +1161,7 @@
    "direction": "trend",
    "weight": 0.1149,
    "ic_train": 0.155,
-   "ic_test": -0.191
+   "ic_test": -0.186
   },
   {
    "key": "iwm_spy",
@@ -1177,7 +1177,7 @@
    "direction": null,
    "weight": null,
    "ic_train": 0.087,
-   "ic_test": 0.012
+   "ic_test": 0.015
   },
   {
    "key": "smh_spy",
@@ -1193,7 +1193,7 @@
    "direction": "trend",
    "weight": 0.0275,
    "ic_train": 0.037,
-   "ic_test": 0.049
+   "ic_test": 0.045
   },
   {
    "key": "iyt_spy",
@@ -1209,7 +1209,7 @@
    "direction": null,
    "weight": null,
    "ic_train": 0.09,
-   "ic_test": -0.131
+   "ic_test": -0.127
   },
   {
    "key": "xly_xlp",
@@ -1225,7 +1225,7 @@
    "direction": "contrarian",
    "weight": -0.0796,
    "ic_train": -0.107,
-   "ic_test": -0.029
+   "ic_test": -0.032
   },
   {
    "key": "sphb_splv",
@@ -1241,7 +1241,7 @@
    "direction": null,
    "weight": null,
    "ic_train": 0.022,
-   "ic_test": -0.029
+   "ic_test": -0.033
   },
   {
    "key": "vug_vtv",
@@ -1257,7 +1257,7 @@
    "direction": "contrarian",
    "weight": -0.0683,
    "ic_train": -0.092,
-   "ic_test": 0.16
+   "ic_test": 0.156
   },
   {
    "key": "cu_au",
@@ -1273,7 +1273,7 @@
    "direction": "trend",
    "weight": 0.0593,
    "ic_train": 0.08,
-   "ic_test": -0.177
+   "ic_test": -0.178
   },
   {
    "key": "hyg_ief",
@@ -1289,7 +1289,7 @@
    "direction": null,
    "weight": null,
    "ic_train": -0.068,
-   "ic_test": -0.137
+   "ic_test": -0.14
   },
   {
    "key": "btc",
@@ -1305,7 +1305,7 @@
    "direction": null,
    "weight": null,
    "ic_train": -0.0,
-   "ic_test": 0.163
+   "ic_test": 0.158
   }
  ],
  "alerts": [],
@@ -1315,16 +1315,16 @@
   "test": "2022 onwards",
   "composite": {
    "ic_train": 0.363,
-   "ic_test": 0.036,
+   "ic_test": 0.04,
    "test_quintiles": {
     "q1": 1.12,
-    "q2": 1.1,
-    "q3": 0.93,
-    "q4": 0.03,
+    "q2": 1.12,
+    "q3": 0.91,
+    "q4": 0.07,
     "q5": 1.77
    },
-   "spy_avg_month": 0.99
+   "spy_avg_month": 1.0
   },
-  "fitted": "2026-12-22 15:46"
+  "fitted": "2026-12-29 15:46"
  }
 }

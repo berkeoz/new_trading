@@ -5,26 +5,26 @@
  "indicators": {
   "vix": {
    "ic_train": -0.244,
-   "ic_test": -0.049,
+   "ic_test": -0.053,
    "ic_2012_16": -0.273,
    "ic_2017_21": -0.264,
    "used": true,
    "direction": "contrarian",
    "test_quintiles": {
-    "lowest": 1.67,
-    "highest": 1.06
+    "lowest": 1.71,
+    "highest": 1.07
    }
   },
   "skew": {
    "ic_train": 0.112,
-   "ic_test": 0.072,
+   "ic_test": 0.074,
    "ic_2012_16": 0.138,
    "ic_2017_21": 0.124,
    "used": true,
    "direction": "trend",
    "test_quintiles": {
     "lowest": 0.69,
-    "highest": 0.82
+    "highest": 0.84
    }
   },
   "move": {
@@ -36,163 +36,163 @@
    "direction": null,
    "test_quintiles": {
     "lowest": 0.37,
-    "highest": 0.9
+    "highest": 0.91
    }
   },
   "vix_term": {
    "ic_train": -0.246,
-   "ic_test": -0.174,
+   "ic_test": -0.178,
    "ic_2012_16": -0.331,
    "ic_2017_21": -0.199,
    "used": true,
    "direction": "contrarian",
    "test_quintiles": {
-    "lowest": 2.7,
-    "highest": 0.42
+    "lowest": 2.75,
+    "highest": 0.43
    }
   },
   "breadth50": {
    "ic_train": -0.166,
-   "ic_test": -0.172,
+   "ic_test": -0.174,
    "ic_2012_16": -0.183,
    "ic_2017_21": -0.153,
    "used": true,
    "direction": "contrarian",
    "test_quintiles": {
     "lowest": 2.8,
-    "highest": 0.33
+    "highest": 0.3
    }
   },
   "breadth200": {
    "ic_train": -0.109,
-   "ic_test": -0.132,
+   "ic_test": -0.135,
    "ic_2012_16": -0.108,
    "ic_2017_21": -0.104,
    "used": true,
    "direction": "contrarian",
    "test_quintiles": {
-    "lowest": 2.25,
+    "lowest": 2.27,
     "highest": 0.6
    }
   },
   "rsp_spy": {
    "ic_train": 0.155,
-   "ic_test": -0.191,
+   "ic_test": -0.186,
    "ic_2012_16": 0.155,
    "ic_2017_21": 0.176,
    "used": true,
    "direction": "trend",
    "test_quintiles": {
     "lowest": 2.06,
-    "highest": 0.21
+    "highest": 0.24
    }
   },
   "iwm_spy": {
    "ic_train": 0.087,
-   "ic_test": 0.012,
+   "ic_test": 0.015,
    "ic_2012_16": 0.011,
    "ic_2017_21": 0.171,
    "used": false,
    "direction": null,
    "test_quintiles": {
     "lowest": 0.49,
-    "highest": 0.61
+    "highest": 0.64
    }
   },
   "smh_spy": {
    "ic_train": 0.037,
-   "ic_test": 0.049,
+   "ic_test": 0.045,
    "ic_2012_16": 0.023,
    "ic_2017_21": 0.036,
    "used": true,
    "direction": "trend",
    "test_quintiles": {
     "lowest": 1.06,
-    "highest": 0.98
+    "highest": 0.97
    }
   },
   "iyt_spy": {
    "ic_train": 0.09,
-   "ic_test": -0.131,
+   "ic_test": -0.127,
    "ic_2012_16": 0.226,
    "ic_2017_21": -0.014,
    "used": false,
    "direction": null,
    "test_quintiles": {
     "lowest": 1.28,
-    "highest": -0.21
+    "highest": -0.17
    }
   },
   "xly_xlp": {
    "ic_train": -0.107,
-   "ic_test": -0.029,
+   "ic_test": -0.032,
    "ic_2012_16": -0.186,
    "ic_2017_21": -0.052,
    "used": true,
    "direction": "contrarian",
    "test_quintiles": {
     "lowest": 1.12,
-    "highest": 1.85
+    "highest": 1.84
    }
   },
   "sphb_splv": {
    "ic_train": 0.022,
-   "ic_test": -0.029,
+   "ic_test": -0.033,
    "ic_2012_16": -0.043,
    "ic_2017_21": 0.095,
    "used": false,
    "direction": null,
    "test_quintiles": {
     "lowest": 1.49,
-    "highest": 1.48
+    "highest": 1.46
    }
   },
   "vug_vtv": {
    "ic_train": -0.092,
-   "ic_test": 0.16,
+   "ic_test": 0.156,
    "ic_2012_16": -0.18,
    "ic_2017_21": -0.065,
    "used": true,
    "direction": "contrarian",
    "test_quintiles": {
     "lowest": 0.16,
-    "highest": 2.1
+    "highest": 2.11
    }
   },
   "cu_au": {
    "ic_train": 0.08,
-   "ic_test": -0.177,
+   "ic_test": -0.178,
    "ic_2012_16": 0.054,
    "ic_2017_21": 0.089,
    "used": true,
    "direction": "trend",
    "test_quintiles": {
     "lowest": 3.67,
-    "highest": 0.94
+    "highest": 0.95
    }
   },
   "hyg_ief": {
    "ic_train": -0.068,
-   "ic_test": -0.137,
+   "ic_test": -0.14,
    "ic_2012_16": -0.111,
    "ic_2017_21": -0.013,
    "used": false,
    "direction": null,
    "test_quintiles": {
-    "lowest": 1.66,
+    "lowest": 1.71,
     "highest": -0.19
    }
   },
   "btc": {
    "ic_train": -0.0,
-   "ic_test": 0.163,
+   "ic_test": 0.158,
    "ic_2012_16": -0.072,
    "ic_2017_21": 0.009,
    "used": false,
    "direction": null,
    "test_quintiles": {
-    "lowest": -0.58,
-    "highest": 1.37
+    "lowest": -0.51,
+    "highest": 1.39
    }
   }
  },
@@ -210,15 +210,15 @@
  },
  "composite": {
   "ic_train": 0.363,
-  "ic_test": 0.036,
+  "ic_test": 0.04,
   "test_quintiles": {
    "q1": 1.12,
-   "q2": 1.1,
-   "q3": 0.93,
-   "q4": 0.03,
+   "q2": 1.12,
+   "q3": 0.91,
+   "q4": 0.07,
    "q5": 1.77
   },
-  "spy_avg_month": 0.99
+  "spy_avg_month": 1.0
  },
- "fitted": "2026-12-22 15:46"
+ "fitted": "2026-12-29 15:46"
 }
